@@ -97,3 +97,4 @@ config.json                  idle time (admin login comes from Netlify env vars)
   Mock-test websites were not copied. The exam pattern in the app (2 sections, 50 questions, 60 minutes, +3 / −1) follows the institute material; always confirm dates and pattern on the official C-DAC site.
 - All numbers in aptitude, OS, networking and data-structure questions were produced by scripts, and every C/C++ output was produced by compiling and running the program.
 "# CCAT-Prep-Hub" 
+"# CCAT" 
