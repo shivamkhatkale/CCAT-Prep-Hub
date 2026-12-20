@@ -1,0 +1,46 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+2D Array
+• Arrays that we have consider up to now are onedimensional arrays, a single line of elements. 
+•
+Often data come naturally in the form of a table, e.g., spreadsheet, which need a two-dimensional 
+array. 
+• Two-dimensional (2D) arrays are indexed by two subscripts, one for the row and one for the column. 
+• Example: int a[3][5];
+• Logically it may be viewed as a two-dimensional collection of data, three rows and five columns, each location 
+is of type int. 
+2D array is a 1D array of (references to) 1D arrays.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+2D Array Declaration
+• Valid Declarations :
+1.
+int mat[2][2]={{1,1},{1,2},{2,1},{2,2}}; //allowed
+2.
+int mat1[ROW][COL]={{1,1},{1,2},{2,1},{2,2}}; //allowed
+3.
+int mat3[][COL]={{1,1},{1,2},{2,1},{2,2}}; // allowed
+4.
+int mat4[2][2];
+• Invalid Declarations :
+1.
+int mat[][]={{1,1},{1,2},{2,1},{2,2}};// not allowed
+2.
+int mat2[ROW][]={{1,1},{1,2},{2,1},{2,2}}; //not allowed
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank you

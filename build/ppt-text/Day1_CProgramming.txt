@@ -1,0 +1,240 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C-CAT Exam
+• C-DAC's computerized Common Admission Test (C-CAT).
+• Every year, C-CAT is usually conducted in June (for August admissions) and December (for
+February admissions).
+• C-CAT has three sections (Section A, Section B, Section C) of one hour duration each.
+• Depending on the category of courses selected by the candidate, he/she will have to either
+appear for just one test paper (Section A) or two test papers (Section A and Section B) or all
+the three test papers (Section A, Section B and Section C).
+•
+The medium of C-CAT is English.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C-CAT Exam Pattern
+• Every section in C-CAT will have 50 objective-type questions.
+• Each question will have four choices as possible answers of which only one will be correct.
+• There will be +3 (plus three) marks for each correct answer, -1 (minus one) for each wrong answer, and
+0 (zero) marks for each un-attempted question.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Various PG Courses by C-DAC  
+COURSE
+CATEGORY
+COURSE NAME
+C-CAT
+PAPER(S)
+I
+PG Diploma in Geoinformatics (PG-DGi)
+Section A
+II
+PG Diploma in Advanced Computing (PG-DAC)
+Section A +
+Section B
+PG Diploma in Big Data Analytics (PG-DBDA)
+PG Diploma in IT Infrastructure, Systems & Security (PG-DITISS)
+PG Diploma in Internet of Things (PG-DIoT)
+PG Diploma in Artificial Intelligence (PG-DAI)
+PG Diploma in Mobile Computing (PG-DMC)
+PG Diploma in System Software Development (PG-DSSD)
+PG Diploma in Advanced Secure Software Development (PG-DASSD)
+PG Diploma in HPC System Administration (PG-HPCSA)
+III
+PG Diploma in Embedded Systems Design (PG-DESD)
+Section A +
+Section B +
+Section C
+PG Diploma in VLSI Design (PG-DVLSI)
+PG Diploma in Biomedical Instrumentation & Health Informatics (PG-DBIHI)
+* Highlighted PG-Courses are offered by Sunbeam, Pune , Karad.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C-CAT Syllabus
+TEST PAPER
+TOPICS
+DURATION
+Section A
+English, Quantitative Aptitude, Reasoning
+1 hour
+Section B
+Computer Fundamentals, C Programming, Data Structures, Data 
+Communication & Networking, Object Oriented Programming 
+Concepts, Operating Systems
+1 hour
+Section C
+Computer Architecture, Digital Electronics, Microprocessors
+1 hour
+https://www.cdac.in/index.aspx?id=edu_acts_PGDiplomaAdmission#
+Link to know more about c-cat and PG-Courses
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming Subject Contents
+• C development environment
+• Introduction to C
+• Control flow
+• Functions
+• Storage class
+• Pointer
+• Type qualifiers
+• Preprocessor Directives
+• Array
+• Dynamic memory allocation
+• Structure & union
+• Enum
+• File IO
+• Function pointer
+• Bitwise operator and Advanced features
+* Every day 3 Hours Session.
+* Saturday and Sunday Weekly OFF.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Introduction to C
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Origin and History
+• Created in the 1970's on PDP-11 under UNIX by Dennis Ritchie at AT&T Bell Labs
+• Many ideas came from type less languages BCPL and B.
+• The objective of its development was in the context of the re-design of the UNIX
+operating system to enable it to be used on multiple computers.
+• It is quite compact as it is a One man language.
+• C Programming = B Programming Language (Ken Thompson) + BCPL - Basic Combine
+Programming Language (Martin Richards).
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Introduction to C
+• C is High level language.
+• C combines the features of both high-level and low-level languages. 
+• It can be used for low-level programming, such as scripting for drivers and kernels and it also 
+supports functions of high-level programming languages, such as scripting for software applications 
+etc.
+• It is procedural / structural programming language
+• a complex program to be broken into simpler programs called functions
+• It is portable.
+• Small Instruction set and extensive library functions.
+• A general-purpose language
+•
+a computer language that is broadly applicable across application domains, and lacks specialized 
+features for a particular domain.
+• can efficiently work on enterprise applications, games, graphics, and applications requiring 
+calculations, etc.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+What is C?
+• Fundamental types are characters, integers and floating point numbers
+• Hierarchy of derived types in pointers, arrays, structures and unions
+• Provides control-flow constructs for well structured programs
+• Functions allow complex problems to be broken down into smaller, more manageable
+pieces
+• Highly extensible - power of language easily extended by data types, macros and
+functions provided by user libraries and header files
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Learning a new language 
+• Words from letters : IDENTIFIERS
+• Forming sentences from words : EXPRESSIONS
+• Organizing sentences using paragraph: FUNCTIONS
+• Arrange paragraph : PROGRAMS
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Strengths of C Language
+• Low-level nature makes it very efficient 
+• Language itself is very readable 
+• Many compilers available for a wide range of machines and platforms 
+• Standardization improves portability of code 
+• Efficient in terms of coding effort needed for a wide variety of programming applications
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Computer and Program
+• What is Computer?
+• It is a machine/hardware/digital device which does various tasks for the user efficiently and effectively.
+• What is Program?
+• Set of instructions given to the machine to do specific task.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Compiler
+• It is an application program which converts high level programming langauge code (c source code ) 
+into the low level programming language code (assembly code ).
+• e.g. GCC - GNU Compiler's Collection, 
+• TC - Turbo Compiler -- Borlands
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+1st C Program 
+• Project Creation in VSCode
+• Project Name & Program Name
+• Program Contents
+• Comments
+• Header File
+• Entry point function (main())
+• Program Execution Steps
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Program Execution Phases
+.c source code 
+.i file 
+.asm/.s file 
+.obj/.o file 
+Library files
+.exe/.out
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

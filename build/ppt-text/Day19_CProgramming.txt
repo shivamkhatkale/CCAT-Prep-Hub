@@ -1,0 +1,177 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Union
+• A union is a special data type available in C that allows to store different data types in the same 
+memory location. 
+• We can define a union with many members, but only one member can contain a value at any given 
+time.
+• Union is collection of similar data elements like structures. But all data elements share same memory 
+location.
+• Syntax Union Declaration
+union [union tag] 
+{ member definition;
+... member definition; 
+} [one or more union variables];
+Example:
+union test {
+int x; float y;  char ch;
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Slack Bytes
+• Structures are used to store the data belonging to different data types under the same variable name.
+• struct STUDENT { char[10] name; int id; };
+• Here we see that there is no empty spaces in between the members of the structure. But in some cases empty 
+spaces occur between the members of the structure in and these are known as slack bytes.
+Struct EMPLOYEE
+{
+char name[8]; 
+int id; 
+double salary;
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Bit field
+• In programming terminology, a bit field is a data structure that allows the programmer to allocate 
+memory to structures and unions in bits in order to utilize computer memory in an efficient manner.
+• Example:
+typedef struct
+{
+char name[20];
+int rn:5;
+int marks:4;
+}STUDENT;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Union and Structure
+• Unions and structures can be nested within each other.
+struct
+{
+short s[5];
+union
+{
+char x;
+float y;
+long z;
+short int z1;
+}u;
+}t;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+File Handling
+fprintf, fscanf
+Formatted IO
+fgetc, fputc
+fgets, fputs
+fread, fwrite
+UnFormatted IO
+High Level
+File Input - Output
+ Auto Buffer Management
+Operations - File Pointer
+Low Level
+File Input - Output
+Explicit Buffer Manage
+Operations - File Handle
+File
+Input - Output
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+High Level File input/output
+• File I/O helps to read /write data to secondary to storage.
+• Must open file first to set file pointer
+• Must pass file pointer to file access functions 
+• Need to close file when done 
+• Functions 
+• fopen, fclose, freopen
+• fseek , ftell
+• rewind
+• remove, rename
+• Fflush
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+File Functions
+• Fopen() --- helps to load file in memory  file can be loaded with different modes
+• Fclose() --- helpsto unload file 
+• ftell() -- provides current file pointer position
+• fseek () -- helps to reposition filepointer
+using three constants
+1. SEEK_SET0
+2. SEEK_CUR
+1
+3. SEEK_END
+2
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+• Types of files
+1. Text File
+2. Binary File
+• Modes:
+text
+binary
+r  
+or
+rb
+helps to read file only
+w  
+or
+wb
+helps to only write
+a  
+or
+ab
+helps to always write data at end
+a+ 
+or 
+ab+
+helps to always write data at end as well read
+r+
+or
+rb+ 
+helps to read/write to  file 
+w+
+or
+wb+
+helps to write and read from  file 
+• Text File I/O
+• fgetc / fputc : helps to read/write a character / byte   to file
+• gets / fputs : helps to read/write buffer size data to file
+• fscanf/ fprintf  : helps to read/write of different type
+• Binary File I/O
+•
+fread / fwrite :  helps to read/write block of byte in binary format to file
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

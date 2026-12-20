@@ -1,0 +1,124 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+extern
+• extern keyword extends the visibility of the C variables and C functions.
+• We write extern keyword before a variable to tell the compiler that this variable is declared somewhere
+else. Basically, by writing extern keyword before any variable tells us that this variable is a global
+variable declared in some other program file.
+• A global variable is a variable which is declared outside of all the functions. It can be accessed
+throughout the program and we can change its value anytime within any function through out the
+program.
+• While declaring a global variable, some space in memory gets allocated to it like all other variables.
+We can assign a value to it in the same program file in which it is declared.
+• Extern is used if we want to use it or assign it a value in any other program file.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Recursion
+• It is a algorithm in which the one functionality which is called at last will complete its job first (LIFO)
+• It is necessary to mention terminating condition else causes runtime error - stack overflow
+• Recursion helps to call block of statement repeatedly
+• In case of recursion function is called within it's own definition
+• Function calling itself is called as recursive function.
+• For recursive function terminating condition must be given.
+• If terminating condition is not given properly, then stack overflow occurs.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Loop VS Recursion
+Recursion
+• uses more memory
+• Follows LIFO
+• more time consumption
+• if no terminating condition is mentioned 
+causes to runtime error stack overflow 
+state
+Loop
+• less memory utilization
+• FIFO
+• less time consumption
+• if no terminating condition is mentioned 
+causes to infinite loop
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Why Pointers?
+• To return more than one value from a function
+• To pass arrays &structure more conveniently to functions.
+• Concise and efficient array access
+• Access dynamic memory 
+• To create complex data structures
+• To communicate information about memory.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Compiler uses memory to access Variables....
+Machine 
+instructions 
+that compiler 
+generates use the 
+address to access 
+memory, not the 
+variable name. 
+float Duh = 3.142; 
+long Hah = 158; 
+char Ick = 'M';
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+What is Pointer?
+• It is known as derived data type. 
+• A Pointer is a variable that stores address of a memory location. 
+• Using pointer concept we can create a variable to store address. 
+• We should always store a valid/in alive state address in pointer.
+Operator & and *
+•
+& called as direction or reference or address of operator and used to get address of any variable
+•
+* called as indirection or deference or value at operator and used to get value at the address stored in a 
+pointer
+When we use sizeof() operator for pointer variable, it gives output as 8 bytes incase of 64bit compiler and 4 bytes
+incase of 32 bit compiler.
+Reason : Address through system is always given in unsigned int format. Hence size of any pointer will be equals
+to unsigned int of respective compiler
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Example of Pointer
+void main() {
+int var = 50;
+int *ptr;
+/*Declaration*/
+ptr = &var;
+/*Initialization*/
+printf(“%d”,*ptr);/*(50) accessing value*/
+*ptr = 20;
+/*setting value*/
+printf(“%d”,var);/*(20)*/
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

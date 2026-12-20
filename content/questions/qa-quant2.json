@@ -1,0 +1,1666 @@
+[
+ {
+  "id": "A-q2-001",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two men start together to walk to a certain destination, one at 3 kmph and the other at 3.75 kmph. The latter arrives half an hour before the former. What is the distance?",
+  "options": [
+   "6 km",
+   "7.5 km",
+   "8 km",
+   "9.5 km"
+  ],
+  "answer": 1,
+  "why": "Time difference: d/3 - d/3.75 = 1/2, i.e. d(1/3 - 4/15) = d/15 = 1/2, so d = 7.5 km. Trap: picking 6 km by assuming the time gap is 0.4 h or just guessing a round figure; always write the equation with the slower time minus the faster time.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q2-002",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A 150 m long train crosses a telegraph pole in 10 seconds. What is its speed in km/h?",
+  "options": [
+   "15 km/h",
+   "27 km/h",
+   "54 km/h",
+   "60 km/h"
+  ],
+  "answer": 2,
+  "why": "Crossing a pole means covering only its own length: 150/10 = 15 m/s; multiply by 18/5 to get 54 km/h. Trap: stopping at 15 (m/s) without converting to km/h.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-003",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A 240 m long train takes 30 seconds to cross a 360 m long platform completely. Find the speed of the train.",
+  "options": [
+   "43.2 km/h",
+   "72 km/h",
+   "28.8 km/h",
+   "20 km/h"
+  ],
+  "answer": 1,
+  "why": "Distance covered = train + platform = 600 m in 30 s = 20 m/s = 20 x 18/5 = 72 km/h. Traps: using only the platform length (360/30 = 12 m/s = 43.2 km/h) or only the train length (28.8 km/h); 20 is the m/s value.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-004",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two trains of lengths 120 m and 180 m run on parallel tracks in opposite directions at 54 km/h and 36 km/h. How long do they take to cross each other completely?",
+  "options": [
+   "12 s",
+   "60 s",
+   "7.2 s",
+   "6 s"
+  ],
+  "answer": 0,
+  "why": "Opposite directions: speeds add, 54 + 36 = 90 km/h = 25 m/s. Distance = 120 + 180 = 300 m, so t = 300/25 = 12 s. Traps: subtracting the speeds (that gives 60 s, the same-direction case) or using only one train's length (7.2 s).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-005",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A 180 m long train running at 90 km/h overtakes a man running in the same direction at 18 km/h. How many seconds does it take to pass him?",
+  "options": [
+   "9 s",
+   "6 s",
+   "7.2 s",
+   "12 s"
+  ],
+  "answer": 0,
+  "why": "Same direction: relative speed = 90 - 18 = 72 km/h = 20 m/s. t = 180/20 = 9 s. Trap: adding the speeds (108 km/h = 30 m/s gives 6 s) or ignoring the man (180/25 = 7.2 s).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-006",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A train passes a pole in 15 seconds and a 150 m long platform in 25 seconds, at a constant speed. What is the length of the train?",
+  "options": [
+   "375 m",
+   "150 m",
+   "225 m",
+   "300 m"
+  ],
+  "answer": 2,
+  "why": "The extra 10 s is spent covering the 150 m platform, so speed = 15 m/s. Length = speed x 15 s = 225 m. Traps: multiplying by 25 s (375 m, which equals train + platform) or answering 150 m.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-007",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A boat goes 12 km/h in still water and the stream flows at 4 km/h. How long will it take to go 24 km upstream?",
+  "options": [
+   "3 hours",
+   "1.5 hours",
+   "2 hours",
+   "6 hours"
+  ],
+  "answer": 0,
+  "why": "Upstream speed = 12 - 4 = 8 km/h, so t = 24/8 = 3 h. Traps: using the downstream speed 16 (1.5 h), the still-water speed 12 (2 h) or the stream speed 4 (6 h).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-008",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A boat covers 30 km downstream in 2 hours and 18 km upstream in 3 hours. What is the speed of the stream?",
+  "options": [
+   "10.5 km/h",
+   "9 km/h",
+   "3 km/h",
+   "4.5 km/h"
+  ],
+  "answer": 3,
+  "why": "Downstream = 30/2 = 15 km/h, upstream = 18/3 = 6 km/h. Stream = (15 - 6)/2 = 4.5 km/h; boat in still water = (15 + 6)/2 = 10.5. Traps: giving the boat speed 10.5 or the full difference 9.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-009",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A boat moves at 9 km/h in still water. It takes 5 hours to go 30 km against the stream. How long will it take to go 30 km with the stream?",
+  "options": [
+   "3.33 hours",
+   "2.5 hours",
+   "2 hours",
+   "4 hours"
+  ],
+  "answer": 1,
+  "why": "Upstream speed = 30/5 = 6 km/h, so stream = 9 - 6 = 3 km/h and downstream = 9 + 3 = 12 km/h. t = 30/12 = 2.5 h. Trap: using still-water speed 9 (30/9 = 3.33 h) and forgetting the stream's effect.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-010",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A boat rows at 9 km/h in still water in a river flowing at 3 km/h. How long does it take to go 24 km downstream and return the same 24 km?",
+  "options": [
+   "5.33 hours",
+   "8 hours",
+   "4 hours",
+   "6 hours"
+  ],
+  "answer": 3,
+  "why": "Downstream 9 + 3 = 12 km/h gives 2 h; upstream 9 - 3 = 6 km/h gives 4 h; total 6 h. Traps: ignoring the stream (48/9 = 5.33 h) or using the stream speed only (24/3 = 8 h).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-011",
+  "section": "A",
+  "topic": "apt4",
+  "q": "In a 100 m race A beats B by 25 m. If A finishes the race in 30 seconds, by how many seconds does A beat B?",
+  "options": [
+   "7.5 s",
+   "15 s",
+   "10 s",
+   "25 s"
+  ],
+  "answer": 2,
+  "why": "When A finishes, B has run 75 m in 30 s, so B's speed = 2.5 m/s and B needs 100/2.5 = 40 s. A wins by 10 s. Trap: converting 25 m at A's speed (25/(100/30) = 7.5 s); the time margin must use B's slower speed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-012",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A can run 1 km in 3 minutes and B can run 1 km in 3 minutes 20 seconds. By how many metres does A beat B in a 1 km race?",
+  "options": [
+   "100 m",
+   "111.1 m",
+   "20 m",
+   "150 m"
+  ],
+  "answer": 0,
+  "why": "A takes 180 s; in that time B (200 s per km) covers 1000 x 180/200 = 900 m, so A wins by 100 m. Traps: 20 (the 20 s time gap read as metres) and 111.1 m (dividing by A's time instead of scaling B's distance).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-013",
+  "section": "A",
+  "topic": "apt4",
+  "q": "In a 400 m race A runs at 8 m/s and B at 6 m/s. By how many metres does A beat B?",
+  "options": [
+   "50 m",
+   "75 m",
+   "100 m",
+   "133.3 m"
+  ],
+  "answer": 2,
+  "why": "A finishes in 400/8 = 50 s; B covers 6 x 50 = 300 m in that time, so A wins by 100 m. Trap: giving 50 (A's time in seconds) or using the speed difference without time.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-014",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two runners start together from the same point of a 600 m circular track in the same direction, at 5 m/s and 7 m/s. After how many seconds does the faster runner first meet the slower one again?",
+  "options": [
+   "300 s",
+   "50 s",
+   "85.71 s",
+   "100 s"
+  ],
+  "answer": 0,
+  "why": "The faster runner must gain one full lap: 600/(7 - 5) = 300 s. Trap: adding the speeds (600/12 = 50 s) is the opposite-direction case.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-015",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Three runners take 12 min, 18 min and 24 min to complete one lap of a circular park track. They start together from the starting line. After how many minutes will all three be at the starting line together again?",
+  "options": [
+   "72 min",
+   "36 min",
+   "48 min",
+   "144 min"
+  ],
+  "answer": 0,
+  "why": "They coincide at the start after the LCM of the lap times: LCM(12, 18, 24) = 72 min. Traps: LCM of only two (LCM(12, 18) = 36) or the product-style overestimate 144.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-016",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two cyclists start from the same point of a 900 m circular track and ride in opposite directions at 18 km/h and 27 km/h. After how many seconds do they first meet?",
+  "options": [
+   "360 s",
+   "36 s",
+   "72 s",
+   "50 s"
+  ],
+  "answer": 2,
+  "why": "Opposite directions: relative speed = 45 km/h = 12.5 m/s. t = 900/12.5 = 72 s. Traps: subtracting speeds (9 km/h = 2.5 m/s gives 360 s) or using only half the track (36 s).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-017",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A bus goes from Pune to Satara at 40 km/h and returns along the same road at 60 km/h. What is its average speed for the whole trip?",
+  "options": [
+   "50 km/h",
+   "45 km/h",
+   "48 km/h",
+   "52 km/h"
+  ],
+  "answer": 2,
+  "why": "Equal distances, so the average is the harmonic mean: 2 x 40 x 60/(40 + 60) = 48 km/h. Trap: the simple average (50 km/h).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-018",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A person covers three equal parts of a journey at 20 km/h, 30 km/h and 60 km/h respectively. What is the average speed for the whole journey?",
+  "options": [
+   "36.67 km/h",
+   "40 km/h",
+   "30 km/h",
+   "25 km/h"
+  ],
+  "answer": 2,
+  "why": "Take each part as 60 km: times are 3 + 2 + 1 = 6 h for 180 km, so the average = 30 km/h. Trap: the arithmetic mean (36.67 km/h) is valid only for equal times, not equal distances.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-019",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Walking at 5/6 of his usual speed, a man reaches his office 15 minutes late. What is his usual time to reach the office?",
+  "options": [
+   "90 minutes",
+   "60 minutes",
+   "45 minutes",
+   "75 minutes"
+  ],
+  "answer": 3,
+  "why": "Speed ratio 5:6 means time ratio 6:5, so the extra time is 1/5 of the usual time: usual = 15 x 5 = 75 min. Trap: 15 x 6 = 90, which would be the new time.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-020",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A student walking at 4 km/h reaches school 10 minutes late; walking at 5 km/h he reaches 8 minutes early. What is the distance to school?",
+  "options": [
+   "3.33 km",
+   "0.67 km",
+   "6 km",
+   "5.4 km"
+  ],
+  "answer": 2,
+  "why": "Time gap between the two walks = 10 + 8 = 18 min = 0.3 h. d/4 - d/5 = 0.3, so d/20 = 0.3 and d = 6 km. Traps: using only 10 min (3.33 km) or subtracting the minutes (2 min gives 0.67 km).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-021",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two trains start at the same time from stations 300 km apart and move towards each other at 40 km/h and 60 km/h. How far from the station of the slower train do they meet?",
+  "options": [
+   "180 km",
+   "150 km",
+   "120 km",
+   "100 km"
+  ],
+  "answer": 2,
+  "why": "They approach at 100 km/h, so they meet after 3 h. The slower train has covered 40 x 3 = 120 km. Trap: 180 km is the distance covered by the faster train.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-022",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A goods train leaves Nagpur at 6 am at 40 km/h. An express leaves the same station at 8 am on the same track at 60 km/h. At what time does the express overtake the goods train?",
+  "options": [
+   "10 am",
+   "12 noon",
+   "2 pm",
+   "11 am"
+  ],
+  "answer": 1,
+  "why": "Head start of the goods train = 40 x 2 = 80 km; the express gains 60 - 40 = 20 km each hour, so it needs 80/20 = 4 h after leaving at 8 am, i.e. 12 noon. Trap: counting 4 h from 6 am (10 am).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-023",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A 100 m long train passes a man walking towards it at 6 km/h in exactly 6 seconds. What is the speed of the train?",
+  "options": [
+   "60 km/h",
+   "54 km/h",
+   "66 km/h",
+   "48 km/h"
+  ],
+  "answer": 1,
+  "why": "Relative speed = 100/6 m/s = 60 km/h. The man walks towards the train so speeds add: train = 60 - 6 = 54 km/h. Traps: stopping at 60, or adding 6 (66) as if the man were running away.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-024",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two trains of equal length take 10 s and 15 s respectively to cross a pole. If they run in opposite directions on parallel tracks, how long will they take to cross each other?",
+  "options": [
+   "12.5 s",
+   "12 s",
+   "25 s",
+   "6 s"
+  ],
+  "answer": 1,
+  "why": "With length L, speeds are L/10 and L/15, relative speed = L/6. Distance to cover = 2L, so t = 2L/(L/6) = 12 s. Traps: the average of 10 and 15 (12.5) or the sum (25).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-025",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A train passes two men walking in the same direction as the train at 2 km/h and 4 km/h in 9 seconds and 10 seconds respectively. What is the speed of the train?",
+  "options": [
+   "20 km/h",
+   "22 km/h",
+   "24 km/h",
+   "18 km/h"
+  ],
+  "answer": 1,
+  "why": "The train's length is the same in both cases: (v - 2) x 9 = (v - 4) x 10 (the common 5/18 factor cancels). So 9v - 18 = 10v - 40 and v = 22 km/h. Trap: guessing a value near the men's speeds without equating the lengths.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-026",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A man rows 13 km/h in still water. In a river flowing at 5 km/h he goes to a place and comes back in 6.5 hours. How far is the place?",
+  "options": [
+   "36 km",
+   "42.25 km",
+   "32.5 km",
+   "39 km"
+  ],
+  "answer": 0,
+  "why": "Speeds are 13 - 5 = 8 km/h upstream and 13 + 5 = 18 km/h downstream: d/8 + d/18 = 6.5, so d x 13/72 = 6.5 and d = 36 km. Trap: 6.5 x 13/2 = 42.25 km (using still-water speed for the whole round trip).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-027",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two towns are 360 km apart. A car leaves town P at 60 km/h and another leaves town Q at 90 km/h at the same time, towards each other. After they meet, how long does the first car take to reach Q?",
+  "options": [
+   "2.4 hours",
+   "4.8 hours",
+   "3.6 hours",
+   "6 hours"
+  ],
+  "answer": 2,
+  "why": "They meet after 360/150 = 2.4 h, when the first car has covered 144 km. Remaining 216 km at 60 km/h = 3.6 h. Trap: answering 2.4 h (the meeting time) or 6 h (the total journey time).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-028",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A local train runs at 45 km/h excluding stoppages and at 36 km/h including stoppages. For how many minutes does it stop per hour?",
+  "options": [
+   "15 min",
+   "9 min",
+   "12 min",
+   "10 min"
+  ],
+  "answer": 2,
+  "why": "In one hour it loses 45 - 36 = 9 km. At 45 km/h that distance takes 9/45 h = 12 min. Trap: dividing by the slower speed (9/36 h = 15 min).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-029",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A taxi covers a distance in 6 hours at 50 km/h. At what speed must it travel to cover the same distance in 5 hours?",
+  "options": [
+   "60 km/h",
+   "55 km/h",
+   "65 km/h",
+   "62.5 km/h"
+  ],
+  "answer": 0,
+  "why": "Distance = 50 x 6 = 300 km, so the new speed = 300/5 = 60 km/h. Trap: reducing time by 1 h and adding 5 km/h per hour (55) instead of working from the distance.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-030",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A car is running at 90 km/h. Express its speed in metres per second.",
+  "options": [
+   "324 m/s",
+   "15 m/s",
+   "25 m/s",
+   "50 m/s"
+  ],
+  "answer": 2,
+  "why": "km/h to m/s: multiply by 5/18, so 90 x 5/18 = 25 m/s. Trap: multiplying by 18/5 (that gives 324), which is the m/s to km/h direction.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-031",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A train running at 54 km/h passes a man standing on the platform in 12 s and crosses the whole platform in 20 s. What is the length of the platform?",
+  "options": [
+   "120 m",
+   "300 m",
+   "180 m",
+   "90 m"
+  ],
+  "answer": 0,
+  "why": "Speed = 54 x 5/18 = 15 m/s. Train length = 15 x 12 = 180 m; train + platform = 15 x 20 = 300 m, so platform = 120 m. Traps: answering 300 (train plus platform) or 180 (train only).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-032",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A boat's speed in still water is 15 km/h. It goes 30 km downstream and comes back to the starting point in 4 hours 30 minutes. What is the speed of the stream?",
+  "options": [
+   "3 km/h",
+   "4 km/h",
+   "5 km/h",
+   "6 km/h"
+  ],
+  "answer": 2,
+  "why": "30/(15 + x) + 30/(15 - x) = 4.5 gives 900/(225 - x^2) = 4.5, so 225 - x^2 = 200 and x = 5 km/h. Trap: guessing and not checking both legs; x = 4 or 6 fail to give exactly 4.5 h (about 4.3 h and 4.8 h).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-033",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two cyclists 20 km apart ride towards each other at 8 km/h and 12 km/h. A bird flying at 30 km/h shuttles between them until they meet. How far does the bird fly?",
+  "options": [
+   "20 km",
+   "40 km",
+   "60 km",
+   "30 km"
+  ],
+  "answer": 3,
+  "why": "The cyclists meet in 20/20 = 1 h, and the bird flies for exactly that time: 30 x 1 = 30 km. Trap: trying to add up each back-and-forth trip, or answering 20 km (the gap).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-034",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two trains start at the same time from stations X and Y towards each other. After meeting, the first reaches Y in 4 hours and the second reaches X in 9 hours. What is the ratio of their speeds (first : second)?",
+  "options": [
+   "2 : 3",
+   "3 : 2",
+   "4 : 9",
+   "9 : 4"
+  ],
+  "answer": 1,
+  "why": "For trains that start together, (speed of first)/(speed of second) = sqrt(time taken by second after meeting / time taken by first after meeting) = sqrt(9/4) = 3/2. Trap: 4 : 9 or 9 : 4 (the raw time ratios) and 2 : 3 (inverting).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-035",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Robert cycles to point A. At 10 km/h he reaches at 2 p.m.; at 15 km/h he reaches at 12 noon. At what speed must he cycle to reach A at 1 p.m.?",
+  "options": [
+   "8 km/h",
+   "11 km/h",
+   "14 km/h",
+   "12 km/h"
+  ],
+  "answer": 3,
+  "why": "The two arrival times are 2 h apart: d/10 - d/15 = 2, so d = 60 km and he starts 6 h before 2 p.m., i.e. at 8 a.m. To arrive at 1 p.m. he has 5 h: speed = 60/5 = 12 km/h. Printed key (12 km/h) verified correct. Trap: just averaging the two speeds (12.5 km/h) without finding the distance and the start time.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q2-036",
+  "section": "A",
+  "topic": "apt5",
+  "q": "What is the angle between the hour hand and the minute hand of a clock at 3:40?",
+  "options": [
+   "120 degrees",
+   "130 degrees",
+   "150 degrees",
+   "140 degrees"
+  ],
+  "answer": 1,
+  "why": "Angle = |30H - 5.5M| = |90 - 220| = 130 degrees (hour hand at 110, minute hand at 240). Trap: leaving the hour hand exactly on the 3 (240 - 120 = 120 degrees); it has moved 40/60 of the way to 4.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-037",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Find the angle between the hands of a clock at 7:20.",
+  "options": [
+   "100 degrees",
+   "90 degrees",
+   "80 degrees",
+   "110 degrees"
+  ],
+  "answer": 0,
+  "why": "|30 x 7 - 5.5 x 20| = |210 - 110| = 100 degrees (hour hand at 220, minute hand at 120). Traps: ignoring the hour-hand drift (210 - 120 = 90) or moving it the wrong way (200 - 120 = 80).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-038",
+  "section": "A",
+  "topic": "apt5",
+  "q": "How many times do the hands of a clock coincide in a day (24 hours, from midnight to the next midnight)?",
+  "options": [
+   "24",
+   "22",
+   "20",
+   "21"
+  ],
+  "answer": 1,
+  "why": "The hands coincide every 12/11 hours, i.e. 11 times in 12 hours (the 11th overlap is at 12 o'clock itself, so there is no separate 12th), giving 22 in a day. The printed key (22) is correct. Trap: 2 x 12 = 24.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-q2-039",
+  "section": "A",
+  "topic": "apt5",
+  "q": "How many times in a day (24 hours) are the hands of a clock at right angles to each other?",
+  "options": [
+   "44",
+   "48",
+   "22",
+   "46"
+  ],
+  "answer": 0,
+  "why": "The hands are at 90 degrees 22 times in 12 hours (2 per hour, but 2 are lost around 3 and 9 o'clock), so 44 in a day. Solving 5.5t = 90 + 180k (mod 360) over 24 h confirms 44. Trap: 2 per hour x 24 = 48.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-040",
+  "section": "A",
+  "topic": "apt5",
+  "q": "At what time between 4 and 5 o'clock do the hands of a clock coincide?",
+  "options": [
+   "4:20",
+   "4:22",
+   "4:21 9/11 (21 9/11 minutes past 4)",
+   "4:21 3/11"
+  ],
+  "answer": 2,
+  "why": "At 4:00 the minute hand is 120 degrees behind and gains 5.5 degrees per minute: m = 120/5.5 = 240/11 = 21 9/11 minutes. Trap: saying 4:20 by treating the hour hand as fixed at 4.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-041",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A clock gains 4 minutes every 24 hours. It is set right at 12 noon on Sunday. What time will it show at 12 noon on the following Thursday?",
+  "options": [
+   "12:12 pm",
+   "12:20 pm",
+   "12:16 pm",
+   "11:44 am"
+  ],
+  "answer": 2,
+  "why": "Sunday noon to Thursday noon is 4 days: gain = 4 x 4 = 16 minutes, so the clock shows 12:16 pm. Traps: counting 3 days (12:12) or 5 days (12:20), or subtracting instead of adding (11:44 am).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-042",
+  "section": "A",
+  "topic": "apt5",
+  "q": "The image of a wall clock in a plane mirror shows the time 3:25. What is the actual time?",
+  "options": [
+   "8:25",
+   "8:35",
+   "9:35",
+   "3:35"
+  ],
+  "answer": 1,
+  "why": "Actual time = 11:60 - 3:25 = 8:35. Traps: forgetting to borrow the minutes (8:25 or 9:35) or reading the mirror image directly (3:35 is not even the mirror time).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-043",
+  "section": "A",
+  "topic": "apt5",
+  "q": "If 1 January 2025 was a Wednesday, what day of the week was 15 August 2025?",
+  "options": [
+   "Thursday",
+   "Saturday",
+   "Friday",
+   "Wednesday"
+  ],
+  "answer": 2,
+  "why": "Days from 1 Jan to 15 Aug 2025 = 31+28+31+30+31+30+31+14 = 226; 226 mod 7 = 2, so Wednesday + 2 = Friday. Trap: an off-by-one count of 225 or 227 days gives Thursday or Saturday.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-044",
+  "section": "A",
+  "topic": "apt5",
+  "q": "How many odd days are there in 200 years of the Gregorian calendar?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": 3,
+  "why": "200 years have 48 leap years (the 100th and 200th are not leap), so days = 200 x 365 + 48 = 73048 = 10435 weeks + 3 days. Traps: treating 200 as a leap year (49 leap years, giving 4) or taking 2 x 5 = 10 and stopping there without reducing mod 7.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-045",
+  "section": "A",
+  "topic": "apt5",
+  "q": "India became a Republic on 26 January 1950. On which day of the week was that?",
+  "options": [
+   "Thursday",
+   "Wednesday",
+   "Friday",
+   "Sunday"
+  ],
+  "answer": 0,
+  "why": "Odd days: 1600 years = 0, 300 years = 1, then 1901-1949 = 49 years with 12 leap years = 61 = 5 odd days, plus 26 days of January = 5. Total = 1 + 5 + 5 = 11, 11 mod 7 = 4, i.e. Thursday (0 = Sunday). Trap: counting 25 days of January gives Wednesday.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-047",
+  "section": "A",
+  "topic": "apt5",
+  "q": "1 February of a leap year falls on a Tuesday. How many Tuesdays are there in that February?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 0,
+  "why": "A leap-year February has 29 days = 4 weeks + 1 day, and the extra day has the same weekday as 1 February (Tuesday), so there are 5 Tuesdays. Trap: assuming every February has exactly 4 of each weekday.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-048",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Today is Monday. What day of the week will it be after 100 days?",
+  "options": [
+   "Tuesday",
+   "Thursday",
+   "Monday",
+   "Wednesday"
+  ],
+  "answer": 3,
+  "why": "100 = 14 x 7 + 2, so the weekday moves forward by 2: Monday + 2 = Wednesday. Traps: using the quotient 14 instead of the remainder, or counting today as day 1 (Tuesday).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-049",
+  "section": "A",
+  "topic": "apt5",
+  "q": "2 October 2025 (Gandhi Jayanti) was a Thursday. On which day will 2 October 2026 fall?",
+  "options": [
+   "Saturday",
+   "Friday",
+   "Thursday",
+   "Sunday"
+  ],
+  "answer": 1,
+  "why": "From 2 Oct 2025 to 2 Oct 2026 is 365 days = 52 weeks + 1 day (no 29 February in between), so Thursday + 1 = Friday. Trap: adding 2 days as if a leap year were involved.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-050",
+  "section": "A",
+  "topic": "apt5",
+  "q": "1 January 2026 is a Thursday. On which day of the week did 1 January 2000 fall?",
+  "options": [
+   "Saturday",
+   "Friday",
+   "Sunday",
+   "Monday"
+  ],
+  "answer": 0,
+  "why": "From 1 Jan 2000 to 1 Jan 2026 there are 26 years, containing 7 leap years (2000, 04, 08, 12, 16, 20, 24): 26 x 365 + 7 = 9497 days = 1356 weeks + 5. Going back 5 days from Thursday gives Saturday. Trap: forgetting 2000 itself is a leap year (6 leaps gives Sunday) or going forward instead of back.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-051",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Two fair dice are thrown together. What is the probability that the sum of the numbers is 8?",
+  "options": [
+   "1/6",
+   "5/36",
+   "1/9",
+   "7/36"
+  ],
+  "answer": 1,
+  "why": "Favourable ordered outcomes: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 out of 36. Trap: counting unordered pairs, or counting (4,4) twice as the other pairs are (giving 6/36 = 1/6).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-052",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A fair coin is tossed three times. What is the probability of getting at least one head?",
+  "options": [
+   "1/8",
+   "7/8",
+   "3/4",
+   "1/2"
+  ],
+  "answer": 1,
+  "why": "P(at least one head) = 1 - P(all tails) = 1 - 1/8 = 7/8. Trap: the 1 - p confusion; 1/8 is the probability of no head.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-053",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Two cards are drawn one after the other without replacement from a well-shuffled pack of 52 cards. What is the probability that both are aces?",
+  "options": [
+   "1/169",
+   "1/13",
+   "1/221",
+   "4/663"
+  ],
+  "answer": 2,
+  "why": "P = (4/52) x (3/51) = 12/2652 = 1/221. Traps: 1/169 (treating the draws as independent, (1/13)^2) and 4/663 (using 4/51 for the second card, which ignores that one ace is gone).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-054",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A bag has 4 red, 5 blue and 6 green balls. Two balls are drawn together at random. What is the probability that both are of the same colour?",
+  "options": [
+   "32/105",
+   "1/3",
+   "29/105",
+   "31/105"
+  ],
+  "answer": 3,
+  "why": "Same-colour pairs = C(4,2) + C(5,2) + C(6,2) = 6 + 10 + 15 = 31 out of C(15,2) = 105. Trap: slips in the pair counts (for example counting 5 x 4 = 20 ordered pairs of two colours) or using 1/3 as 'one in three colours'.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-055",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A box has 3 red and 5 black pens. Two pens are picked at random together. What is the probability that at least one is red?",
+  "options": [
+   "5/14",
+   "3/8",
+   "15/28",
+   "9/14"
+  ],
+  "answer": 3,
+  "why": "P(no red) = C(5,2)/C(8,2) = 10/28 = 5/14, so P(at least one red) = 1 - 5/14 = 9/14. Traps: 5/14 is the complement itself and 15/28 counts only exactly one red.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-056",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Two dice are rolled. What is the probability that the sum of the numbers is a prime number?",
+  "options": [
+   "1/2",
+   "5/12",
+   "7/18",
+   "4/9"
+  ],
+  "answer": 1,
+  "why": "Prime sums: 2 (1 way), 3 (2), 5 (4), 7 (6), 11 (2) = 15 ways out of 36 = 5/12. Trap: forgetting 2 as a prime or counting only some of the ways for 7 (the most frequent sum).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-057",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A number is chosen at random from 1 to 30. What is the probability that it is a multiple of 4 or a multiple of 6?",
+  "options": [
+   "2/5",
+   "7/30",
+   "1/6",
+   "1/3"
+  ],
+  "answer": 3,
+  "why": "Multiples of 4: 7 numbers; of 6: 5 numbers; of both (multiples of 12): 2 numbers. Union = 7 + 5 - 2 = 10, so P = 10/30 = 1/3. Trap: adding 7 + 5 = 12 without removing the overlap (2/5).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-058",
+  "section": "A",
+  "topic": "apt5",
+  "q": "What is the probability that a randomly chosen leap year has 53 Mondays?",
+  "options": [
+   "1/7",
+   "3/7",
+   "53/366",
+   "2/7"
+  ],
+  "answer": 3,
+  "why": "A leap year = 52 weeks + 2 extra days. The extra pair is one of 7 equally likely pairs (Sun-Mon, Mon-Tue, ..., Sat-Sun) and 2 of them contain Monday: 2/7. Brute-forcing all 7 starting weekdays confirms this. Trap: 1/7 (which is the ordinary-year answer).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-059",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A hits a target with probability 4/5 and B hits it with probability 3/4, independently. Both fire once. What is the probability that exactly one of them hits?",
+  "options": [
+   "7/20",
+   "3/5",
+   "1/20",
+   "19/20"
+  ],
+  "answer": 0,
+  "why": "Exactly one hits = (4/5)(1/4) + (1/5)(3/4) = 4/20 + 3/20 = 7/20. Traps: 19/20 is P(at least one hits), 3/5 is the product P(both hit), and 1/20 is P(neither hits).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-060",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A ticket is drawn at random from tickets numbered 1 to 50. What is the probability that the number is prime?",
+  "options": [
+   "3/10",
+   "7/25",
+   "1/3",
+   "2/5"
+  ],
+  "answer": 0,
+  "why": "Primes up to 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 = 15, so P = 15/50 = 3/10. Trap: dropping 2 or counting 1 as prime (7/25 = 14/50).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-061",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A fair coin is tossed 4 times. What is the probability of getting exactly 2 heads?",
+  "options": [
+   "1/4",
+   "3/8",
+   "1/2",
+   "5/16"
+  ],
+  "answer": 1,
+  "why": "Outcomes with exactly 2 heads = C(4,2) = 6 out of 2^4 = 16, so P = 6/16 = 3/8. Traps: 1/4 (treating it as (1/2)^2) and 1/2 (assuming equal heads and tails is the most likely 'half').",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-062",
+  "section": "A",
+  "topic": "apt5",
+  "q": "In how many distinct ways can the letters of the word MISSISSIPPI be arranged?",
+  "options": [
+   "39916800",
+   "69300",
+   "831600",
+   "34650"
+  ],
+  "answer": 3,
+  "why": "11 letters with I repeated 4 times, S 4 times, P 2 times: 11!/(4! x 4! x 2!) = 34650. Traps: 11! = 39916800 (ignoring repeats) and dividing by only two of the three repeated letters (69300 or 831600).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-063",
+  "section": "A",
+  "topic": "apt5",
+  "q": "How many different arrangements can be made from all the letters of the word SUCCESS?",
+  "options": [
+   "420",
+   "5040",
+   "840",
+   "1260"
+  ],
+  "answer": 0,
+  "why": "SUCCESS has 7 letters with S three times and C twice: 7!/(3! x 2!) = 5040/12 = 420. Traps: 5040 (ignoring repetition), 840 (dividing by 3! only) and 1260 (dividing by 2! x 2!).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-064",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A committee of 3 men and 2 women is to be chosen from 6 men and 4 women. In how many ways can it be done?",
+  "options": [
+   "80",
+   "210",
+   "240",
+   "120"
+  ],
+  "answer": 3,
+  "why": "Choose independently and multiply: C(6,3) x C(4,2) = 20 x 6 = 120. Traps: adding the two counts (26) or selecting 5 people from 10 without the gender condition (C(10,5) = 252); 210 is C(10,4).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-065",
+  "section": "A",
+  "topic": "apt5",
+  "q": "In how many ways can 5 persons be seated around a circular table?",
+  "options": [
+   "24",
+   "120",
+   "60",
+   "12"
+  ],
+  "answer": 0,
+  "why": "Circular arrangements of n people = (n - 1)! = 4! = 24. Trap: using 5! = 120 as for a row.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-066",
+  "section": "A",
+  "topic": "apt5",
+  "q": "How many 3-digit numbers can be formed with all three digits different?",
+  "options": [
+   "720",
+   "648",
+   "900",
+   "504"
+  ],
+  "answer": 1,
+  "why": "Hundreds digit: 9 choices (not 0); tens: 9 (any digit except the first, 0 allowed); units: 8, so 9 x 9 x 8 = 648. Traps: 900 (digits may repeat), 720 (= 10P3, allows a leading zero) and 504 (9 x 8 x 7).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-067",
+  "section": "A",
+  "topic": "apt5",
+  "q": "At a meeting, each of 12 people shakes hands exactly once with every other person. How many handshakes take place?",
+  "options": [
+   "132",
+   "144",
+   "72",
+   "66"
+  ],
+  "answer": 3,
+  "why": "Handshakes = C(12,2) = 12 x 11/2 = 66. Trap: 12 x 11 = 132 counts each handshake twice.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-068",
+  "section": "A",
+  "topic": "apt5",
+  "q": "In how many ways can the letters of the word DELHI be arranged so that the two vowels are always together?",
+  "options": [
+   "24",
+   "120",
+   "96",
+   "48"
+  ],
+  "answer": 3,
+  "why": "Treat the vowels E and I as one block: 4 units arranged in 4! = 24 ways, and the block can be EI or IE (2 ways): 24 x 2 = 48. Traps: forgetting the internal order (24), no condition at all (120), or doubling twice (96).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-069",
+  "section": "A",
+  "topic": "apt5",
+  "q": "There are 10 points in a plane, of which 4 are collinear and no other three are collinear. How many triangles can be formed using these points as vertices?",
+  "options": [
+   "120",
+   "116",
+   "124",
+   "210"
+  ],
+  "answer": 1,
+  "why": "All triples = C(10,3) = 120, but the 4 collinear points give C(4,3) = 4 triples that form no triangle: 120 - 4 = 116. Traps: 120 (no correction) and 124 (adding instead of subtracting).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-070",
+  "section": "A",
+  "topic": "apt5",
+  "q": "How many even 4-digit numbers can be formed from the digits 1, 2, 3, 4, 5 if no digit is repeated?",
+  "options": [
+   "60",
+   "96",
+   "48",
+   "120"
+  ],
+  "answer": 2,
+  "why": "The unit digit must be 2 or 4 (2 ways); the other three places are filled from the remaining 4 digits in 4 x 3 x 2 = 24 ways: 2 x 24 = 48. Traps: 120 (all 4-digit arrangements, 5P4) and 96 (taking 4 choices for the unit digit).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-071",
+  "section": "A",
+  "topic": "apt5",
+  "q": "The circumference of a circular park is 44 m. What is its area? (Use pi = 22/7)",
+  "options": [
+   "308 sq m",
+   "154 sq m",
+   "616 sq m",
+   "49 sq m"
+  ],
+  "answer": 1,
+  "why": "2 x (22/7) x r = 44 gives r = 7 m, so area = (22/7) x 7 x 7 = 154 sq m. Traps: 308 (using 2 pi r^2 or the wrong formula), 616 (r = 14) and 49 (r squared only).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-072",
+  "section": "A",
+  "topic": "apt5",
+  "q": "The ratio of the perimeter to the breadth of a rectangle is 5 : 1 and its area is 216 sq cm. What is its length?",
+  "options": [
+   "16 cm",
+   "18 cm",
+   "24 cm",
+   "12 cm"
+  ],
+  "answer": 1,
+  "why": "2(l + b) = 5b gives l = 1.5b; area 1.5b x b = 216, so b = 12 and l = 18 cm. Printed key (18 cm) confirmed. Trap: 12 cm is the breadth, and 24 comes from assuming the perimeter is 5 times the length.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q2-073",
+  "section": "A",
+  "topic": "apt5",
+  "q": "The volume of a cube is 343 cubic cm. What is its total surface area?",
+  "options": [
+   "196 sq cm",
+   "294 sq cm",
+   "343 sq cm",
+   "49 sq cm"
+  ],
+  "answer": 1,
+  "why": "Edge = cube root of 343 = 7 cm; total surface area = 6 x 7^2 = 294 sq cm. Traps: 196 (4 faces only, the lateral area) and 49 (a single face).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-074",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A rectangular field 40 m long and 30 m wide has a path 2 m wide running all round it inside the field. What is the area of the path?",
+  "options": [
+   "280 sq m",
+   "240 sq m",
+   "1200 sq m",
+   "264 sq m"
+  ],
+  "answer": 3,
+  "why": "Inner rectangle = (40 - 4) x (30 - 4) = 36 x 26 = 936, so path = 1200 - 936 = 264 sq m. Traps: 280 (path length 2 x 2 x (40 + 30), which double-counts or misses the four 2 x 2 corners) and 240 (subtracting 2 m only from the length side); 1200 is the whole field.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-075",
+  "section": "A",
+  "topic": "apt5",
+  "q": "The radius of a cylinder is doubled and its height is halved. The new volume is how many times the original volume?",
+  "options": [
+   "4 times",
+   "2 times",
+   "Same",
+   "1/2 times"
+  ],
+  "answer": 1,
+  "why": "Volume is proportional to r^2 x h: (2)^2 x (1/2) = 2. Traps: 4 (forgetting to halve the height) and 'same' (cancelling 2 against 1/2 without squaring the radius).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-076",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Monthly sales of a shop (in units) were: January 120, February 150, March 135, April 180. What is the percentage growth in sales from January to April?",
+  "options": [
+   "50%",
+   "33.33%",
+   "60%",
+   "25%"
+  ],
+  "answer": 0,
+  "why": "Growth = (180 - 120)/120 x 100 = 50%, always measured on the starting value. Trap: dividing by 180 (33.33%).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-077",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Mobiles sold by three shops, 2023 and 2024: P 240 and 300, Q 300 and 330, R 360 and 420. Which shop had the highest percentage growth, and how much?",
+  "options": [
+   "Q, 10%",
+   "P, 25%",
+   "R, 60%",
+   "R, 16.67%"
+  ],
+  "answer": 1,
+  "why": "Growth: P = 60/240 = 25%, Q = 30/300 = 10%, R = 60/360 = 16.67%. P is highest. Trap: R has the same absolute rise (60) as P, so comparing absolute increase instead of percentage gives the wrong shop.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-078",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Marks out of 100 (Maths, Science): A (80, 70), B (60, 90), C (75, 75), D (90, 60). What is the class average in Science?",
+  "options": [
+   "75",
+   "72.5",
+   "76.25",
+   "73.75"
+  ],
+  "answer": 3,
+  "why": "Science total = 70 + 90 + 75 + 60 = 295; average = 295/4 = 73.75. Traps: using the Maths column (305/4 = 76.25) or rounding to 75.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-079",
+  "section": "A",
+  "topic": "apt5",
+  "q": "A factory made 500, 600 and 700 units on Monday, Tuesday and Wednesday with 4%, 5% and 6% defective units respectively. What is the overall percentage of defective units?",
+  "options": [
+   "5%",
+   "5.11%",
+   "5.5%",
+   "4.89%"
+  ],
+  "answer": 1,
+  "why": "Defective = 20 + 30 + 42 = 92 out of 1800 units, so 92/1800 = 5.11%. Trap: the simple average of 4, 5, 6 (5%) ignores the different production quantities; the weighted mean is pulled towards the 6% of the bigger batch.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-080",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Five friends A, B, C, D and E sit in a row. In how many ways can they sit if A and B must NOT sit next to each other?",
+  "options": [
+   "48",
+   "72",
+   "24",
+   "96"
+  ],
+  "answer": 1,
+  "why": "Total 5! = 120; arrangements with A and B together = 4! x 2 = 48; so apart = 120 - 48 = 72 (brute force confirms). Traps: answering 48 (the 'together' count) or 24 (forgetting the order of the pair).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-081",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Find the highest common factor (HCF) of 36 and 84.",
+  "options": [
+   "6",
+   "4",
+   "18",
+   "12"
+  ],
+  "answer": 3,
+  "why": "36 = 2^2 x 3^2 and 84 = 2^2 x 3 x 7; the common part is 2^2 x 3 = 12. Printed key (12) confirmed. Traps: 6 (missing one factor of 2) and 18 (not a factor of 84).",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-q2-082",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the LCM of 12, 18 and 24?",
+  "options": [
+   "72",
+   "36",
+   "144",
+   "216"
+  ],
+  "answer": 0,
+  "why": "Highest powers: 2^3 (from 24) and 3^2 (from 18) give 8 x 9 = 72. Traps: 36 (the LCM of only 12 and 18) and 144 (doubling for no reason).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-083",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the greatest four-digit number divisible by each of 15, 25, 40 and 75?",
+  "options": [
+   "9000",
+   "9400",
+   "9600",
+   "9800"
+  ],
+  "answer": 2,
+  "why": "LCM(15, 25, 40, 75) = 600, and the largest multiple of 600 below 10000 is 600 x 16 = 9600. Printed key (9600) confirmed. Trap: 9000, 9400 and 9800 look 'round' but 9000 is the only one divisible by 3 and 9400/9800 fail 3 or 8.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q2-084",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Find the smallest number that leaves remainders 7, 13 and 19 when divided by 12, 18 and 24 respectively.",
+  "options": [
+   "67",
+   "72",
+   "79",
+   "139"
+  ],
+  "answer": 0,
+  "why": "In every case divisor - remainder = 5, so the number is (LCM - 5) = 72 - 5 = 67. Traps: 72 (the plain LCM) and 79 (LCM + 7 as if the remainder were the same everywhere); 139 is the second such number.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-085",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the smallest number greater than 10 which leaves a remainder of 5 when divided by 8, 12 and 16?",
+  "options": [
+   "53",
+   "48",
+   "58",
+   "101"
+  ],
+  "answer": 0,
+  "why": "Same remainder each time, so the number = LCM + 5. LCM(8, 12, 16) = 48, so 48 + 5 = 53. Trap: stopping at the LCM 48, which leaves remainder 0.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-087",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many positive factors of 144 are even?",
+  "options": [
+   "12",
+   "15",
+   "13",
+   "8"
+  ],
+  "answer": 0,
+  "why": "144 = 2^4 x 3^2 has 5 x 3 = 15 factors; the odd ones come from 3^2 alone = 3, so even factors = 15 - 3 = 12. Traps: 15 (counts every factor) and 13 (subtracting only 2 odd factors instead of 3: 1, 3, 9).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-088",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the unit digit of 7^95?",
+  "options": [
+   "7",
+   "9",
+   "1",
+   "3"
+  ],
+  "answer": 3,
+  "why": "Unit digits of powers of 7 repeat in a cycle of 4: 7, 9, 3, 1. 95 mod 4 = 3, so the third value, 3. Trap: using the quotient 23 or taking remainder 3 as 'exponent 4' (1); when the remainder is 0 use the 4th value.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-089",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the unit digit of the product 3^47 x 7^31 x 2^13?",
+  "options": [
+   "8",
+   "6",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "why": "Unit digits: 3^47 (47 mod 4 = 3) ends in 7; 7^31 (31 mod 4 = 3) ends in 3; 2^13 (13 mod 4 = 1) ends in 2. Then 7 x 3 = 21 -> 1, and 1 x 2 = 2. Trap: mapping a remainder to the wrong place in the cycle (for example taking exponent remainder 1 as the last value) gives 8, 6 or 4.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-091",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the remainder when 17 x 19 x 23 is divided by 7?",
+  "options": [
+   "3",
+   "1",
+   "5",
+   "2"
+  ],
+  "answer": 3,
+  "why": "Reduce each factor: 17 = 3, 19 = 5, 23 = 2 (mod 7); 3 x 5 x 2 = 30, and 30 mod 7 = 2. Trap: stopping at 30 or adding the remainders (3 + 5 + 2 = 10, 10 mod 7 = 3).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-092",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the remainder when 1234 x 5678 is divided by 9?",
+  "options": [
+   "1",
+   "4",
+   "8",
+   "2"
+  ],
+  "answer": 2,
+  "why": "Digit sums: 1234 gives 10 -> 1 and 5678 gives 26 -> 8 (mod 9). The product 1 x 8 = 8. Trap: adding the digit sums (1 + 8 = 9 -> 0) or confusing remainder with the digit-sum 10.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-094",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the decimal value of the binary number 1101101?",
+  "options": [
+   "105",
+   "109",
+   "107",
+   "113"
+  ],
+  "answer": 1,
+  "why": "Place values: 64 + 32 + 8 + 4 + 1 = 109. Trap: dropping or adding one place (for example missing the 4 gives 105).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-096",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the hexadecimal sum 2F + 3A, written in hexadecimal?",
+  "options": [
+   "5A",
+   "79",
+   "65",
+   "69"
+  ],
+  "answer": 3,
+  "why": "2F = 47 and 3A = 58 in decimal; 47 + 58 = 105 = 6 x 16 + 9 = 69 in hex. Trap: carrying wrongly: F + A = 15 + 10 = 25 = 0x19 (write 9, carry 1), so 2 + 3 + 1 = 6, not 5.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-097",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the decimal value of the octal number 777?",
+  "options": [
+   "511",
+   "777",
+   "448",
+   "567"
+  ],
+  "answer": 0,
+  "why": "7 x 64 + 7 x 8 + 7 = 448 + 56 + 7 = 511. Trap: reading 777 as decimal, or weighting by powers of 10 or 9 (the latter gives 567).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-098",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Find the next number in the series 2, 6, 12, 20, 30, ...",
+  "options": [
+   "40",
+   "38",
+   "44",
+   "42"
+  ],
+  "answer": 3,
+  "why": "The differences are 4, 6, 8, 10, so the next difference is 12: 30 + 12 = 42 (also n(n+1) with n = 6). Trap: continuing with a constant difference of 10 (40).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-099",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What comes next in the series 3, 6, 11, 18, 27, ...?",
+  "options": [
+   "38",
+   "36",
+   "40",
+   "45"
+  ],
+  "answer": 0,
+  "why": "The differences are 3, 5, 7, 9 so the next is 11: 27 + 11 = 38 (the terms are n^2 + 2). Trap: adding 9 again (36).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-100",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Find the next term: 2, 6, 18, 54, 162, ...",
+  "options": [
+   "324",
+   "448",
+   "468",
+   "486"
+  ],
+  "answer": 3,
+  "why": "Each term is 3 times the previous: 162 x 3 = 486. Trap: doubling (324) or adding the previous difference (162 + 108 = 270).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-101",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the next number in the series 1, 1, 2, 3, 5, 8, 13, 21, ...?",
+  "options": [
+   "29",
+   "31",
+   "34",
+   "36"
+  ],
+  "answer": 2,
+  "why": "Each term is the sum of the two before it: 13 + 21 = 34 (Fibonacci). Trap: adding the second-last term instead of the last (21 + 8 = 29).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-102",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Find the next number in the series 5, 10, 20, 35, 55, ...",
+  "options": [
+   "75",
+   "85",
+   "80",
+   "90"
+  ],
+  "answer": 2,
+  "why": "Differences are 5, 10, 15, 20, so the next is 25: 55 + 25 = 80. Trap: doubling the last difference (20 x 2 = 40, giving 95) or using 20 again (75).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-103",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the sum of all natural numbers from 1 to 50?",
+  "options": [
+   "1275",
+   "1250",
+   "1300",
+   "2550"
+  ],
+  "answer": 0,
+  "why": "n(n + 1)/2 = 50 x 51/2 = 1275. Trap: 2550 (forgetting to divide by 2).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-104",
+  "section": "A",
+  "topic": "apt1",
+  "q": "The sum of how many terms of the series 6 + 12 + 18 + 24 + ... is equal to 1800?",
+  "options": [
+   "24",
+   "18",
+   "20",
+   "30"
+  ],
+  "answer": 0,
+  "why": "Sum = 6(1 + 2 + ... + n) = 3n(n + 1) = 1800, so n(n + 1) = 600 and n = 24. Printed key (24) confirmed. Trap: dividing 1800 by 6 and using 300 or testing n = 18/20 without solving n(n + 1) = 600.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q2-105",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Find the 15th term of the arithmetic progression 7, 11, 15, 19, ...",
+  "options": [
+   "59",
+   "63",
+   "67",
+   "60"
+  ],
+  "answer": 1,
+  "why": "nth term = a + (n - 1)d = 7 + 14 x 4 = 63. Trap: using n x d instead of (n - 1)d (67) or a + (n - 2)d (59).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-106",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the sum of all numbers from 1 to 100 that are divisible by 3 but not by 5?",
+  "options": [
+   "1683",
+   "315",
+   "1368",
+   "1500"
+  ],
+  "answer": 2,
+  "why": "Multiples of 3: 3 + 6 + ... + 99 = 3 x 33 x 34/2 = 1683. Those that are also multiples of 5 (15, 30, ..., 90) sum to 15 x 21 = 315. Required = 1683 - 315 = 1368. Trap: stopping at 1683 or subtracting the multiples of 5 instead of the multiples of 15.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q2-107",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the average of the natural numbers from 1 to 100?",
+  "options": [
+   "50",
+   "49.5",
+   "51",
+   "50.5"
+  ],
+  "answer": 3,
+  "why": "Sum = 100 x 101/2 = 5050, so the average = 5050/100 = 50.5 (equivalently (first + last)/2 = (1 + 100)/2). Trap: answering 50, the midpoint of 0 to 100, or 49.5 (average of 0 to 99).",
+  "level": 1,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q2-108",
+  "section": "A",
+  "topic": "apt1",
+  "q": "If x% of 100 is 1, then x = 1. Using the same idea, what is the value of p if p% of 50 is 85?",
+  "options": [
+   "85",
+   "42.5",
+   "170",
+   "1.7"
+  ],
+  "answer": 2,
+  "why": "p% of 50 = p x 50/100 = p/2 = 85, so p = 170. Traps: 85 (reading it as 'p = the given value') and 42.5 (multiplying by 50/100 instead of dividing).",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q2-109",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Simplify: 81 / 9 x 1/3 + 5/2 x 4/5 - 1",
+  "options": [
+   "3",
+   "7",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "why": "Follow BODMAS: 81/9 = 9, 9 x 1/3 = 3; 5/2 x 4/5 = 2; so 3 + 2 - 1 = 4. Trap: working left to right as 81/(9 x 1/3) = 27, or doing the additions before the multiplications.",
+  "level": 2,
+  "src": "original"
+ }
+]

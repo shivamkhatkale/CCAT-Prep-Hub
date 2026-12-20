@@ -1,0 +1,15 @@
+{
+  "name": "ccat-prep-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CCAT Prep Hub - static frontend (Netlify) + Netlify Function API + Turso (libSQL/SQLite) database",
+  "scripts": {
+    "build": "npm --prefix tools install --no-audit --no-fund && node tools/build.mjs --remote /db",
+    "init-db": "node tools/init-db.mjs",
+    "dev:api": "node tools/dev-api.mjs"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.0"
+  }
+}

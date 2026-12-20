@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "B-net1-001",
+    "section": "B",
+    "topic": "net1",
+    "q": "Which device works at the physical layer and simply repeats incoming signals to all its ports without looking at any address?",
+    "options": [
+      "Switch",
+      "Router",
+      "Hub",
+      "Bridge"
+    ],
+    "answer": 2,
+    "why": "A hub is a multi-port repeater: it regenerates the signal and sends it out of every other port. A switch reads the destination MAC address and a router reads the IP address, so students who think every box in the lab is smart pick them.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-002",
+    "section": "B",
+    "topic": "net1",
+    "q": "A layer-2 switch decides the output port for a frame by looking up which address in its table?",
+    "options": [
+      "Destination IP address",
+      "Source port number",
+      "Destination MAC address",
+      "Destination domain name"
+    ],
+    "answer": 2,
+    "why": "A layer-2 switch learns source MAC addresses and forwards on the destination MAC. IP addresses are used by routers; mixing the two devices is the usual mistake.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-003",
+    "section": "B",
+    "topic": "net1",
+    "q": "Which device is used to connect two different IP networks and chooses the best path using the destination IP address?",
+    "options": [
+      "Hub",
+      "Layer-2 switch",
+      "Repeater",
+      "Router"
+    ],
+    "answer": 3,
+    "why": "Routing between networks is a layer-3 job done by a router using its routing table. A switch only forwards inside one network using MAC addresses.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-004",
+    "section": "B",
+    "topic": "net1",
+    "q": "How many point-to-point links are needed to connect 8 computers in a full mesh topology?",
+    "options": [
+      "56",
+      "8",
+      "28",
+      "7"
+    ],
+    "answer": 2,
+    "why": "A full mesh needs n(n-1)/2 links = 8*7/2 = 28. The value 56 counts every link twice (once from each end), which is the classic slip.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-005",
+    "section": "B",
+    "topic": "net1",
+    "q": "In a full mesh of 12 devices, how many network ports (NICs) must each device have?",
+    "options": [
+      "12",
+      "11",
+      "66",
+      "6"
+    ],
+    "answer": 1,
+    "why": "Each device needs one dedicated link to every other device, so 12-1 = 11 ports. Students often answer 12, forgetting that a device does not connect to itself.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net1-006",
+    "section": "B",
+    "topic": "net1",
+    "q": "In a star topology with a central switch, 20 computers are connected. How many cables are needed, and what happens if one computer's cable breaks?",
+    "options": [
+      "19 cables; the whole network fails",
+      "190 cables; only that computer loses connectivity",
+      "20 cables; the whole network fails",
+      "20 cables; only that computer loses connectivity"
+    ],
+    "answer": 3,
+    "why": "Each node has one cable to the central device, so 20 cables, and a broken cable isolates only that node. The whole network fails only when the central device fails, which is the bus/backbone confusion.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-007",
+    "section": "B",
+    "topic": "net1",
+    "q": "In a bus topology, which failure brings down the entire network?",
+    "options": [
+      "A break in the main backbone cable",
+      "Failure of one computer's NIC",
+      "Disconnecting one drop line to a single host",
+      "Switching off one computer"
+    ],
+    "answer": 0,
+    "why": "All stations share the single backbone, so a cut there splits or stops the whole network. One host failing does not affect the others, which is why the plain host options are tempting.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-008",
+    "section": "B",
+    "topic": "net1",
+    "q": "Which topology is associated with a token that circulates from node to node to give permission to transmit?",
+    "options": [
+      "Ring",
+      "Star",
+      "Bus",
+      "Mesh"
+    ],
+    "answer": 0,
+    "why": "In token ring, a token travels around the ring and only the holder may send. Bus Ethernet uses CSMA/CD contention instead of a token, so Bus is the tempting wrong choice.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-009",
+    "section": "B",
+    "topic": "net1",
+    "q": "Modern switched Ethernet LANs in offices are physically wired in which topology?",
+    "options": [
+      "Bus",
+      "Ring",
+      "Mesh",
+      "Star"
+    ],
+    "answer": 3,
+    "why": "Early Ethernet used a shared coaxial bus, but today every host runs a twisted-pair cable to a central switch, giving a physical star. Bus is the historical answer many students remember.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-net1-010",
+    "section": "B",
+    "topic": "net1",
+    "q": "Five routers are connected in a full mesh. Each router also has one cable to its own switch, and every switch has 10 PCs, one cable per PC. How many cables are there in total?",
+    "options": [
+      "75",
+      "55",
+      "65",
+      "60"
+    ],
+    "answer": 2,
+    "why": "Mesh links = 5*4/2 = 10; each router-switch cable adds 5; PC cables = 5*10 = 50; total 10+5+50 = 65. Counting the mesh as n(n-1) = 20 gives 75, and forgetting the router-switch cables gives 60.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-011",
+    "section": "B",
+    "topic": "net1",
+    "q": "Which transmission medium carries data as pulses of light and is not affected by electromagnetic interference?",
+    "options": [
+      "Unshielded twisted pair",
+      "Optical fibre",
+      "Coaxial cable",
+      "Shielded twisted pair"
+    ],
+    "answer": 1,
+    "why": "Fibre uses light inside a glass core with a lower-index cladding, so electrical noise does not disturb it. Shielding reduces interference in copper cables but does not remove it, so STP is the tempting distractor.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-012",
+    "section": "B",
+    "topic": "net1",
+    "q": "What is the maximum recommended length of a single UTP (Cat5e) Ethernet segment between a switch and a computer?",
+    "options": [
+      "10 metres",
+      "100 metres",
+      "1000 metres",
+      "185 metres"
+    ],
+    "answer": 1,
+    "why": "Twisted-pair Ethernet segments are limited to 100 m before the signal weakens too much. 185 m is the limit for thin coaxial (10Base2), a common mix-up.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-013",
+    "section": "B",
+    "topic": "net1",
+    "q": "Which statement about packet switching is correct?",
+    "options": [
+      "A dedicated path is set up before any data is sent and held until the call ends",
+      "No dedicated path is reserved; packets are routed independently and reassembled at the destination",
+      "Packets always arrive in order because they use the same circuit",
+      "It has three phases: setup, data transfer and teardown"
+    ],
+    "answer": 1,
+    "why": "Packet switching uses store-and-forward and each packet carries an address and sequence number, so they can take different routes. The dedicated-path, setup/transfer/teardown description is circuit switching, as in the telephone network.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net1-014",
+    "section": "B",
+    "topic": "net1",
+    "q": "What is the correct order of the three phases of circuit switching?",
+    "options": [
+      "Data transfer, connection setup, connection teardown",
+      "Connection setup, connection teardown, data transfer",
+      "Connection setup, data transfer, connection teardown",
+      "Data transfer, acknowledgement, connection setup"
+    ],
+    "answer": 2,
+    "why": "A dedicated path must first be established, then data flows over it, and finally the path is released. Data cannot be sent before the circuit exists, which rules out the other orders.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net1-015",
+    "section": "B",
+    "topic": "net1",
+    "q": "Which statement correctly distinguishes FDM from TDM?",
+    "options": [
+      "FDM gives each signal a time slot; TDM gives each a frequency band",
+      "FDM shares the medium by giving each signal its own frequency band; TDM gives each signal a time slot",
+      "Both give every signal the whole bandwidth all the time",
+      "FDM works only with digital signals and TDM only with analog"
+    ],
+    "answer": 1,
+    "why": "Frequency-division splits the bandwidth into bands used simultaneously; time-division lets signals take turns using the whole bandwidth. Swapping the two names is the typical exam trap.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net1-016",
+    "section": "B",
+    "topic": "net1",
+    "q": "How many hexadecimal digits are there in a 48-bit Ethernet MAC address such as 78:4f:43:90:13:d0?",
+    "options": [
+      "6",
+      "8",
+      "16",
+      "12"
+    ],
+    "answer": 3,
+    "why": "48 bits / 4 bits per hex digit = 12 digits, written as 6 pairs (bytes). The value 6 is the number of bytes, which is the usual confusion; the first 3 bytes identify the manufacturer.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-net1-017",
+    "section": "B",
+    "topic": "net1",
+    "q": "Classic Ethernet uses CSMA/CD. What does the CD part do?",
+    "options": [
+      "Prevents collisions by passing a token",
+      "Detects a collision while transmitting and makes the stations back off and retry",
+      "Corrects corrupted bits using a code",
+      "Divides the bandwidth into time slots"
+    ],
+    "answer": 1,
+    "why": "Collision Detection notices that two stations transmitted at once, sends a jam signal and uses random back-off before retrying. Token passing belongs to token ring, which is the tempting wrong answer.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-018",
+    "section": "B",
+    "topic": "net1",
+    "q": "Eight computers are connected to an 8-port switch (one computer per port). How many collision domains are there?",
+    "options": [
+      "1",
+      "7",
+      "8",
+      "2"
+    ],
+    "answer": 2,
+    "why": "Each switch port is its own collision domain, so there are 8. With a hub all eight machines would share a single collision domain, which is where the answer 1 comes from.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-019",
+    "section": "B",
+    "topic": "net1",
+    "q": "Five PCs are connected to switch S1 and four PCs to switch S2. S1 and S2 are both connected to a router, one port each. How many broadcast domains exist?",
+    "options": [
+      "1",
+      "9",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "why": "Switches do not stop broadcasts, but a router does. S1's side and S2's side are two separate broadcast domains. Answer 1 treats the whole thing as one flat LAN, forgetting the router.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net1-020",
+    "section": "B",
+    "topic": "net1",
+    "q": "How long does it take to send a 5 MB file over a 20 Mbps link, ignoring delays and overheads? (1 byte = 8 bits)",
+    "options": [
+      "0.25 seconds",
+      "800 seconds",
+      "2 seconds",
+      "12.5 seconds"
+    ],
+    "answer": 2,
+    "why": "File size in bits = 5*8 = 40 Mb; time = 40/20 = 2 s. Forgetting the byte-to-bit factor gives 0.25 s, which is the common slip.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-001",
+    "section": "B",
+    "topic": "net2",
+    "q": "Which first-octet range identifies a Class C IPv4 address?",
+    "options": [
+      "128 to 191",
+      "1 to 126",
+      "192 to 223",
+      "224 to 239"
+    ],
+    "answer": 2,
+    "why": "Class A is 1-126, B is 128-191, C is 192-223, D (multicast) is 224-239. 128-191 is Class B, a frequent mistake with the class ranges.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-002",
+    "section": "B",
+    "topic": "net2",
+    "q": "To which class does the address 191.255.10.1 belong?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ],
+    "answer": 1,
+    "why": "Class B covers first octets 128 to 191, so 191 is the very last Class B value. Students who round up to 192 call it Class C.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-003",
+    "section": "B",
+    "topic": "net2",
+    "q": "The network 192.168.1.0/24 is divided into 8 equal subnets. What is the broadcast address of the 5th subnet (numbering from 1)?",
+    "options": [
+      "192.168.1.128",
+      "192.168.1.191",
+      "192.168.1.159",
+      "192.168.1.143"
+    ],
+    "answer": 2,
+    "why": "8 subnets need 3 borrowed bits, so the mask is /27 with blocks of 32: .0, .32, .64, .96, .128 ... The 5th block is 192.168.1.128/27, whose broadcast is 192.168.1.159. Counting from 0 or using the network address gives the neighbouring wrong values.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-004",
+    "section": "B",
+    "topic": "net2",
+    "q": "Which of the following is a private IPv4 address?",
+    "options": [
+      "172.32.0.10",
+      "192.169.1.1",
+      "172.31.200.5",
+      "11.0.0.1"
+    ],
+    "answer": 2,
+    "why": "Private ranges are 10.0.0.0/8, 172.16.0.0 to 172.31.255.255 and 192.168.0.0/16. 172.32.x.x is just outside the 172.16-31 block and 192.169.x.x is outside 192.168.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-005",
+    "section": "B",
+    "topic": "net2",
+    "q": "What is the default subnet mask of the Class B address 130.45.6.7?",
+    "options": [
+      "255.0.0.0",
+      "255.255.255.0",
+      "255.255.255.255",
+      "255.255.0.0"
+    ],
+    "answer": 3,
+    "why": "Class B uses 16 network bits, so the default mask is 255.255.0.0 (/16). 255.0.0.0 is Class A and 255.255.255.0 is Class C.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-006",
+    "section": "B",
+    "topic": "net2",
+    "q": "Which network is reserved for loopback testing of the local host?",
+    "options": [
+      "128.0.0.0/8",
+      "127.0.0.0/8",
+      "10.0.0.0/8",
+      "169.254.0.0/16"
+    ],
+    "answer": 1,
+    "why": "127.x.x.x (commonly 127.0.0.1) always refers to the local machine. Although 127 falls just after the Class A range of 1-126, it is excluded from normal host addressing.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-007",
+    "section": "B",
+    "topic": "net2",
+    "q": "How many usable host addresses are there in a /30 subnet?",
+    "options": [
+      "4",
+      "3",
+      "30",
+      "2"
+    ],
+    "answer": 3,
+    "why": "Host bits = 32-30 = 2, giving 4 addresses, minus the network and broadcast addresses = 2. Answering 4 forgets the -2.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-008",
+    "section": "B",
+    "topic": "net2",
+    "q": "How many usable host addresses does a /27 network provide?",
+    "options": [
+      "30",
+      "32",
+      "62",
+      "5"
+    ],
+    "answer": 0,
+    "why": "Host bits = 32-27 = 5; 2^5 = 32; subtract 2 for network and broadcast = 30. 32 forgets the -2 and 5 is just the number of host bits.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-009",
+    "section": "B",
+    "topic": "net2",
+    "q": "What is the dotted-decimal subnet mask for /26?",
+    "options": [
+      "255.255.255.128",
+      "255.255.255.224",
+      "255.255.255.248",
+      "255.255.255.192"
+    ],
+    "answer": 3,
+    "why": "/26 means 26 one-bits: 24 in the first three octets and 2 in the last, i.e. 11000000 = 192, so 255.255.255.192. 224 is /27 and 128 is /25, the neighbouring wrong answers.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-010",
+    "section": "B",
+    "topic": "net2",
+    "q": "Which of these addresses is a valid host address in the subnet 10.1.0.0/23?",
+    "options": [
+      "10.1.1.255",
+      "10.1.0.0",
+      "10.1.2.1",
+      "10.1.0.255"
+    ],
+    "answer": 3,
+    "why": "A /23 spans 10.1.0.0 - 10.1.1.255, i.e. the third octet is 0 or 1. So 10.1.0.255 is an ordinary host, 10.1.1.255 is the broadcast, 10.1.0.0 is the network address and 10.1.2.1 is in the next subnet. Treating it like a /24 makes .0.255 look like a broadcast.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-011",
+    "section": "B",
+    "topic": "net2",
+    "q": "What is the network address of the host 192.168.10.77/26?",
+    "options": [
+      "192.168.10.0",
+      "192.168.10.96",
+      "192.168.10.127",
+      "192.168.10.64"
+    ],
+    "answer": 3,
+    "why": "Block size is 2^(32-26) = 64; 77 lies in the block 192.168.10.64 - 192.168.10.127, so the network address is 192.168.10.64. .127 is the broadcast of that block and .0 ignores the subnetting.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-012",
+    "section": "B",
+    "topic": "net2",
+    "q": "What is the broadcast address of the subnet containing 172.16.45.200/20?",
+    "options": [
+      "172.16.47.255",
+      "172.16.45.255",
+      "172.16.63.255",
+      "172.16.32.255"
+    ],
+    "answer": 0,
+    "why": "/20 gives blocks of 16 in the third octet: 45 falls in 32-47, so the network is 172.16.32.0 and the broadcast is 172.16.47.255. .45.255 treats it like a /24.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-013",
+    "section": "B",
+    "topic": "net2",
+    "q": "For the host 10.5.6.200/28, what are the first and last usable host addresses?",
+    "options": [
+      "10.5.6.192 and 10.5.6.207",
+      "10.5.6.193 and 10.5.6.207",
+      "10.5.6.192 and 10.5.6.206",
+      "10.5.6.193 and 10.5.6.206"
+    ],
+    "answer": 3,
+    "why": "The /28 block is 10.5.6.192 - 10.5.6.207. The first usable address is network+1 = 10.5.6.193 and the last is broadcast-1 = 10.5.6.206. Including the network or broadcast address itself is the usual error.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-014",
+    "section": "B",
+    "topic": "net2",
+    "q": "A Class C network 192.168.1.0 is subnetted with mask 255.255.255.240. How many subnets and how many usable hosts per subnet?",
+    "options": [
+      "16 subnets, 14 hosts",
+      "16 subnets, 16 hosts",
+      "14 subnets, 14 hosts",
+      "4 subnets, 14 hosts"
+    ],
+    "answer": 0,
+    "why": "240 borrows 4 host bits: 2^4 = 16 subnets; 4 host bits remain: 2^4 - 2 = 14 hosts. Giving 16 hosts forgets the -2.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-015",
+    "section": "B",
+    "topic": "net2",
+    "q": "The Class B network 172.16.0.0 is divided using a /20 mask. How many subnets are created and how many usable hosts does each have?",
+    "options": [
+      "16 subnets, 4094 hosts",
+      "16 subnets, 4096 hosts",
+      "4096 subnets, 14 hosts",
+      "20 subnets, 4094 hosts"
+    ],
+    "answer": 0,
+    "why": "/20 borrows 4 bits beyond the default /16, so 2^4 = 16 subnets; the host bits are 32-20 = 12, so 2^12 - 2 = 4094. Using the 4 borrowed bits for the host count mixes up network and host bits.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-016",
+    "section": "B",
+    "topic": "net2",
+    "q": "What is the longest prefix (smallest subnet) that can still hold at least 50 usable hosts?",
+    "options": [
+      "/27",
+      "/25",
+      "/26",
+      "/6"
+    ],
+    "answer": 2,
+    "why": "Need 2^h - 2 >= 50; h = 6 host bits (2^6-2 = 62), so the prefix is 32-6 = 26. /27 gives only 30 hosts, and /6 confuses host bits with prefix length.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-017",
+    "section": "B",
+    "topic": "net2",
+    "q": "A company needs at least 6 subnets from the Class C network 192.168.5.0. Which mask is the smallest change that works?",
+    "options": [
+      "255.255.255.192",
+      "255.255.255.240",
+      "255.255.255.224",
+      "255.255.255.248"
+    ],
+    "answer": 2,
+    "why": "2^2 = 4 subnets is not enough; borrowing 3 bits gives 2^3 = 8 subnets, mask /27 = 255.255.255.224 (30 hosts each). 240 also works but wastes more host space than required.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-018",
+    "section": "B",
+    "topic": "net2",
+    "q": "Host A has the address 192.168.5.70/26. Which of these hosts is NOT in the same subnet as A?",
+    "options": [
+      "192.168.5.130",
+      "192.168.5.65",
+      "192.168.5.100",
+      "192.168.5.126"
+    ],
+    "answer": 0,
+    "why": "A is in 192.168.5.64/26 (hosts .65 to .126). .65, .100 and .126 all lie in it, but .130 belongs to the next block 192.168.5.128/26.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-019",
+    "section": "B",
+    "topic": "net2",
+    "q": "Which address can be assigned to a host in the subnet 192.168.4.64/27?",
+    "options": [
+      "192.168.4.70",
+      "192.168.4.64",
+      "192.168.4.95",
+      "192.168.4.96"
+    ],
+    "answer": 0,
+    "why": "The block is 192.168.4.64 - 192.168.4.95: .64 is the network address, .95 the broadcast, and .96 belongs to the next subnet. Only .70 is a valid host.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-020",
+    "section": "B",
+    "topic": "net2",
+    "q": "The four networks 10.4.0.0/24, 10.4.1.0/24, 10.4.2.0/24 and 10.4.3.0/24 are summarised into one route. Which CIDR block does it?",
+    "options": [
+      "10.4.0.0/23",
+      "10.4.0.0/24",
+      "10.4.0.0/16",
+      "10.4.0.0/22"
+    ],
+    "answer": 3,
+    "why": "Four consecutive /24 blocks span 4*256 = 1024 addresses, which needs 2 fewer prefix bits: /22. /23 covers only two of them, and /16 over-summarises (65536 addresses).",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-021",
+    "section": "B",
+    "topic": "net2",
+    "q": "How many /26 subnets fit inside one /20 network?",
+    "options": [
+      "6",
+      "62",
+      "64",
+      "128"
+    ],
+    "answer": 2,
+    "why": "Each extra prefix bit doubles the count: 26-20 = 6 extra bits gives 2^6 = 64 subnets. Using 6 directly (just the bit count) or subtracting 2 from the subnet count are the common errors.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-022",
+    "section": "B",
+    "topic": "net2",
+    "q": "A /24 network 192.168.1.0 must serve LANs of 100, 50 and 25 hosts using VLSM. Which set of prefix lengths fits, in the same order?",
+    "options": [
+      "/26, /27, /28",
+      "/25, /26, /27",
+      "/25, /25, /26",
+      "/24, /25, /26"
+    ],
+    "answer": 1,
+    "why": "100 hosts needs 7 host bits (126), 50 needs 6 (62) and 25 needs 5 (30). So /25, /26 and /27 - which total 128+64+32 = 224 addresses and fit. Counting hosts without room for network/broadcast leads to /26-/28.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-023",
+    "section": "B",
+    "topic": "net2",
+    "q": "Using VLSM on 192.168.1.0/24, the first LAN (100 hosts) takes 192.168.1.0/25. Where does the block for the second LAN (50 hosts) start?",
+    "options": [
+      "192.168.1.100/26",
+      "192.168.1.128/26",
+      "192.168.1.64/26",
+      "192.168.1.129/25"
+    ],
+    "answer": 1,
+    "why": "The /25 occupies .0 to .127, so the next free address is .128, and 50 hosts needs a /26 (62 hosts), giving 192.168.1.128/26. Starting at .100 or .64 overlaps the first block.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-024",
+    "section": "B",
+    "topic": "net2",
+    "q": "Host 192.168.1.20/25 wants to send a packet to 192.168.1.200. What is true?",
+    "options": [
+      "They are in the same subnet, so it is delivered directly",
+      "They are in different subnets, so the packet must go via the default gateway",
+      "The packet is dropped because both addresses start with 192.168.1",
+      "It is sent as a broadcast on the local network"
+    ],
+    "answer": 1,
+    "why": "A /25 splits the last octet at 128: .20 is in 0-127 and .200 is in 128-255. Looking only at the first three octets (as with a /24) wrongly suggests the same network.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net2-025",
+    "section": "B",
+    "topic": "net2",
+    "q": "How many usable host addresses can a Class A network have?",
+    "options": [
+      "16777214",
+      "16777216",
+      "65534",
+      "16777215"
+    ],
+    "answer": 0,
+    "why": "Class A has 24 host bits: 2^24 = 16777216; minus network and broadcast gives 16777214. 2^16-2 is the Class B figure.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-001",
+    "section": "B",
+    "topic": "net3",
+    "q": "An IPv4 datagram of 3000 bytes (including its 20-byte header) must cross a link with MTU 1500. Into how many fragments is it split?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 2,
+    "why": "Each fragment can carry 1500-20 = 1480 data bytes (1480 rounded to a multiple of 8). The data is 3000-20 = 2980 bytes, and 2980/1480 = 2.01, so 3 fragments. Dividing 3000 by 1500 ignores the repeated headers and gives 2.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-002",
+    "section": "B",
+    "topic": "net3",
+    "q": "What is the Protocol Data Unit (PDU) at the Transport layer called?",
+    "options": [
+      "Segment",
+      "Packet",
+      "Frame",
+      "Bit"
+    ],
+    "answer": 0,
+    "why": "Transport: segment (TCP) or datagram (UDP); Network: packet; Data link: frame; Physical: bits. Packet is the network-layer name.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-003",
+    "section": "B",
+    "topic": "net3",
+    "q": "As data moves down the stack from the application, what is the correct sequence of PDUs?",
+    "options": [
+      "Data, packet, segment, frame, bits",
+      "Data, frame, packet, segment, bits",
+      "Data, segment, frame, packet, bits",
+      "Data, segment, packet, frame, bits"
+    ],
+    "answer": 3,
+    "why": "Each layer wraps the one above: Transport makes segments, Network makes packets, Data link makes frames and the Physical layer sends bits. Packet and segment are the pair most often swapped.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-004",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which OSI layer is responsible for encryption, decryption and compression of data?",
+    "options": [
+      "Session",
+      "Application",
+      "Presentation",
+      "Transport"
+    ],
+    "answer": 2,
+    "why": "Presentation translates data formats (ASCII/EBCDIC), encrypts/decrypts and compresses. Session only manages dialog and checkpoints.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-net3-005",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which OSI layer provides dialog control and checkpoints so that data can be retransmitted from the last checkpoint after a failure?",
+    "options": [
+      "Session",
+      "Transport",
+      "Presentation",
+      "Data link"
+    ],
+    "answer": 0,
+    "why": "The Session layer starts, manages and ends sessions and inserts synchronisation checkpoints. Transport provides end-to-end reliability, which makes it a tempting but wrong choice.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net3-006",
+    "section": "B",
+    "topic": "net3",
+    "q": "Logical (IP) addressing and routing of packets are the responsibility of which OSI layer?",
+    "options": [
+      "Data link",
+      "Transport",
+      "Network",
+      "Physical"
+    ],
+    "answer": 2,
+    "why": "The Network layer uses IP addresses to route packets between networks. Data link uses MAC (physical) addresses within a single network.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-007",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which of these is NOT a layer of the TCP/IP model?",
+    "options": [
+      "Internet",
+      "Presentation",
+      "Transport",
+      "Application"
+    ],
+    "answer": 1,
+    "why": "The TCP/IP model has Network access (link), Internet, Transport and Application layers; presentation and session functions are folded into the Application layer. Presentation exists only in OSI.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-net3-008",
+    "section": "B",
+    "topic": "net3",
+    "q": "The TCP/IP model has 4 layers. Which TCP/IP layer corresponds to the OSI Network layer?",
+    "options": [
+      "Transport layer",
+      "Internet layer",
+      "Network access layer",
+      "Application layer"
+    ],
+    "answer": 1,
+    "why": "IP, ICMP and routing live in the Internet layer, which matches OSI layer 3. Network access sounds like Network but maps to OSI layers 1-2.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-009",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which port number is used by HTTPS by default?",
+    "options": [
+      "80",
+      "443",
+      "21",
+      "25"
+    ],
+    "answer": 1,
+    "why": "HTTPS (HTTP over TLS) uses port 443; plain HTTP uses 80. 21 is FTP control and 25 is SMTP.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-net3-010",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which pairing of protocol and default port number is correct?",
+    "options": [
+      "SMTP - 110, DNS - 53, POP3 - 25",
+      "SMTP - 25, DNS - 53, POP3 - 110",
+      "SMTP - 25, DNS - 80, POP3 - 53",
+      "SMTP - 53, DNS - 25, POP3 - 110"
+    ],
+    "answer": 1,
+    "why": "SMTP (sending mail) uses 25, DNS uses 53 and POP3 (retrieving mail) uses 110. Swapping SMTP and POP3 is the typical mistake.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net3-011",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which protocol should replace Telnet (port 23) when a remote login must be encrypted, and on which default port does it run?",
+    "options": [
+      "SSH, port 22",
+      "FTP, port 21",
+      "SSH, port 23",
+      "HTTPS, port 443"
+    ],
+    "answer": 0,
+    "why": "Telnet sends everything, including passwords, in clear text; SSH provides the encrypted equivalent on port 22. Port 23 is Telnet's, not SSH's.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-net3-012",
+    "section": "B",
+    "topic": "net3",
+    "q": "A TCP sender uses a fixed window of 4 segments of 1000 bytes each and the round-trip time is 100 ms. What is the maximum throughput (window / RTT)?",
+    "options": [
+      "320 kbps",
+      "32 kbps",
+      "80 kbps",
+      "3200 kbps"
+    ],
+    "answer": 0,
+    "why": "Data per RTT = 4*1000 = 4000 bytes = 32000 bits; throughput = 32000/0.1 s = 320000 bps = 320 kbps. Using seconds instead of milliseconds (or the reverse) is off by a factor of 10, and forgetting the bytes-to-bits factor of 8 is the other classic slip.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-013",
+    "section": "B",
+    "topic": "net3",
+    "q": "A live video-conferencing application prefers UDP over TCP mainly because:",
+    "options": [
+      "UDP guarantees that no packet is ever lost",
+      "Low delay matters more than retransmitting lost packets",
+      "UDP encrypts the stream by default",
+      "UDP builds a connection before sending data"
+    ],
+    "answer": 1,
+    "why": "Retransmitting an old video frame arrives too late to be useful, so the small header and no handshake of UDP win. UDP offers no delivery guarantee at all, which is the common misconception.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-014",
+    "section": "B",
+    "topic": "net3",
+    "q": "What is the main job of the Domain Name System (DNS)?",
+    "options": [
+      "Translate an IP address into a MAC address",
+      "Translate a domain name into an IP address",
+      "Assign IP addresses to hosts automatically",
+      "Encrypt web traffic"
+    ],
+    "answer": 1,
+    "why": "DNS maps names such as www.example.com to IP addresses. Mapping IP to MAC is ARP and automatic address assignment is DHCP.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-015",
+    "section": "B",
+    "topic": "net3",
+    "q": "What are the three segments of the TCP three-way handshake, in order?",
+    "options": [
+      "SYN, ACK, SYN-ACK",
+      "ACK, SYN, SYN-ACK",
+      "SYN, SYN, ACK",
+      "SYN, SYN-ACK, ACK"
+    ],
+    "answer": 3,
+    "why": "The client sends SYN, the server answers SYN-ACK, and the client confirms with ACK. Putting a plain ACK before the server's SYN breaks the sequence.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-016",
+    "section": "B",
+    "topic": "net3",
+    "q": "A client opens a TCP connection by sending a SYN with initial sequence number 1000. What acknowledgement number does the server's SYN-ACK carry?",
+    "options": [
+      "1001",
+      "1000",
+      "1002",
+      "1100"
+    ],
+    "answer": 0,
+    "why": "A SYN consumes one sequence number, so the server acknowledges the next number it expects: 1000+1 = 1001. Repeating 1000 forgets that SYN counts as one unit.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-017",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which protocol is used to find the MAC address that belongs to a known IP address on the local network?",
+    "options": [
+      "DNS",
+      "DHCP",
+      "ICMP",
+      "ARP"
+    ],
+    "answer": 3,
+    "why": "Address Resolution Protocol broadcasts a who-has request for the IP and learns the owner's MAC address. DNS resolves names, not hardware addresses.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-018",
+    "section": "B",
+    "topic": "net3",
+    "q": "The four messages exchanged when a client obtains an address from a DHCP server are, in order:",
+    "options": [
+      "Discover, Offer, Request, Acknowledge",
+      "Offer, Discover, Request, Acknowledge",
+      "Discover, Request, Offer, Acknowledge",
+      "Request, Offer, Discover, Acknowledge"
+    ],
+    "answer": 0,
+    "why": "The client broadcasts Discover, the server Offers, the client Requests the offered address and the server Acknowledges (DORA). Offer cannot precede the Discover that triggers it.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-019",
+    "section": "B",
+    "topic": "net3",
+    "q": "Which statement about HTTP is correct?",
+    "options": [
+      "It keeps a permanent connection state between requests by design",
+      "It is used to send e-mail between mail servers",
+      "It runs at the Data link layer",
+      "It is stateless: each request is independent and the server keeps no memory of earlier ones"
+    ],
+    "answer": 3,
+    "why": "HTTP is an application-layer, stateless protocol; cookies or sessions add memory on top. E-mail transfer between servers is SMTP.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-020",
+    "section": "B",
+    "topic": "net3",
+    "q": "An HTTP response arrives with status code 404. What does it mean?",
+    "options": [
+      "The requested resource was not found on the server",
+      "The request succeeded",
+      "The server crashed with an internal error",
+      "The user must authenticate first"
+    ],
+    "answer": 0,
+    "why": "4xx codes are client-side errors and 404 means not found. 200 is success, 500 is an internal server error and 401 asks for authentication.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-021",
+    "section": "B",
+    "topic": "net3",
+    "q": "A mail client sends a message to the mail server and later downloads incoming mail. Which protocols are typically used for these two steps?",
+    "options": [
+      "POP3 to send, SMTP to receive",
+      "FTP to send, DNS to receive",
+      "SMTP to send, SMTP to receive from the mailbox",
+      "SMTP to send, POP3 or IMAP to receive"
+    ],
+    "answer": 3,
+    "why": "SMTP pushes mail towards the server; POP3/IMAP let the user pull mail from the mailbox. Reversing the two roles is the classic trap.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-022",
+    "section": "B",
+    "topic": "net3",
+    "q": "A sender appends an even-parity bit to the 7-bit data 1101011. Which 8-bit code word is transmitted?",
+    "options": [
+      "11010111",
+      "11010110",
+      "01101011",
+      "10101011"
+    ],
+    "answer": 0,
+    "why": "The data has 5 ones (odd), so the parity bit must be 1 to make the total number of ones even: 11010111. The code word 11010110 is what odd parity would give.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-023",
+    "section": "B",
+    "topic": "net3",
+    "q": "Using CRC with data word 1101 and generator polynomial 1011, what is the remainder (CRC bits) appended to the data?",
+    "options": [
+      "101",
+      "001",
+      "110",
+      "111"
+    ],
+    "answer": 1,
+    "why": "Append 3 zeros to get 1101000 and divide by 1011 using modulo-2 (XOR) division; the remainder is 001, so the sent codeword is 1101001. Using ordinary subtraction instead of XOR gives wrong remainders.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-024",
+    "section": "B",
+    "topic": "net3",
+    "q": "A code has minimum Hamming distance 5. How many bit errors can it always detect, and how many can it always correct?",
+    "options": [
+      "Detect 4, correct 2",
+      "Detect 5, correct 2",
+      "Detect 2, correct 4",
+      "Detect 4, correct 4"
+    ],
+    "answer": 0,
+    "why": "Detection needs d >= e+1, so e = d-1 = 4; correction needs d >= 2t+1, so t = (d-1)/2 = 2. Students often claim correction equals detection capability.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-net3-025",
+    "section": "B",
+    "topic": "net3",
+    "q": "What is the purpose of Network Address Translation (NAT) on a home router?",
+    "options": [
+      "Let many devices with private IP addresses share one public IP address",
+      "Convert domain names to IP addresses",
+      "Assign MAC addresses to devices",
+      "Encrypt traffic between two routers"
+    ],
+    "answer": 0,
+    "why": "NAT rewrites private source addresses to the router's public address (and back for replies), conserving public IPv4 addresses. Name resolution is DNS.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-big-001",
+    "section": "B",
+    "topic": "big",
+    "q": "A 1 TB (1024 x 1024 MB) data set is stored in HDFS with a 128 MB block size and replication factor 3. How many block replicas exist in the cluster in total?",
+    "options": [
+      "8192",
+      "16384",
+      "24576",
+      "3072"
+    ],
+    "answer": 2,
+    "why": "Blocks = 1048576/128 = 8192; with 3 copies of each, replicas = 8192*3 = 24576. 8192 counts distinct blocks only, and 3072 wrongly divides by 1024 instead of the block size.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-big-002",
+    "section": "B",
+    "topic": "big",
+    "q": "HDFS uses a block size of 128 MB. How many blocks are created for a single 650 MB file (ignore replication)?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "answer": 1,
+    "why": "650/128 = 5.08, so 5 full blocks plus a partial block: ceiling = 6. Integer division gives 5 and misses the last partial block.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-big-003",
+    "section": "B",
+    "topic": "big",
+    "q": "HDFS block size is 128 MB and replication factor is 3. How much raw disk space does a 500 MB file occupy in the cluster?",
+    "options": [
+      "1500 MB",
+      "1536 MB",
+      "500 MB",
+      "512 MB"
+    ],
+    "answer": 0,
+    "why": "HDFS stores only the actual data of the last block, not a full 128 MB, so the file takes 500 MB per copy and 500*3 = 1500 MB in total. Rounding up to full blocks gives 1536 MB, and ignoring replication gives 500 MB.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-big-004",
+    "section": "B",
+    "topic": "big",
+    "q": "A 900 MB file is stored in HDFS with 128 MB blocks. How much disk space does its last block occupy on each DataNode that holds it?",
+    "options": [
+      "128 MB",
+      "132 MB",
+      "116 MB",
+      "4 MB"
+    ],
+    "answer": 3,
+    "why": "900 = 7*128 + 4, so the 8th block holds only 4 MB and HDFS does not pad it. 128 MB assumes every block is full.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-big-005",
+    "section": "B",
+    "topic": "big",
+    "q": "In the MapReduce word-count job for the text \"to be or not to be\", what does the reducer output for the key \"to\"?",
+    "options": [
+      "(to, 1)",
+      "(to, 6)",
+      "(to, 2)",
+      "(to, be)"
+    ],
+    "answer": 2,
+    "why": "Map emits (word, 1) for every word; shuffle groups the values for to as [1, 1]; the reducer sums them to 2. (to, 1) is a single mapper output, not the final result.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-big-006",
+    "section": "B",
+    "topic": "big",
+    "q": "In an HDFS cluster, which component stores the metadata (file names, block locations) and which stores the actual data blocks?",
+    "options": [
+      "DataNode stores metadata; NameNode stores blocks",
+      "Both store only metadata",
+      "NameNode stores metadata; DataNodes store blocks",
+      "JobTracker stores metadata; NameNode stores blocks"
+    ],
+    "answer": 2,
+    "why": "The NameNode is the master holding the namespace and block map; DataNodes are the workers holding block replicas. Swapping the roles is the common error.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-big-007",
+    "section": "B",
+    "topic": "big",
+    "q": "Which of the following is an example of unstructured data?",
+    "options": [
+      "A table of employee ids and salaries in an RDBMS",
+      "A CSV file with fixed columns",
+      "A collection of customer-support call recordings",
+      "A SQL table of orders"
+    ],
+    "answer": 2,
+    "why": "Audio, video, images and free text have no predefined schema. Rows and columns in an RDBMS or CSV are structured; JSON/XML are semi-structured.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-big-008",
+    "section": "B",
+    "topic": "big",
+    "q": "Which type of NoSQL database is the best fit for storing and querying relationships in a social network (friends of friends)?",
+    "options": [
+      "Graph database",
+      "Key-value store",
+      "Document store",
+      "Column-family store"
+    ],
+    "answer": 0,
+    "why": "Graph databases such as Neo4j store nodes and edges and traverse relationships efficiently. A key-value store like Redis is good for simple lookups, which is why it is tempting.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-big-009",
+    "section": "B",
+    "topic": "big",
+    "q": "Which statement correctly contrasts a data warehouse with a data lake?",
+    "options": [
+      "A warehouse stores raw data in any format; a lake stores only structured tables",
+      "Both require data to be transformed before loading",
+      "A warehouse holds cleaned, structured data (schema-on-write); a lake holds raw data in any format (schema-on-read)",
+      "A lake can store only text files"
+    ],
+    "answer": 2,
+    "why": "Warehouses apply a schema when data is loaded, while lakes keep raw data and apply a schema when it is read. The reversed option is the typical trap.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-big-010",
+    "section": "B",
+    "topic": "big",
+    "q": "A bank must flag a fraudulent card transaction within milliseconds of it occurring. Which processing style is suitable?",
+    "options": [
+      "Batch processing with a nightly MapReduce job",
+      "Manual review of weekly reports",
+      "Stream processing",
+      "Monthly data warehouse ETL load"
+    ],
+    "answer": 2,
+    "why": "Real-time decisions need data to be processed as it arrives (for example Kafka with Spark Streaming). Batch jobs such as Hadoop MapReduce process large stored data sets later, which is too slow.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-001",
+    "section": "B",
+    "topic": "ai",
+    "q": "Which of the following correctly shows the relationship between AI, ML and DL?",
+    "options": [
+      "Deep learning is a subset of machine learning, which is a subset of AI",
+      "AI is a subset of machine learning, which is a subset of deep learning",
+      "Machine learning and AI are unrelated",
+      "Deep learning is a superset of AI"
+    ],
+    "answer": 0,
+    "why": "AI is the broadest field; ML lets systems learn from data; DL uses multi-layer neural networks within ML. Reversing the nesting is the common trap.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-002",
+    "section": "B",
+    "topic": "ai",
+    "q": "Grouping customers into segments using only their purchase data, with no labelled outcome, is an example of:",
+    "options": [
+      "Supervised learning (classification)",
+      "Unsupervised learning (clustering)",
+      "Supervised learning (regression)",
+      "Reinforcement learning"
+    ],
+    "answer": 1,
+    "why": "No labels means the algorithm must find structure itself, which is unsupervised clustering (for example k-means). Supervised learning needs labelled examples.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-003",
+    "section": "B",
+    "topic": "ai",
+    "q": "For TP = 40, FP = 10, FN = 20, TN = 30, what is the F1 score (the harmonic mean of precision and recall)?",
+    "options": [
+      "0.733",
+      "0.800",
+      "0.667",
+      "0.727"
+    ],
+    "answer": 3,
+    "why": "F1 = 2TP/(2TP+FP+FN) = 80/110 = 0.727. The arithmetic mean of precision 0.800 and recall 0.667 is 0.733, which is the tempting wrong answer; 0.800 and 0.667 are the two inputs themselves.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-004",
+    "section": "B",
+    "topic": "ai",
+    "q": "A model scores 99% on the training data but only 70% on unseen test data. This most likely indicates:",
+    "options": [
+      "Overfitting",
+      "Underfitting",
+      "A perfectly generalised model",
+      "Too little training accuracy"
+    ],
+    "answer": 0,
+    "why": "A large gap between training and test performance means the model memorised noise in the training set. Underfitting would show poor accuracy on both sets.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-005",
+    "section": "B",
+    "topic": "ai",
+    "q": "A spam filter gives TP = 40, FP = 10, FN = 20, TN = 30. What is its precision?",
+    "options": [
+      "0.67",
+      "0.70",
+      "0.75",
+      "0.80"
+    ],
+    "answer": 3,
+    "why": "Precision = TP/(TP+FP) = 40/50 = 0.80. 0.67 is the recall TP/(TP+FN) and 0.70 is the accuracy.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-006",
+    "section": "B",
+    "topic": "ai",
+    "q": "For the same spam filter (TP = 40, FP = 10, FN = 20, TN = 30), what is the recall?",
+    "options": [
+      "0.80",
+      "0.67",
+      "0.70",
+      "0.33"
+    ],
+    "answer": 1,
+    "why": "Recall = TP/(TP+FN) = 40/60 = 0.67 (it measures how many real spam mails were caught). 0.80 is precision and 0.33 is the miss rate.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-007",
+    "section": "B",
+    "topic": "ai",
+    "q": "A disease affects 10 out of 1000 patients. A model that always predicts healthy is tested. What are its accuracy and recall for the disease class?",
+    "options": [
+      "Accuracy 99%, recall 99%",
+      "Accuracy 99%, recall 0%",
+      "Accuracy 50%, recall 0%",
+      "Accuracy 1%, recall 100%"
+    ],
+    "answer": 1,
+    "why": "It is right on all 990 healthy patients (990/1000 = 99%) but finds none of the 10 sick ones (recall = 0/10 = 0). High accuracy on imbalanced data can hide a useless model.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-008",
+    "section": "B",
+    "topic": "ai",
+    "q": "In k-nearest neighbours with k = 3, a new point has neighbours labelled Red, Blue, Red. How is it classified?",
+    "options": [
+      "Blue",
+      "Cannot be decided because k is odd",
+      "Purple (average of the classes)",
+      "Red"
+    ],
+    "answer": 3,
+    "why": "KNN takes a majority vote among the k nearest points: Red 2 votes, Blue 1 vote, so Red. An odd k is chosen precisely to avoid ties in two-class problems.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-009",
+    "section": "B",
+    "topic": "ai",
+    "q": "Which statement about k-means and k-nearest neighbours is correct?",
+    "options": [
+      "Both are unsupervised",
+      "k-means is supervised; k-NN is unsupervised",
+      "Both need no data to train",
+      "k-means is unsupervised clustering; k-NN is supervised classification"
+    ],
+    "answer": 3,
+    "why": "k-means groups unlabelled data into k clusters, while k-NN needs labelled examples to vote on a class. The shared letter k makes students treat them as the same type.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ai-010",
+    "section": "B",
+    "topic": "ai",
+    "q": "What distinguishes deep learning from classical machine learning algorithms such as linear regression?",
+    "options": [
+      "It works only without data",
+      "It uses neural networks with many hidden layers that learn features automatically",
+      "It does not use training",
+      "It never needs labelled data"
+    ],
+    "answer": 1,
+    "why": "Deep learning stacks many layers of neurons, learning features directly from raw data such as images. It still requires training and usually a lot of data.",
+    "level": 2,
+    "src": "original"
+  }
+]

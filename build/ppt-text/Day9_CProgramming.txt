@@ -1,0 +1,73 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Functions / User Defined Functions
+• It is a set of instructions written to gather as a block to complete specific functionality.
+• Function can be reused.
+• It is a subprogram written to reduce complexity of source code
+• Function may or may not return value.
+• Function may or may not take argument
+• Function can return only one value at time
+• Function is building block of good top-down, structured code function as a "black box“
+• Writing function helps to
+•
+improve readability of source code
+•
+helps to reuse code
+•
+reduces complexity
+• Types of Functions
+• Library Functions
+• User Defined Functions
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+User Defined Functions
+• Function declaration / Prototype / Function Signature
+<return type> <functionName> ([<arg type>...]);
+• Function Definition
+<return type> < functionName > ([<arg type> <identifier>...])
+{
+}
+• Function Call
+<location> = < functionName >(<arg value/address>);
+• We can pass arguments to function using
+• pass by value
+•
+pass by address
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Function Argument Must Match
+• Type and number of arguments should
+match
+the function declaration
+• Return statement specifies return value, if any,
+and returns control to the point from which the
+function was invoked
+• Function's
+return
+value
+can
+be
+ignored
+(statement with no assignment)
+• Function cannot be defined within a function
+(can't nest definitions)
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

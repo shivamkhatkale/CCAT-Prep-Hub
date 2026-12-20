@@ -1,0 +1,1950 @@
+[
+  {
+    "id": "B-c1-001",
+    "section": "B",
+    "topic": "c1",
+    "q": "Which sequence correctly lists the stages that turn hello.c into an executable file?",
+    "options": [
+      "Compilation, preprocessing, linking, assembly",
+      "Linking, preprocessing, compilation, assembly",
+      "Preprocessing, compilation, assembly, linking",
+      "Assembly, preprocessing, compilation, linking"
+    ],
+    "answer": 2,
+    "why": "The preprocessor first expands #include and macros, the compiler turns the result into assembly, the assembler makes an object file, and the linker joins object files and libraries. A common slip is to put linking before assembly.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-002",
+    "section": "B",
+    "topic": "c1",
+    "q": "What is the output of the program?",
+    "code": "#define SQUARE(x) x * x\nint main(void) {\n    printf(\"%d\", SQUARE(2 + 3));\n    return 0;\n}",
+    "expect": "11",
+    "options": [
+      "11",
+      "25",
+      "10",
+      "13"
+    ],
+    "answer": 0,
+    "why": "A macro does plain text replacement, so SQUARE(2 + 3) becomes 2 + 3 * 2 + 3 = 2 + 6 + 3 = 11. A careless reader treats it like a function and answers 25. Writing ((x) * (x)) would fix it.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-003",
+    "section": "B",
+    "topic": "c1",
+    "q": "What is the output of the program?",
+    "code": "#define MAX(a, b) ((a) > (b) ? (a) : (b))\nint main(void) {\n    int i = 5, j = 3;\n    int m = MAX(i++, j);\n    printf(\"%d %d\", m, i);\n    return 0;\n}",
+    "expect": "6 7",
+    "options": [
+      "5 6",
+      "6 6",
+      "5 7",
+      "6 7"
+    ],
+    "answer": 3,
+    "why": "The macro argument i++ appears twice: ((i++) > (j) ? (i++) : (j)). The test uses 5 and makes i 6; the true branch evaluates i++ again, giving 6 and making i 7. Functions evaluate arguments once (5 6), macros do not.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-004",
+    "section": "B",
+    "topic": "c1",
+    "q": "A program calls a function that is declared in a header but never defined anywhere in the project. Which stage reports the error?",
+    "options": [
+      "The preprocessor",
+      "The linker (undefined reference)",
+      "The compiler, while checking syntax",
+      "The assembler"
+    ],
+    "answer": 1,
+    "why": "The declaration satisfies the compiler, so compilation succeeds and an object file is produced. Only the linker, which resolves function names to code, notices the missing definition and reports \"undefined reference\".",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-005",
+    "section": "B",
+    "topic": "c1",
+    "q": "What does the preprocessor do with the line #include <stdio.h>?",
+    "options": [
+      "Links the printf machine code into the executable at that line",
+      "Replaces the line with the text of the header file before compilation",
+      "Compiles stdio.h into a separate object file",
+      "Loads the standard library at run time"
+    ],
+    "answer": 1,
+    "why": "The preprocessor does textual substitution: the header text (declarations such as printf) is pasted in. The real library code is joined later by the linker, which is what students often confuse with #include.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-006",
+    "section": "B",
+    "topic": "c1",
+    "q": "What is the output of the program?",
+    "code": "#define SHOW(x) printf(#x \" = %d\\n\", x)\nint main(void) {\n    int a = 4;\n    SHOW(a * 2);\n    return 0;\n}",
+    "expect": "a * 2 = 8",
+    "options": [
+      "8 = 8",
+      "x = 8",
+      "a = 8",
+      "a * 2 = 8"
+    ],
+    "answer": 3,
+    "why": "The # operator turns the macro argument into a string literal, so #x becomes \"a * 2\" and the printf prints a * 2 = 8. Students who forget # think x is printed literally or that only the value appears.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-007",
+    "section": "B",
+    "topic": "c1",
+    "q": "What is the output of the program?",
+    "code": "#define JOIN(a, b) a##b\nint main(void) {\n    int xy = 7, x = 1, y = 2;\n    printf(\"%d\", JOIN(x, y));\n    return 0;\n}",
+    "expect": "7",
+    "options": [
+      "7",
+      "12",
+      "3",
+      "1 2"
+    ],
+    "answer": 0,
+    "why": "The ## operator pastes the two tokens into a single identifier xy, so the program prints the variable xy which is 7. It is not x then y, nor the sum x + y = 3.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-008",
+    "section": "B",
+    "topic": "c1",
+    "q": "What is the output of the program?",
+    "code": "#define N 5\n#undef N\nint main(void) {\n#ifdef N\n    printf(\"defined\");\n#else\n    printf(\"undefined\");\n#endif\n    printf(\" end\");\n    return 0;\n}",
+    "expect": "undefined end",
+    "options": [
+      "defined end",
+      "defined",
+      "undefined end",
+      "undefined"
+    ],
+    "answer": 2,
+    "why": "#undef removes the macro, so #ifdef N is false and only the #else branch is compiled. The trailing printf(\" end\") is outside the conditional and always runs, so the second tempting option misses it.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-009",
+    "section": "B",
+    "topic": "c1",
+    "q": "What happens when this program is compiled?",
+    "code": "#define SIZE 10;\nint main(void) {\n    int arr[SIZE];\n    arr[0] = 1;\n    printf(\"%d\", arr[0]);\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It compiles and prints 1",
+      "It compiles with a warning and arr has 10 elements",
+      "Run-time error when arr[0] is assigned",
+      "Compile-time error, because the macro expands to \"10;\""
+    ],
+    "answer": 3,
+    "why": "The macro includes the semicolon, so the declaration becomes int arr[10;]; which is a syntax error found during compilation. Macros are not statements, so a trailing semicolon in #define is a classic bug.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-010",
+    "section": "B",
+    "topic": "c1",
+    "q": "Which of the following is NOT done by the C preprocessor?",
+    "options": [
+      "Macro expansion",
+      "Type checking of expressions",
+      "Removing comments",
+      "Conditional compilation with #if and #ifdef"
+    ],
+    "answer": 1,
+    "why": "The preprocessor works on text only: it strips comments, expands macros, includes files and handles conditional compilation. Type checking is a job of the compiler proper, which is why macros are not type safe.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-011",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program? (64-bit system)",
+    "code": "int main(void) {\n    char ch = 65;\n    int x = 9;\n    printf(\"%zu %zu \", sizeof(ch), sizeof('A'));\n    printf(\"%zu %zu \", sizeof(65), sizeof(++x));\n    printf(\"%d\", x);\n    return 0;\n}",
+    "expect": "1 4 4 4 9",
+    "options": [
+      "1 1 4 4 9",
+      "1 4 4 4 10",
+      "1 4 4 4 9",
+      "1 1 2 2 10"
+    ],
+    "answer": 2,
+    "why": "In C a character constant such as 'A' has type int, so sizeof('A') is 4 while sizeof(ch) is 1. sizeof does not evaluate its operand, so ++x never runs and x stays 9. (Adapted from the institute twister; its key C is correct.)",
+    "level": 3,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-012",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    unsigned char c = 255;\n    c++;\n    printf(\"%d\", c);\n    return 0;\n}",
+    "expect": "0",
+    "options": [
+      "0",
+      "256",
+      "255",
+      "-1"
+    ],
+    "answer": 0,
+    "why": "An unsigned char holds 0 to 255 and wraps around modulo 256, so 255 + 1 becomes 0. The value 256 cannot be stored in 8 bits.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-013",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    float f = 5 / 2;\n    printf(\"%.1f\", f);\n    return 0;\n}",
+    "expect": "2.0",
+    "options": [
+      "2.0",
+      "2.5",
+      "2",
+      "3.0"
+    ],
+    "answer": 0,
+    "why": "5 / 2 is integer division and gives 2 before it is stored in the float. The decimal point is only shown because of %.1f. Declaring f as float does not make the division floating-point.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-014",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = -1;\n    unsigned int b = 1;\n    if (a < b)\n        printf(\"less\");\n    else\n        printf(\"greater\");\n    return 0;\n}",
+    "expect": "greater",
+    "options": [
+      "less",
+      "equal",
+      "greater",
+      "Compile-time error"
+    ],
+    "answer": 2,
+    "why": "In a mixed signed/unsigned comparison the int is converted to unsigned, so -1 becomes 4294967295, which is larger than 1. Most students compare -1 and 1 mathematically and answer less.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-015",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the following program?",
+    "code": "int main()\n{\n    char boolean[][6] = {\"TRUE\", \"FALSE\"};\n    printf(\"%s\", boolean[(unsigned int)-1 == ~0]);\n}",
+    "expect": "FALSE",
+    "options": [
+      "0",
+      "FALSE",
+      "1",
+      "Run time error"
+    ],
+    "answer": 1,
+    "why": "~0 is the int -1; in the comparison it is converted to unsigned int, giving the same value as (unsigned int)-1, so the comparison is 1 and boolean[1] is \"FALSE\". The expression picks an array row, it does not print 0 or 1. (Official C-DAC sample, key C confirmed by running.)",
+    "level": 2,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-c1-016",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the following program?",
+    "code": "int main()\n{\n    char answer[][4] = {\"NO\", \"YES\"};\n    printf(\"%s\", answer[(unsigned short)-1 == 65535]);\n    return 0;\n}",
+    "expect": "YES",
+    "options": [
+      "NO",
+      "1",
+      "Run time error",
+      "YES"
+    ],
+    "answer": 3,
+    "why": "Converting -1 to unsigned short gives 65535, and the promoted comparison with 65535 is true (1), so row 1 \"YES\" is printed. The expression is an array index, not the printed value. (Adapted from the official C-DAC sample question.)",
+    "level": 2,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-c1-017",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 010 + 0x10 + 10;\n    printf(\"%d\", a);\n    return 0;\n}",
+    "expect": "34",
+    "options": [
+      "36",
+      "28",
+      "34",
+      "30"
+    ],
+    "answer": 2,
+    "why": "010 is octal (8), 0x10 is hexadecimal (16) and 10 is decimal, so the sum is 8 + 16 + 10 = 34. Treating the leading 0 as decimal gives the tempting 36.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-018",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    char c = 'a' + 1;\n    printf(\"%c %d\", c, c);\n    return 0;\n}",
+    "expect": "b 98",
+    "options": [
+      "b 98",
+      "a 97",
+      "b 97",
+      "98 b"
+    ],
+    "answer": 0,
+    "why": "'a' is 97, so 'a' + 1 is 98 which is the character 'b'. %c shows the character and %d shows the code. Mixing up the two specifiers gives 98 b.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-019",
+    "section": "B",
+    "topic": "c2",
+    "q": "Which of the following is a valid C identifier?",
+    "options": [
+      "2total",
+      "total-2",
+      "float",
+      "_total2"
+    ],
+    "answer": 3,
+    "why": "An identifier must begin with a letter or underscore, contain only letters, digits and underscores, and must not be a keyword. 2total starts with a digit, total-2 contains a minus sign and float is a keyword.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-020",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the result of the following program on a standard compiler?",
+    "code": "#include <stdio.h>\n#include <limits.h>\nint main(void) {\n    int x = INT_MAX;\n    x = x + 1;\n    printf(\"%d\", x);\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "-2147483648 on every compiler",
+      "Undefined behaviour (signed integer overflow)",
+      "2147483648",
+      "0"
+    ],
+    "answer": 1,
+    "why": "Signed integer overflow is undefined in C. Many machines wrap to -2147483648, but the standard does not guarantee it and optimisers may assume it never happens. Unsigned types, by contrast, wrap predictably.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-021",
+    "section": "B",
+    "topic": "c2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    char a = 1, b = 2;\n    printf(\"%zu\", sizeof(a + b));\n    return 0;\n}",
+    "expect": "4",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "8"
+    ],
+    "answer": 1,
+    "why": "Operands of + smaller than int are promoted to int first, so a + b has type int and sizeof gives 4 on a typical machine. The tempting answer 1 assumes the result stays a char.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-022",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%d %x %o\", 64, 64, 64);\n    return 0;\n}",
+    "expect": "64 40 100",
+    "options": [
+      "64 64 64",
+      "64 100 40",
+      "40 40 100",
+      "64 40 100"
+    ],
+    "answer": 3,
+    "why": "64 in hexadecimal is 0x40 and in octal is 0100, so %x prints 40 and %o prints 100. Swapping the two bases gives the tempting 64 100 40.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-023",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"ans1=%d ans2=%x ans3=%o\", 064, 064, 064);\n    return 0;\n}",
+    "expect": "ans1=52 ans2=34 ans3=64",
+    "options": [
+      "ans1=52 ans2=34 ans3=64",
+      "ans1=52 ans2=52 ans3=64",
+      "ans1=64 ans2=64 ans3=64",
+      "ans1=34 ans2=52 ans3=64"
+    ],
+    "answer": 0,
+    "why": "064 is an octal literal equal to 6*8+4 = 52. In hexadecimal 52 is 0x34, and printing it with %o gives back 64. Treating 064 as decimal gives 64 everywhere. (Institute twister; key A confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-024",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program? (the letters mark the field edges)",
+    "code": "int main(void) {\n    printf(\"a%5db%-5dc%05dd\", 42, 42, 42);\n    return 0;\n}",
+    "expect": "a   42b42   c00042d",
+    "options": [
+      "a42   b   42c00042d",
+      "a   42b   42c00042d",
+      "a   42b42   c00042d",
+      "a42   b42   c42   d"
+    ],
+    "answer": 2,
+    "why": "%5d right-aligns in width 5, %-5d left-aligns (pads on the right) and %05d pads with zeros. The minus flag means left-justify, a common mix-up.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-025",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int n = printf(\"Hello\");\n    printf(\" %d\", n);\n    return 0;\n}",
+    "expect": "Hello 5",
+    "options": [
+      "5",
+      "Hello",
+      "Hello 6",
+      "Hello 5"
+    ],
+    "answer": 3,
+    "why": "printf returns the number of characters it printed, which is 5 for \"Hello\". Counting the string terminator would give 6, but the null byte is never counted.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-026",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%.2f|%.1f|%5.1f|\", 3.14159, 0.25 * 3, 9.96);\n    return 0;\n}",
+    "expect": "3.14|0.8| 10.0|",
+    "options": [
+      "3.14|0.7| 9.9|",
+      "3.14|0.8| 10.0|",
+      "3.15|0.8|10.0|",
+      "3.14|0.75| 9.96|"
+    ],
+    "answer": 1,
+    "why": "The precision after the dot sets the digits after the decimal point and rounds: 3.14159 gives 3.14, 0.75 gives 0.8 and 9.96 gives 10.0. The %5.1f then pads to width 5, leaving one leading space. Truncating instead of rounding gives 0.7 and 9.9.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-027",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"A%sB%.3sC%5.2sD\", \"computer\", \"computer\", \"computer\");\n    return 0;\n}",
+    "expect": "AcomputerBcomC   coD",
+    "options": [
+      "AcomputerBcompCco   D",
+      "AcomputBcomCcoD",
+      "AcomputerBcomC   coD",
+      "AcomputerBcomCcoD"
+    ],
+    "answer": 2,
+    "why": "A precision on %s limits how many characters are printed, so %.3s gives com. %5.2s first cuts the string to co and then right-aligns it in width 5, giving three spaces then co.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-028",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%c%c%c\", 72, 105, 33);\n    return 0;\n}",
+    "expect": "Hi!",
+    "options": [
+      "Hi!",
+      "72105 33",
+      "H i !",
+      "721 0533"
+    ],
+    "answer": 0,
+    "why": "The codes 72, 105 and 33 are the ASCII values of H, i and !. %c converts an integer code to a character, and no spaces appear between conversions.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-029",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the result of this statement?",
+    "code": "int a = 5;\nprintf(\"%d %d %d\", a, a++, a);",
+    "noRun": true,
+    "options": [
+      "Undefined behaviour (a is read and modified with no sequencing)",
+      "Prints 5 5 6",
+      "Prints 6 5 6",
+      "Prints 5 6 6"
+    ],
+    "answer": 0,
+    "why": "The order of evaluating function arguments is unspecified and a is both modified and read without a sequence point, so the program has no defined output. Different compilers print different values; no single answer such as 5 5 6 is guaranteed.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-030",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%d\", printf(\"ab\"));\n    return 0;\n}",
+    "expect": "ab2",
+    "options": [
+      "2ab",
+      "ab",
+      "ab2",
+      "a2b"
+    ],
+    "answer": 2,
+    "why": "The inner printf runs first because its return value is needed as an argument; it prints ab and returns 2. The outer printf then prints 2, so the screen shows ab2.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-031",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%d%%|%*d|\", 50, 4, 7);\n    return 0;\n}",
+    "expect": "50%|   7|",
+    "options": [
+      "50%|   4|",
+      "50%|   7|",
+      "50%|  47|",
+      "5%|   7|"
+    ],
+    "answer": 1,
+    "why": "%% prints one literal percent sign. In %*d the width comes from the argument list (4), so the next value 7 is printed right-aligned in a field of four characters.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-032",
+    "section": "B",
+    "topic": "c3",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%d\", 'A' + 1);\n    printf(\" %c\", 'A' + 1);\n    return 0;\n}",
+    "expect": "66 B",
+    "options": [
+      "B B",
+      "66 66",
+      "A1 B",
+      "66 B"
+    ],
+    "answer": 3,
+    "why": "'A' is the int 65, so 'A' + 1 is 66. %d prints the number, while %c prints the character with code 66, which is B.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-033",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is the output of the program? (sscanf reads from a string exactly as scanf reads from the keyboard)",
+    "code": "int main(void) {\n    int a, b;\n    sscanf(\"10 20 30\", \"%d %d\", &a, &b);\n    printf(\"%d\", a + b);\n    return 0;\n}",
+    "expect": "30",
+    "options": [
+      "60",
+      "10",
+      "30",
+      "1020"
+    ],
+    "answer": 2,
+    "why": "The format has only two %d conversions, so only 10 and 20 are read and 30 is ignored. The sum is 30; students add all three numbers and answer 60.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-034",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int n = 7;\n    int r = sscanf(\"abc\", \"%d\", &n);\n    printf(\"%d %d\", r, n);\n    return 0;\n}",
+    "expect": "0 7",
+    "options": [
+      "0 7",
+      "1 0",
+      "0 0",
+      "-1 7"
+    ],
+    "answer": 0,
+    "why": "The text abc does not match %d, so no conversion happens: sscanf returns 0 and n keeps its old value 7. EOF (-1) is returned only when input ends before the first conversion.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-035",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    char s[20];\n    sscanf(\"hello world\", \"%s\", s);\n    printf(\"[%s]\", s);\n    return 0;\n}",
+    "expect": "[hello]",
+    "options": [
+      "[hello world]",
+      "[world]",
+      "[h]",
+      "[hello]"
+    ],
+    "answer": 3,
+    "why": "%s stops reading at the first whitespace character, so only hello is stored. To read a whole line you need fgets or a scanset such as %[^\\n].",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-036",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    char x, y;\n    sscanf(\"a b\", \"%c%c\", &x, &y);\n    printf(\"%d\", y);\n    return 0;\n}",
+    "expect": "32",
+    "options": [
+      "98",
+      "32",
+      "97",
+      "0"
+    ],
+    "answer": 1,
+    "why": "%c does not skip white space, so y receives the space after a (ASCII 32), not b. A space before %c in the format (\" %c\") would skip it. Printing y with %d shows 32.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-037",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 0, b = 0;\n    int r = sscanf(\"25,30\", \"%d %d\", &a, &b);\n    printf(\"%d %d %d\", r, a, b);\n    return 0;\n}",
+    "expect": "1 25 0",
+    "options": [
+      "2 25 30",
+      "1 25 0",
+      "1 25 30",
+      "2 25 0"
+    ],
+    "answer": 1,
+    "why": "After 25 is read, the format expects whitespace and then an integer, but the next character is a comma, so reading stops. Only one item was assigned: r = 1, a = 25 and b keeps 0. The format would need \"%d,%d\" to read both.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-038",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 0, b = 0;\n    sscanf(\"1 2 3\", \"%*d %d\", &a);\n    printf(\"%d %d\", a, b);\n    return 0;\n}",
+    "expect": "2 0",
+    "options": [
+      "1 0",
+      "1 2",
+      "3 0",
+      "2 0"
+    ],
+    "answer": 3,
+    "why": "The * in %*d means read the value and discard it, so 1 is skipped and the next %d stores 2 into a. Students assume the first number always goes into the first variable.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-039",
+    "section": "B",
+    "topic": "c4",
+    "q": "Why is the variable declared as int, not char, in: int c; while ((c = getchar()) != EOF) { ... }",
+    "options": [
+      "EOF is a negative int that must be distinguishable from every valid character code",
+      "getchar returns a float value",
+      "A char cannot store letters",
+      "EOF is the character with code 255 only"
+    ],
+    "answer": 0,
+    "why": "getchar returns an int so that it can return any character as a non-negative value plus the special value EOF (usually -1). Storing it in a char can make a real character look like EOF, or EOF look like a character when char is unsigned.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-040",
+    "section": "B",
+    "topic": "c4",
+    "q": "What is wrong with this program?",
+    "code": "int main(void) {\n    int n;\n    scanf(\"%d\", n);\n    printf(\"%d\", n);\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "Nothing, it reads and prints n correctly",
+      "The format should be %i",
+      "scanf is given n instead of &n, which is undefined behaviour",
+      "printf must use &n"
+    ],
+    "answer": 2,
+    "why": "scanf stores the value at an address, so it needs &n. Passing n passes its (garbage) value as if it were a pointer, which usually crashes. Many students think scanf only needs the variable name, as printf does.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-041",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 7 / 2, b = 7 % 2, c = -7 / 2;\n    printf(\"%d %d %d\", a, b, c);\n    return 0;\n}",
+    "expect": "3 1 -3",
+    "options": [
+      "3.5 1 -3.5",
+      "3 1 -4",
+      "4 1 -4",
+      "3 1 -3"
+    ],
+    "answer": 3,
+    "why": "Integer division discards the fraction and C99 truncates toward zero, so 7/2 = 3 and -7/2 = -3. The remainder of 7 % 2 is 1. Rounding or flooring gives the tempting -4.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-042",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a, b;\n    a = (2, 3);\n    b = (5, ++a);\n    printf(\"a = %d b = %d\", a, b);\n    return 0;\n}",
+    "expect": "a = 4 b = 4",
+    "options": [
+      "a = 3 b = 5",
+      "a = 4 b = 4",
+      "a = 4 b = 5",
+      "a = 2 b = 5"
+    ],
+    "answer": 1,
+    "why": "The comma operator evaluates both operands and yields the right one, so a = 3, then ++a makes a 4 and b becomes 4. The tempting 5 is the discarded left operand. (Institute twister, key A confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-043",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int num1 = 0, num2 = -1, num3 = -2, num4 = 1, ans;\n    ans = num1++ || num2++ && ++num4 || num3++;\n    printf(\"%d %d %d %d %d\", num1, num2, num3, num4, ans);\n    return 0;\n}",
+    "expect": "1 0 -2 2 1",
+    "options": [
+      "0 0 -2 2 1",
+      "1 0 -1 2 0",
+      "1 0 -2 2 1",
+      "1 0 -2 2 0"
+    ],
+    "answer": 2,
+    "why": "&& binds tighter than ||. num1++ gives 0 (then num1 = 1); next, num2++ gives -1 (true, num2 = 0) and ++num4 gives 2, so the && is true and the || chain short-circuits before num3++. ans = 1. (Institute twister, key D confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-044",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 5, b = 0;\n    if (b != 0 && a / b > 1)\n        printf(\"yes\");\n    else\n        printf(\"no\");\n    return 0;\n}",
+    "expect": "no",
+    "options": [
+      "no",
+      "yes",
+      "Run-time error: division by zero",
+      "Compile-time error"
+    ],
+    "answer": 0,
+    "why": "The left operand of && is false, so the right operand is never evaluated and the division by zero never happens. Students who ignore short-circuit evaluation expect a crash.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-045",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int x = 0, y = 0;\n    int r = (x++ > 0) && (y++ > 0);\n    printf(\"%d %d %d\", r, x, y);\n    return 0;\n}",
+    "expect": "0 1 0",
+    "options": [
+      "0 1 0",
+      "0 1 1",
+      "1 1 1",
+      "0 0 0"
+    ],
+    "answer": 0,
+    "why": "x++ > 0 compares the old value 0, which is false, though x becomes 1. The && short-circuits, so y++ is never executed and y stays 0.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-046",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 10, b = 20;\n    int c = a > b ? a : b > 15 ? 1 : 2;\n    printf(\"%d\", c);\n    return 0;\n}",
+    "expect": "1",
+    "options": [
+      "10",
+      "20",
+      "1",
+      "2"
+    ],
+    "answer": 2,
+    "why": "The conditional operator groups right to left: a > b ? a : (b > 15 ? 1 : 2). a > b is false, then b > 15 is true, so the result is 1. Reading it left to right gives the wrong picks 10 or 20.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-047",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 5;\n    a += 3 * 2;\n    a -= 1;\n    a *= 2;\n    printf(\"%d\", a);\n    return 0;\n}",
+    "expect": "20",
+    "options": [
+      "16",
+      "20",
+      "11",
+      "22"
+    ],
+    "answer": 1,
+    "why": "a += 3 * 2 adds 6 (a = 11), a -= 1 gives 10, and a *= 2 gives 20. The right side of a compound assignment is evaluated fully first, so a += 3 * 2 is not (a + 3) * 2.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-048",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 3, b = 4;\n    if (a = b)\n        printf(\"equal %d\", a);\n    else\n        printf(\"different %d\", a);\n    return 0;\n}",
+    "expect": "equal 4",
+    "options": [
+      "different 3",
+      "equal 3",
+      "different 4",
+      "equal 4"
+    ],
+    "answer": 3,
+    "why": "The condition uses assignment, not comparison: a = b stores 4 into a and the value 4 is true, so the if branch runs and prints equal 4. It is a classic typo for ==.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-049",
+    "section": "B",
+    "topic": "c5",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    double d = 10 / 4 + 10 / 4.0;\n    printf(\"%.1f\", d);\n    return 0;\n}",
+    "expect": "4.5",
+    "options": [
+      "5.0",
+      "2.5",
+      "4.5",
+      "4.0"
+    ],
+    "answer": 2,
+    "why": "10 / 4 is integer division = 2, while 10 / 4.0 is floating-point = 2.5. The sum is 4.5. If both were floating the answer would be 5.0.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-050",
+    "section": "B",
+    "topic": "c5",
+    "q": "Which of the following is a compile-time (syntax) error rather than a run-time or logic error?",
+    "options": [
+      "Missing semicolon at the end of a statement",
+      "Dividing an integer by zero",
+      "Using < instead of <= so the loop runs once too few",
+      "Reading a file that does not exist"
+    ],
+    "answer": 0,
+    "why": "Compile-time errors are rule violations the compiler detects, such as a missing semicolon. Division by zero and missing files appear when the program runs, and a wrong operator is a logic error that the compiler cannot detect.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-051",
+    "section": "B",
+    "topic": "c5",
+    "q": "Which operator has the lowest precedence among those listed?",
+    "options": [
+      "Assignment (=)",
+      "Logical OR (||)",
+      "Conditional (?:)",
+      "Comma operator (,)"
+    ],
+    "answer": 3,
+    "why": "The comma operator ranks below assignment, which ranks below ?:, which ranks below ||. That is why int a = (1, 2) needs parentheses and why a = 1, 2 sets a to 1.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-052",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%d %d %d\", 6 & 3, 6 | 3, 6 ^ 3);\n    return 0;\n}",
+    "expect": "2 7 5",
+    "options": [
+      "3 6 5",
+      "2 7 5",
+      "2 7 4",
+      "2 5 7"
+    ],
+    "answer": 1,
+    "why": "6 = 110 and 3 = 011 in binary. AND gives 010 = 2, OR gives 111 = 7 and XOR gives 101 = 5. Mixing up OR and XOR (7 vs 5) is the usual slip.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-053",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    printf(\"%d %d\", 1 << 4, 100 >> 3);\n    return 0;\n}",
+    "expect": "16 12",
+    "options": [
+      "4 33",
+      "16 12",
+      "16 13",
+      "8 12"
+    ],
+    "answer": 1,
+    "why": "Left-shifting by n multiplies by 2^n: 1 << 4 = 16. Right-shifting by n divides by 2^n and drops the fraction: 100 / 8 = 12 (12.5 truncated). Rounding up gives 13.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-054",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int x = 5;\n    printf(\"%d %d\", ~x, -x - 1);\n    return 0;\n}",
+    "expect": "-6 -6",
+    "options": [
+      "-5 5",
+      "5 6",
+      "-6 -4",
+      "-6 -6"
+    ],
+    "answer": 3,
+    "why": "On a two's-complement machine ~x equals -x - 1, so ~5 is -6. A student who treats ~ as negation gives -5.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-055",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i = 5;\n    int a = i++;\n    int b = ++i;\n    printf(\"%d %d %d\", a, b, i);\n    return 0;\n}",
+    "expect": "5 7 7",
+    "options": [
+      "5 7 7",
+      "5 6 7",
+      "6 7 7",
+      "5 7 6"
+    ],
+    "answer": 0,
+    "why": "a = i++ stores the old value 5 and then i becomes 6; b = ++i increments first to 7 and stores 7. So a = 5, b = 7, i = 7. Post-increment uses the value before the change.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-056",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int count = 0;\n    unsigned int n = 255;\n    while (n) {\n        count += n & 1;\n        n >>= 1;\n    }\n    printf(\"%d\", count);\n    return 0;\n}",
+    "expect": "8",
+    "options": [
+      "7",
+      "255",
+      "8",
+      "1"
+    ],
+    "answer": 2,
+    "why": "The loop counts set bits: 255 is 11111111 in binary, which contains eight 1 bits. It is not a count of loop iterations beyond that, and not the value of n.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-057",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int n = 16;\n    printf(\"%d %d\", (n & (n - 1)) == 0, (12 & 11) == 0);\n    return 0;\n}",
+    "expect": "1 0",
+    "options": [
+      "0 1",
+      "1 1",
+      "0 0",
+      "1 0"
+    ],
+    "answer": 3,
+    "why": "A power of two has a single set bit, so n & (n-1) is 0 for 16 (10000 & 01111) and gives 1. For 12 (1100) and 11 (1011) the AND is 1000 = 8, so the second test is 0.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-058",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 5, b = 9;\n    a = a ^ b;\n    b = a ^ b;\n    a = a ^ b;\n    printf(\"%d %d\", a, b);\n    return 0;\n}",
+    "expect": "9 5",
+    "options": [
+      "5 9",
+      "9 5",
+      "12 12",
+      "0 0"
+    ],
+    "answer": 1,
+    "why": "The three XOR steps swap a and b without a temporary: a = 12, b = 12 ^ 9 = 5, a = 12 ^ 5 = 9. So a = 9 and b = 5, the swapped values.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-059",
+    "section": "B",
+    "topic": "c6",
+    "q": "What does the statement i = i++ + ++i; do?",
+    "code": "int i = 5;\ni = i++ + ++i;\nprintf(\"%d\", i);",
+    "noRun": true,
+    "options": [
+      "It always prints 12",
+      "It always prints 11",
+      "Undefined behaviour (i modified twice without a sequence point)",
+      "It always prints 13"
+    ],
+    "answer": 2,
+    "why": "i is modified twice between sequence points, so the C standard gives no defined value. Different compilers print 11, 12 or 13, which is why the \"always prints 12\" answer, from left-to-right reasoning, is wrong.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-060",
+    "section": "B",
+    "topic": "c6",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    unsigned char c = 0x81;\n    printf(\"%d %d\", c >> 1, (c << 1) & 0xFF);\n    return 0;\n}",
+    "expect": "64 2",
+    "options": [
+      "64 2",
+      "129 258",
+      "64 258",
+      "63 2"
+    ],
+    "answer": 0,
+    "why": "0x81 is 129 (10000001). Shifting right by 1 gives 64. The left shift is done in int (258) and the mask 0xFF keeps only the low byte, giving 2. Forgetting the integer promotion would suggest an overflow of the char.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-061",
+    "section": "B",
+    "topic": "c7",
+    "q": "What will be the output of the following program?",
+    "code": "#include <stdio.h>\nvoid main()\n{\n    int n = 0;\n    if (n++) {\n        printf(\"C-DAC\");\n    }\n    else if (n--) {\n        printf(\"ACTS\");\n    }\n}",
+    "expect": "ACTS",
+    "options": [
+      "ACTS",
+      "C-DAC",
+      "C-DAC ACTS",
+      "Error"
+    ],
+    "answer": 0,
+    "why": "n++ yields the old value 0 (false) and n becomes 1. The else-if tests n-- which yields 1 (true) and prints ACTS; only one branch of an if / else-if chain runs, so C-DAC ACTS is wrong. (Official C-DAC sample, key B confirmed by running.)",
+    "level": 2,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-c1-062",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i = 1, j = 2;\n    switch (i) {\n    default: printf(\"Pune\");\n        break;\n    case 1 + 1 - 1: printf(\"Karad \");\n    case 'j': printf(\"Market\");\n        break;\n    }\n    return 0;\n}",
+    "expect": "Karad Market",
+    "options": [
+      "Pune",
+      "Karad",
+      "Karad Market",
+      "Compile-time error"
+    ],
+    "answer": 2,
+    "why": "The switch value is 1, which matches case 1+1-1 (a constant expression). There is no break after Karad, so execution falls through into case 'j' and prints Market, then breaks. default is only used when nothing matches. (Based on an institute twister, key C.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-063",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int k = 1;\n    switch (k++) {\n    default: printf(\"0\");\n    case 1: case 2: printf(\"2\");\n    case 3 * 0: printf(\"1\");\n    }\n    return 0;\n}",
+    "expect": "21",
+    "options": [
+      "12",
+      "21",
+      "0",
+      "2"
+    ],
+    "answer": 1,
+    "why": "k++ yields 1 so control jumps to case 1, prints 2, and falls through (no break) into case 3*0 which prints 1. default is placed first but is skipped because case 1 matched. The institute key D (21) is correct.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-064",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int one, two = 1, three;\n    if (three = (two == 0));\n    one = 5; two = 3;\n    printf(\"%d %d %d\", three, two, one);\n    return 0;\n}",
+    "expect": "0 3 5",
+    "options": [
+      "1 1 5",
+      "0 1 5",
+      "0 3 garbage",
+      "0 3 5"
+    ],
+    "answer": 3,
+    "why": "The semicolon right after the if makes its body empty, so one = 5 and two = 3 always execute. three is assigned (two == 0), i.e. 0. The institute key D (0 3 5) is correct.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-065",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 1, b = 1, c;\n    if (c = b < 0) a = 5;\n    else if (b == 0) a = 7;\n    else a = 9;\n    printf(\"%d %d\", a, c);\n    return 0;\n}",
+    "expect": "9 0",
+    "options": [
+      "5 0",
+      "7 0",
+      "9 0",
+      "5 1"
+    ],
+    "answer": 2,
+    "why": "Precedence makes it c = (b < 0), which is 0, so the first branch is skipped. b == 0 is also false, so the else gives a = 9. Output 9 0. (Institute twister, key A confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-066",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int x = 2;\n    switch (x) {\n    case 1: printf(\"one \");\n    case 2: printf(\"two \");\n    case 3: printf(\"three \");\n    default: printf(\"other\");\n    }\n    return 0;\n}",
+    "expect": "two three other",
+    "options": [
+      "two three other",
+      "two",
+      "two three",
+      "one two three other"
+    ],
+    "answer": 0,
+    "why": "Execution starts at case 2 and, without break statements, falls through every following label including default. Students who think each case stops by itself answer just two.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-067",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int x = 5;\n    switch (x) {\n    case 1: printf(\"A\");\n    default: printf(\"B\");\n    case 2: printf(\"C\"); break;\n    case 3: printf(\"D\");\n    }\n    return 0;\n}",
+    "expect": "BC",
+    "options": [
+      "B",
+      "C",
+      "BCD",
+      "BC"
+    ],
+    "answer": 3,
+    "why": "No case equals 5, so control goes to default and prints B. It then falls through into case 2 (printing C) until the break. default does not have to be the last label.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-068",
+    "section": "B",
+    "topic": "c7",
+    "q": "What happens when this program is compiled?",
+    "code": "int main(void) {\n    int x = 3, y = 3;\n    switch (x) {\n    case 1: printf(\"one\"); break;\n    case y: printf(\"y\"); break;\n    }\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It prints y",
+      "Compile-time error: case label must be a constant expression",
+      "It prints nothing",
+      "Run-time error because y is a variable"
+    ],
+    "answer": 1,
+    "why": "Each case label must be an integer constant expression known at compile time. A variable, even one initialised to 3, is not allowed, so the compiler rejects the program.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-069",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 10;\n    if (a > 5)\n        if (a > 15)\n            printf(\"big\");\n        else\n            printf(\"small\");\n    return 0;\n}",
+    "expect": "small",
+    "options": [
+      "big",
+      "small",
+      "nothing is printed",
+      "bigsmall"
+    ],
+    "answer": 1,
+    "why": "An else attaches to the nearest unmatched if, here the inner if (a > 15). Since a > 5 is true and a > 15 is false, the else prints small. Judging by indentation would suggest the else belongs to the outer if.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-070",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i = 3;\n    switch (i) {\n    case 1: printf(\"a\");\n    case 2: { printf(\"b\"); break; }\n    case 3: { printf(\"c\"); }\n    case 4: printf(\"d\"); break;\n    case 5: printf(\"e\");\n    }\n    return 0;\n}",
+    "expect": "cd",
+    "options": [
+      "c",
+      "cde",
+      "bcd",
+      "cd"
+    ],
+    "answer": 3,
+    "why": "case 3 prints c; the braces end the block but do not stop fall-through, so case 4 prints d and its break ends the switch. A break inside the braces of case 2 only affects case 2.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-071",
+    "section": "B",
+    "topic": "c7",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a = 5;\n    if (a > 3) printf(\"X\");\n    else if (a > 1) printf(\"Y\");\n    if (a > 4) printf(\"Z\");\n    else printf(\"W\");\n    return 0;\n}",
+    "expect": "XZ",
+    "options": [
+      "XZ",
+      "X",
+      "XYZ",
+      "XW"
+    ],
+    "answer": 0,
+    "why": "The first if / else-if chain prints only X (the Y branch is skipped). The second if is a separate statement: a > 4 is true so Z is printed. An else only belongs to the if directly above it.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-072",
+    "section": "B",
+    "topic": "c7",
+    "q": "Which data type is NOT allowed in the controlling expression of a C switch statement?",
+    "options": [
+      "char",
+      "int",
+      "float",
+      "enum"
+    ],
+    "answer": 2,
+    "why": "The switch expression must have an integer type (char, int, enum and so on). Floating-point and string values cannot be used, because case labels must be integer constants.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-073",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i;\n    for (i = 0; i < 5; i++)\n        ;\n    printf(\"%d\", i);\n    return 0;\n}",
+    "expect": "5",
+    "options": [
+      "4",
+      "0",
+      "Nothing is printed",
+      "5"
+    ],
+    "answer": 3,
+    "why": "The loop body is the empty statement, so the loop only increments i until the test i < 5 fails at i = 5. After the loop i is 5, not 4.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-074",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i;\n    for (i = 1; i <= 10; i++) {\n        if (i % 3 == 0)\n            continue;\n        if (i > 7)\n            break;\n        printf(\"%d \", i);\n    }\n    return 0;\n}",
+    "expect": "1 2 4 5 7",
+    "options": [
+      "1 2 4 5 7 8",
+      "1 2 4 5 7",
+      "1 2 3 4 5 6 7",
+      "1 2 4 5"
+    ],
+    "answer": 1,
+    "why": "continue skips multiples of 3 (3 and 6); when i reaches 8, break ends the loop before printing it. The loop therefore prints 1 2 4 5 7.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-075",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i = 0;\n    while (i++ < 3)\n        printf(\"%d \", i);\n    printf(\"| %d\", i);\n    return 0;\n}",
+    "expect": "1 2 3 | 4",
+    "options": [
+      "0 1 2 | 3",
+      "1 2 3 | 3",
+      "1 2 3 | 4",
+      "0 1 2 3 | 4"
+    ],
+    "answer": 2,
+    "why": "The test uses the old value then increments, so the body sees i = 1, 2, 3. On the fourth test 3 < 3 is false but i++ still makes i 4, so the final print shows 4.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-076",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int itr = 0;\n    for (; itr++ < 0; printf(\"%d\", itr))\n        ;\n    printf(\"%d\", itr);\n    return 0;\n}",
+    "expect": "1",
+    "options": [
+      "1",
+      "0",
+      "Nothing is printed",
+      "01"
+    ],
+    "answer": 0,
+    "why": "The test 0 < 0 is false immediately, so the body and the third expression never run; the post-increment still makes itr 1, which the last printf shows. (Institute twister, key B confirmed by running.)",
+    "level": 3,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-077",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int j;\n    for (j = 0; j++ <= 4;)\n        printf(\"j = %d \", j++);\n    return 0;\n}",
+    "expect": "j = 1 j = 3 j = 5",
+    "options": [
+      "j = 1 j = 3 j = 5",
+      "j = 1 j = 3",
+      "j = 0 j = 2 j = 4",
+      "j = 1 j = 2 j = 3"
+    ],
+    "answer": 0,
+    "why": "Each pass the test increments j once and the printf post-increments it again, so j advances by 2 per pass: tests at 0, 2, 4 pass (j becomes 1, 3, 5 in the body) and the test at 6 fails. (Institute twister, key A confirmed by running.)",
+    "level": 3,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-078",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i, j;\n    for (i = 1; i <= 3; i++)\n        for (j = 1; j <= i; j++)\n            printf(\"%d\", j);\n    return 0;\n}",
+    "expect": "112123",
+    "options": [
+      "123123",
+      "111222",
+      "112123",
+      "123"
+    ],
+    "answer": 2,
+    "why": "The inner loop runs from 1 to i for each i, printing 1, then 12, then 123, which joins to 112123. A full 1-to-3 inner loop would give 123123.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-079",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i, count = 0;\n    for (i = 0; i < 20; i += 3)\n        count++;\n    printf(\"%d %d\", count, i);\n    return 0;\n}",
+    "expect": "7 21",
+    "options": [
+      "6 18",
+      "7 21",
+      "7 20",
+      "6 21"
+    ],
+    "answer": 1,
+    "why": "i takes the values 0, 3, 6, 9, 12, 15, 18 (seven iterations) and then 21, where the test fails. Counting only the multiples that are below 18 gives the tempting 6.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-080",
+    "section": "B",
+    "topic": "c8",
+    "q": "How many times does the loop body run? The program prints that count.",
+    "code": "int main(void) {\n    int i, count = 0;\n    for (i = 10; i > 0; i /= 2)\n        count++;\n    printf(\"%d\", count);\n    return 0;\n}",
+    "expect": "4",
+    "options": [
+      "3",
+      "5",
+      "10",
+      "4"
+    ],
+    "answer": 3,
+    "why": "i goes 10, 5, 2, 1 (integer division) and then 0, so the body runs 4 times. Students often forget that 5 / 2 is 2 in integer arithmetic.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-081",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i = 0;\n    while (1) {\n        if (i == 3)\n            break;\n        i++;\n    }\n    printf(\"%d\", i);\n    return 0;\n}",
+    "expect": "3",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "The loop never ends"
+    ],
+    "answer": 2,
+    "why": "while (1) loops forever unless it is broken out of; break executes when i becomes 3, so the printf shows 3.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-082",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i, j;\n    for (i = 0; i < 3; i++) {\n        for (j = 0; j < 3; j++) {\n            if (j == 1)\n                break;\n            printf(\"%d%d \", i, j);\n        }\n    }\n    return 0;\n}",
+    "expect": "00 10 20",
+    "options": [
+      "00 10 20",
+      "00 01 10 11 20 21",
+      "00 10",
+      "00 01 02"
+    ],
+    "answer": 0,
+    "why": "break leaves only the innermost loop. For each i, j = 0 is printed and then j = 1 breaks out of the inner loop, so the outer loop continues and prints 00 10 20.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-083",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i = 0;\n    do\n        printf(\"%d\", i);\n    while (i++ < 2);\n    return 0;\n}",
+    "expect": "012",
+    "options": [
+      "01",
+      "0123",
+      "12",
+      "012"
+    ],
+    "answer": 3,
+    "why": "The body prints i first, then the test compares the old i and increments. The prints are 0, 1, 2; at i = 2 the test 2 < 2 fails (and i becomes 3), ending the loop.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-084",
+    "section": "B",
+    "topic": "c8",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int n = 0;\n    for (int i = 0; i < 3; i++)\n        for (int j = 0; j < 3; j++) {\n            if (i == j)\n                continue;\n            n++;\n        }\n    printf(\"%d\", n);\n    return 0;\n}",
+    "expect": "6",
+    "options": [
+      "9",
+      "6",
+      "3",
+      "0"
+    ],
+    "answer": 1,
+    "why": "Of the 9 (i, j) pairs, the 3 with i == j are skipped by continue, so n is incremented 9 - 3 = 6 times.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-085",
+    "section": "B",
+    "topic": "c8",
+    "q": "What does an infinite loop written as for(;;) mean in C?",
+    "options": [
+      "It is a syntax error because the condition is missing",
+      "An empty condition is treated as true, so the loop runs until a break, return or exit",
+      "It never executes the body",
+      "It executes exactly once"
+    ],
+    "answer": 1,
+    "why": "In a for statement all three expressions are optional, and a missing condition is taken as true. for(;;) is therefore a valid infinite loop, a common alternative to while(1).",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-086",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int add(int a, int b) { return a + b; }\nint main(void) {\n    printf(\"%d\", add(add(1, 2), add(3, 4)));\n    return 0;\n}",
+    "expect": "10",
+    "options": [
+      "6",
+      "7",
+      "3",
+      "10"
+    ],
+    "answer": 3,
+    "why": "The inner calls are evaluated first: add(1,2) = 3 and add(3,4) = 7, and the outer call adds them to get 10.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-087",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "void change(int x) { x = 99; }\nint main(void) {\n    int n = 5;\n    change(n);\n    printf(\"%d\", n);\n    return 0;\n}",
+    "expect": "5",
+    "options": [
+      "5",
+      "99",
+      "0",
+      "Garbage value"
+    ],
+    "answer": 0,
+    "why": "C passes arguments by value, so the function changes only its own copy of x. n in main keeps the value 5. Passing &n and using a pointer would be needed to change it.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-088",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int f(int n) {\n    if (n == 0) return 0;\n    return n + f(n - 1);\n}\nint main(void) {\n    printf(\"%d\", f(5));\n    return 0;\n}",
+    "expect": "15",
+    "options": [
+      "10",
+      "5",
+      "15",
+      "120"
+    ],
+    "answer": 2,
+    "why": "f(5) = 5 + 4 + 3 + 2 + 1 + 0 = 15, the sum of the first five integers. The product 120 would be the factorial, not the sum.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-089",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int fact(int n) {\n    return n <= 1 ? 1 : n * fact(n - 1);\n}\nint main(void) {\n    printf(\"%d %d\", fact(5), fact(0));\n    return 0;\n}",
+    "expect": "120 1",
+    "options": [
+      "120 0",
+      "24 1",
+      "720 1",
+      "120 1"
+    ],
+    "answer": 3,
+    "why": "fact(5) = 5*4*3*2*1 = 120. The base case n <= 1 returns 1 for fact(0), because 0! = 1; answering 0 is the common slip.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-090",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "void show(int n) {\n    if (n > 0) {\n        show(n - 1);\n        printf(\"%d \", n);\n    }\n}\nint main(void) {\n    show(3);\n    return 0;\n}",
+    "expect": "1 2 3",
+    "options": [
+      "3 2 1",
+      "1 2 3",
+      "3 2 1 0",
+      "0 1 2 3"
+    ],
+    "answer": 1,
+    "why": "The recursive call comes before the printf, so the deepest call (n = 1) prints first as the calls return: 1 2 3. Moving the printf above the call would give 3 2 1.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-091",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "void show(int n) {\n    if (n > 0) {\n        printf(\"%d \", n);\n        show(n - 1);\n        printf(\"%d \", n);\n    }\n}\nint main(void) {\n    show(3);\n    return 0;\n}",
+    "expect": "3 2 1 1 2 3",
+    "options": [
+      "3 2 1",
+      "3 2 1 0 1 2 3",
+      "3 2 1 1 2 3",
+      "1 2 3 3 2 1"
+    ],
+    "answer": 2,
+    "why": "Each call prints n on the way down (3 2 1), and when the recursion unwinds it prints n again in reverse order (1 2 3). Output 3 2 1 1 2 3.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-092",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int testDemo(int, int);\nint main(void) {\n    int you = 64, me = 32;\n    int we = testDemo(you, me);\n    printf(\"%d %d %d\", me, you, we);\n    return 0;\n}\nint testDemo(int me, int you) {\n    me = me + you;\n    return me - you;\n    you = you - me;\n    return me + you;\n}",
+    "expect": "32 64 64",
+    "options": [
+      "32 64 64",
+      "32 64 32",
+      "64 64 32",
+      "64 32 64"
+    ],
+    "answer": 0,
+    "why": "The parameters are copies, so me and you in main stay 32 and 64. Inside, me becomes 64 + 32 = 96 and the first return gives 96 - 32 = 64, so we = 64. Statements after a return never execute. (Institute twister, key D confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-093",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the difference between a function declaration (prototype) and a function definition?",
+    "options": [
+      "A declaration only tells the compiler the name, parameter types and return type; the definition also supplies the body",
+      "A declaration allocates memory for the function code; a definition does not",
+      "A definition is optional if a declaration exists",
+      "They are identical and the compiler ignores the declaration"
+    ],
+    "answer": 0,
+    "why": "A prototype lets the compiler check calls before it has seen the function body. Only the definition contains the code, and it must exist somewhere or the linker reports an undefined reference.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-094",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int fib(int n) {\n    if (n < 2) return n;\n    return fib(n - 1) + fib(n - 2);\n}\nint main(void) {\n    printf(\"%d\", fib(7));\n    return 0;\n}",
+    "expect": "13",
+    "options": [
+      "21",
+      "8",
+      "13",
+      "34"
+    ],
+    "answer": 2,
+    "why": "The sequence fib(0..7) is 0 1 1 2 3 5 8 13, so fib(7) = 13. Starting the sequence from 1 and 1 as index 1 and 2 gives the off-by-one answers 8 or 21.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-095",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int count = 0;\nint h(int n) {\n    count++;\n    if (n <= 1) return 1;\n    return h(n - 1) + h(n - 2);\n}\nint main(void) {\n    h(4);\n    printf(\"%d\", count);\n    return 0;\n}",
+    "expect": "9",
+    "options": [
+      "4",
+      "9",
+      "5",
+      "15"
+    ],
+    "answer": 1,
+    "why": "The call tree of h(4) is: h(4) -> h(3), h(2); h(3) -> h(2), h(1); each h(2) -> h(1), h(0). Counting all nodes gives 9 calls. Counting only the depth gives the tempting 4.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-096",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the return type of a function declared as: void swap(int *a, int *b)?",
+    "options": [
+      "int",
+      "A pointer to int",
+      "The value of a",
+      "It returns nothing"
+    ],
+    "answer": 3,
+    "why": "void as a return type means the function returns no value. It may still change the caller's variables through the pointer parameters, which is the point of the swap.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-097",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "void swap(int *a, int *b) {\n    int t = *a; *a = *b; *b = t;\n}\nint main(void) {\n    int x = 1, y = 2;\n    swap(&x, &y);\n    printf(\"%d %d\", x, y);\n    return 0;\n}",
+    "expect": "2 1",
+    "options": [
+      "1 2",
+      "2 2",
+      "2 1",
+      "1 1"
+    ],
+    "answer": 2,
+    "why": "The function receives the addresses of x and y, so writing through the pointers changes the caller's variables. After the swap x is 2 and y is 1; a pass-by-value swap would leave them unchanged.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-098",
+    "section": "B",
+    "topic": "c9",
+    "q": "What is the output of the program?",
+    "code": "int f(int n) {\n    static int s = 0;\n    s += n;\n    return s;\n}\nint main(void) {\n    printf(\"%d \", f(1));\n    printf(\"%d \", f(2));\n    printf(\"%d\", f(3));\n    return 0;\n}",
+    "expect": "1 3 6",
+    "options": [
+      "1 3 6",
+      "1 2 3",
+      "1 3 5",
+      "1 1 1"
+    ],
+    "answer": 0,
+    "why": "The static variable s is initialised only once and keeps its value between calls: 0+1 = 1, 1+2 = 3, 3+3 = 6. A normal local variable would give 1 2 3.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-099",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i;\n    for (i = 0; i < 3; i++) {\n        static int c = 0;\n        c++;\n        printf(\"%d \", c);\n    }\n    return 0;\n}",
+    "expect": "1 2 3",
+    "options": [
+      "1 1 1",
+      "0 1 2",
+      "3 3 3",
+      "1 2 3"
+    ],
+    "answer": 3,
+    "why": "A static local is created and initialised once and keeps its value across iterations, so c counts 1, 2, 3. An automatic variable would restart at 0 each time and print 1 1 1.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-100",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int num;\nint function(int n) {\n    int num = 10;\n    return num;\n}\nint main(void) {\n    printf(\"%d %d\", num, function(20));\n    return 0;\n}",
+    "expect": "0 10",
+    "options": [
+      "10 0",
+      "0 10",
+      "0 20",
+      "20 0"
+    ],
+    "answer": 1,
+    "why": "The global num is zero-initialised, while the local num inside the function shadows it and is returned as 10. The parameter 20 is unused. (Institute twister, key C confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-101",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int no1 = 17, no2 = 71;\nvoid swapping(void) {\n    int temp = no2;\n    no2 = no1;\n    no1 = temp;\n}\nint main(void) {\n    int no1 = 17, no2 = 71;\n    printf(\"%d %d \", no1, no2);\n    swapping();\n    printf(\"%d %d\", no1, no2);\n    return 0;\n}",
+    "expect": "17 71 17 71",
+    "options": [
+      "17 71 71 17",
+      "17 71 17 71",
+      "71 17 71 17",
+      "17 17 17 17"
+    ],
+    "answer": 1,
+    "why": "main has its own local no1 and no2 that hide the globals, so swapping() swaps only the globals and main prints its locals unchanged. (Institute twister, key B confirmed by running.)",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-c1-102",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int x = 10;\nint main(void) {\n    int x = 20;\n    {\n        int x = 30;\n        printf(\"%d \", x);\n    }\n    printf(\"%d\", x);\n    return 0;\n}",
+    "expect": "30 20",
+    "options": [
+      "10 20",
+      "30 30",
+      "20 20",
+      "30 20"
+    ],
+    "answer": 3,
+    "why": "An inner block variable hides the outer one only inside that block. Inside the braces x is 30; after the block ends the main-level x (20) is visible again. The global 10 is hidden throughout main.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-103",
+    "section": "B",
+    "topic": "c10",
+    "q": "Which storage class is the default for a variable declared inside a function without any keyword?",
+    "options": [
+      "auto",
+      "static",
+      "extern",
+      "register"
+    ],
+    "answer": 0,
+    "why": "Local variables are automatic by default: they are created when the block is entered and destroyed when it exits. static and extern must be written explicitly.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-104",
+    "section": "B",
+    "topic": "c10",
+    "q": "What does the extern keyword do when used as: extern int count;?",
+    "options": [
+      "Defines count and initialises it to zero in this file",
+      "Makes count visible only inside this file",
+      "Declares that count is defined elsewhere, without allocating storage here",
+      "Allocates count on the stack"
+    ],
+    "answer": 2,
+    "why": "extern announces a variable defined in another translation unit (or later in this one) and reserves no storage here. The linker connects the declaration to the real definition. File-private linkage is what static gives.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-105",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the effect of declaring a global variable or function as static?",
+    "options": [
+      "It becomes visible to all source files in the program",
+      "It is stored in a CPU register",
+      "It is allocated on the heap",
+      "It gets internal linkage: visible only inside the same source file"
+    ],
+    "answer": 3,
+    "why": "At file scope, static restricts the name to its translation unit, so other files cannot link to it. This is different from static inside a function, which changes lifetime and not visibility.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-106",
+    "section": "B",
+    "topic": "c10",
+    "q": "Which statement about the register storage class is correct?",
+    "options": [
+      "A register variable is guaranteed to live in a CPU register",
+      "You cannot take the address of a register variable with &",
+      "A register variable keeps its value between function calls",
+      "A register variable is zero-initialised by default"
+    ],
+    "answer": 1,
+    "why": "register is only a hint to the compiler, so storage in a CPU register is not guaranteed. A register variable has no guaranteed memory address, so &x is a compile-time error, and it is an automatic variable (garbage if uninitialised).",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-107",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int f(void) {\n    static int x = 5;\n    x++;\n    return x;\n}\nint main(void) {\n    int a = f();\n    int b = f();\n    printf(\"%d %d\", a, b);\n    return 0;\n}",
+    "expect": "6 7",
+    "options": [
+      "5 6",
+      "6 6",
+      "6 7",
+      "5 5"
+    ],
+    "answer": 2,
+    "why": "The static x is initialised to 5 only once; the first call increments it to 6 and returns 6, and the second call increments again to 7. A reader who re-initialises on each call answers 6 6.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-108",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int x = 5;\nvoid show(void) { printf(\"%d \", x); }\nint main(void) {\n    int x = 10;\n    show();\n    {\n        extern int x;\n        printf(\"%d\", x);\n    }\n    return 0;\n}",
+    "expect": "5 5",
+    "options": [
+      "5 5",
+      "5 10",
+      "10 10",
+      "10 5"
+    ],
+    "answer": 0,
+    "why": "show() reads the global x = 5. Inside the block, extern int x re-declares the name x to refer to the global, hiding main's local 10, so the printf also prints 5.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-109",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "int *p(void) {\n    static int v = 7;\n    return &v;\n}\nint main(void) {\n    int *q = p();\n    *q += 1;\n    printf(\"%d\", *p());\n    return 0;\n}",
+    "expect": "8",
+    "options": [
+      "8",
+      "7",
+      "0",
+      "Undefined behaviour"
+    ],
+    "answer": 0,
+    "why": "A static local lives for the whole program, so returning its address is valid and q points to it. Writing through q changes v to 8, and the second call to p() returns the same address, so 8 is printed. Returning the address of an automatic local would be the real bug.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-c1-110",
+    "section": "B",
+    "topic": "c10",
+    "q": "What is the output of the program?",
+    "code": "void f(void) {\n    int a = 0;\n    static int b = 0;\n    a++; b++;\n    printf(\"%d%d \", a, b);\n}\nint main(void) {\n    f(); f(); f();\n    return 0;\n}",
+    "expect": "11 12 13",
+    "options": [
+      "11 22 33",
+      "11 11 11",
+      "11 12 13",
+      "13 13 13"
+    ],
+    "answer": 2,
+    "why": "a is automatic and restarts at 0 on each call so it is always 1. b is static and accumulates 1, 2, 3. The pairs printed are 11, 12 and 13.",
+    "level": 2,
+    "src": "original"
+  }
+]

@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "A-q1-001",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Rs. 5400 is divided among A, B and C in the ratio 2 : 3 : 4. What is B's share?",
+  "options": [
+   "Rs. 2400",
+   "Rs. 1200",
+   "Rs. 2700",
+   "Rs. 1800"
+  ],
+  "answer": 3,
+  "why": "Total parts = 2+3+4 = 9, so one part = 5400/9 = 600. B gets 3 parts = 1800. Trap: Rs. 2400 is C's share (largest part) and Rs. 2700 comes from dividing by 2 instead of by the sum of the ratio parts.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-002",
+  "section": "A",
+  "topic": "apt2",
+  "q": "What is the average of the first 20 positive even numbers?",
+  "options": [
+   "20",
+   "10.5",
+   "21",
+   "22"
+  ],
+  "answer": 2,
+  "why": "Sum of first n even numbers = n(n+1) = 20x21 = 420, and 420/20 = 21. Trap: 20 or 10.5 come from confusing with the average of 1..20 or of the first 20 natural numbers.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-003",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The average age of 8 members of a club is 40 years. A member aged 48 leaves and is replaced by a new member aged 32. What is the new average age?",
+  "options": [
+   "36",
+   "24",
+   "39",
+   "38"
+  ],
+  "answer": 3,
+  "why": "Total age falls by 48-32 = 16, so the average falls by 16/8 = 2, giving 38. Trap: dividing the change by 4 (or by nothing) gives 36 or 24 instead of dividing by the number of members, 8.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-004",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The price of sugar rises by 25%. By what percent must a family cut its consumption so that its monthly spending on sugar stays the same?",
+  "options": [
+   "25%",
+   "33.33%",
+   "20%",
+   "15%"
+  ],
+  "answer": 2,
+  "why": "Expenditure = price x quantity. New price = 125% of old, so quantity must be 100/125 = 80% of old, a cut of 20%. Trap: 25% is the rise percentage, but the cut is calculated on the NEW (higher) price base, so it is smaller.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-005",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The population of a village is 20000. It increases by 10% in one year and then decreases by 10% in the next year. What is the population after two years?",
+  "options": [
+   "20000",
+   "19000",
+   "19600",
+   "19800"
+  ],
+  "answer": 3,
+  "why": "20000 x 1.10 = 22000; 22000 x 0.90 = 19800. Equivalent to a net change of -(10x10)/100 = -1%. Trap: assuming +10% and -10% cancel and giving 20000, because the second percentage is on the new, larger base.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-006",
+  "section": "A",
+  "topic": "apt2",
+  "q": "In an election between two candidates, the winner got 55% of the total valid votes and won by 2000 votes. How many valid votes were polled?",
+  "options": [
+   "40000",
+   "36364",
+   "20000",
+   "10000"
+  ],
+  "answer": 2,
+  "why": "Winner 55%, loser 45%, margin = 10% of total = 2000, so total = 20000. Trap: using 55%-50% = 5% as the margin gives 40000; the margin is the difference of the two candidates' shares (55-45).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-007",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A 40-litre mixture of milk and water has milk and water in the ratio 3 : 2. How many litres of water must be added to make the ratio of milk to water 1 : 1?",
+  "options": [
+   "8",
+   "6",
+   "10",
+   "16"
+  ],
+  "answer": 0,
+  "why": "Milk = 40x3/5 = 24 L, water = 16 L. For 1 : 1 water must also be 24 L, so add 24-16 = 8 L. Trap: 16 is the water already present, and 10 is a wrong ratio-share guess; milk quantity never changes.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-008",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Rice costing Rs. 40 per kg is mixed with rice costing Rs. 55 per kg to get a mixture worth Rs. 46 per kg. In what ratio (cheaper : dearer) should they be mixed?",
+  "options": [
+   "2 : 3",
+   "2 : 5",
+   "3 : 5",
+   "3 : 2"
+  ],
+  "answer": 3,
+  "why": "By alligation: cheaper : dearer = (55-46) : (46-40) = 9 : 6 = 3 : 2. Trap: crossing the differences the wrong way gives 2 : 3; the quantity of cheaper rice must be larger because 46 is nearer 40.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-009",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A father is 3 times as old as his son. After 12 years he will be twice as old as his son. What is the son's present age?",
+  "options": [
+   "10 years",
+   "12 years",
+   "9 years",
+   "36 years"
+  ],
+  "answer": 1,
+  "why": "Let son = x, father = 3x. 3x+12 = 2(x+12) gives x = 12. Check: father 36, son 12; after 12 years 48 and 24. Trap: 36 is the father's age, found by answering the wrong person.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-010",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The ages of A and B are in the ratio 4 : 5. After 5 years the ratio of their ages becomes 5 : 6. What is A's present age?",
+  "options": [
+   "16 years",
+   "20 years",
+   "25 years",
+   "24 years"
+  ],
+  "answer": 1,
+  "why": "Let ages be 4k and 5k: (4k+5)/(5k+5) = 5/6, so 24k+30 = 25k+25 and k = 5. A = 20, B = 25. Trap: 25 is B's age; 24 comes from adding 5 to A's age (the age after 5 years is 25, not 24).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-011",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A invests Rs. 20000 for 12 months and B invests Rs. 30000 for 6 months in a business. Out of a profit of Rs. 21000, what is A's share?",
+  "options": [
+   "Rs. 12000",
+   "Rs. 8400",
+   "Rs. 14000",
+   "Rs. 10500"
+  ],
+  "answer": 0,
+  "why": "Profit is shared in the ratio of capital x time: 20000x12 : 30000x6 = 240000 : 180000 = 4 : 3, so A gets 4/7 of 21000 = 12000. Trap: using only capital (2 : 3) gives Rs. 8400; using only time (2 : 1) gives Rs. 14000.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-012",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Section A has 30 students with an average mark of 60 and Section B has 20 students with an average mark of 70. What is the average mark of all 50 students?",
+  "options": [
+   "64",
+   "65",
+   "66",
+   "62"
+  ],
+  "answer": 0,
+  "why": "Weighted average = (30x60 + 20x70)/50 = 3200/50 = 64. Trap: the simple mean (60+70)/2 = 65 ignores that Section A has more students.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-013",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The average of five consecutive odd numbers is 31. What is the largest of these numbers?",
+  "options": [
+   "33",
+   "35",
+   "37",
+   "39"
+  ],
+  "answer": 1,
+  "why": "The average of an odd number of consecutive terms is the middle term, 31. The numbers are 27, 29, 31, 33, 35, so the largest is 35. Trap: 33 is only the next term after the middle one.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-014",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The average of five numbers is 27. When one number is removed, the average of the remaining four becomes 25. What is the number removed?",
+  "options": [
+   "29",
+   "35",
+   "31",
+   "40"
+  ],
+  "answer": 1,
+  "why": "Total of five = 135, total of four = 100, removed number = 135-100 = 35. Trap: 29 (=27+2) comes from adding the change in average to the old average without multiplying by the counts.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-015",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A's salary is 25% more than B's salary. B's salary is what percent less than A's salary?",
+  "options": [
+   "25%",
+   "33.33%",
+   "15%",
+   "20%"
+  ],
+  "answer": 3,
+  "why": "Let B = 100, then A = 125. B is 25 less than A, so 25/125 = 20%. Trap: the comparison base changes; 25% is the answer only when the base is B.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-016",
+  "section": "A",
+  "topic": "apt2",
+  "q": "40% of 60% of a number is 96. What is the number?",
+  "options": [
+   "240",
+   "160",
+   "400",
+   "576"
+  ],
+  "answer": 2,
+  "why": "40% of 60% = 0.4x0.6 = 0.24 of the number. Number = 96/0.24 = 400. Trap: 240 uses only the 40% and 160 only the 60%; 576 multiplies instead of dividing.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-017",
+  "section": "A",
+  "topic": "apt2",
+  "q": "In an exam, 80% of the candidates passed in English and 70% passed in Maths. If 60% passed in both subjects, what percent failed in both subjects?",
+  "options": [
+   "20%",
+   "10%",
+   "30%",
+   "40%"
+  ],
+  "answer": 1,
+  "why": "Passed in at least one = 80+70-60 = 90%, so failed in both = 100-90 = 10%. Trap: forgetting to subtract the overlap (60%) gives 150%, tempting students to pick 20% or 30% from partial failure figures.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-018",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A student needs 40% marks to pass. He scored 120 marks and failed by 30 marks. What are the maximum marks?",
+  "options": [
+   "300",
+   "375",
+   "400",
+   "330"
+  ],
+  "answer": 1,
+  "why": "Pass mark = 120+30 = 150, which is 40% of the maximum, so maximum = 150x100/40 = 375. Trap: 300 is 120/0.4, ignoring the 30 marks by which he failed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-019",
+  "section": "A",
+  "topic": "apt2",
+  "q": "If A : B = 2 : 3 and B : C = 4 : 5, what is A : C?",
+  "options": [
+   "8 : 15",
+   "2 : 5",
+   "6 : 5",
+   "4 : 5"
+  ],
+  "answer": 0,
+  "why": "Make B equal in both ratios: A : B = 8 : 12 and B : C = 12 : 15, so A : C = 8 : 15. Trap: multiplying 2 : 3 and 4 : 5 directly term by term without matching B (e.g. 2 : 5) is wrong.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-020",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Rs. 3900 is divided among three persons in the ratio 1/2 : 1/3 : 1/4. What is the smallest share?",
+  "options": [
+   "Rs. 1200",
+   "Rs. 1800",
+   "Rs. 900",
+   "Rs. 1300"
+  ],
+  "answer": 2,
+  "why": "Multiply by 12 to clear fractions: 6 : 4 : 3 (total 13). One part = 3900/13 = 300, so shares are 1800, 1200 and 900; the smallest is 900. Trap: Rs. 1300 comes from splitting equally in three.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-021",
+  "section": "A",
+  "topic": "apt2",
+  "q": "12 men can build a wall in 15 days. How many days will 20 men take to build the same wall, working at the same rate?",
+  "options": [
+   "25 days",
+   "12 days",
+   "8 days",
+   "9 days"
+  ],
+  "answer": 3,
+  "why": "Men and days are inversely proportional: 12x15 = 180 man-days; 180/20 = 9 days. Trap: treating it as direct proportion (more men, more days) gives 25.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-022",
+  "section": "A",
+  "topic": "apt2",
+  "q": "If 8 pens cost Rs. 140, how much will 14 pens cost?",
+  "options": [
+   "Rs. 245",
+   "Rs. 230",
+   "Rs. 280",
+   "Rs. 200"
+  ],
+  "answer": 0,
+  "why": "Cost per pen = 140/8 = 17.5; 14 pens = 14x17.5 = 245. Trap: adding the extra 6 pens at some rounded rate (e.g. 140+90) or doubling 140 gives the wrong figures.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-023",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Two vessels contain milk and water in the ratios 3 : 1 and 1 : 1. If equal quantities from the two vessels are mixed, what is the ratio of milk to water in the new mixture?",
+  "options": [
+   "2 : 1",
+   "4 : 3",
+   "5 : 3",
+   "3 : 2"
+  ],
+  "answer": 2,
+  "why": "Take 1 litre from each: milk = 3/4 + 1/2 = 5/4 L, water = 1/4 + 1/2 = 3/4 L, so milk : water = 5 : 3. Trap: adding the ratios term by term (3+1 : 1+1 = 4 : 2 = 2 : 1) is wrong because the two vessels have different totals in each ratio unit.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-024",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A vessel has 40 litres of pure milk. 8 litres are removed and replaced with water; then again 8 litres of the mixture are removed and replaced with water. How much milk is left in the vessel?",
+  "options": [
+   "24 litres",
+   "32 litres",
+   "25.6 litres",
+   "28.8 litres"
+  ],
+  "answer": 2,
+  "why": "Each step keeps 4/5 of the milk: 40x(4/5)^2 = 25.6 L. Trap: subtracting 8 L of milk twice (giving 24) ignores that the second 8 L drawn contains some water.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-025",
+  "section": "A",
+  "topic": "apt2",
+  "q": "What is the average of all the even numbers from 1 to 50?",
+  "options": [
+   "26",
+   "25",
+   "25.5",
+   "24.5"
+  ],
+  "answer": 0,
+  "why": "The even numbers are 2, 4, ..., 50 (25 terms); average = (first+last)/2 = (2+50)/2 = 26. Trap: 25 or 25.5 come from using the average of 1..50 or from halving 50.",
+  "level": 1,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q1-026",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The length of a rectangle is increased by 20% and its breadth is decreased by 20%. What happens to its area?",
+  "options": [
+   "Remains unchanged",
+   "Increases by 4%",
+   "Decreases by 2%",
+   "Decreases by 4%"
+  ],
+  "answer": 3,
+  "why": "New area = 1.2 x 0.8 = 0.96 of the old, a decrease of 4%. Net effect of +a% and -a% is -(a^2)/100 = -4%. Trap: assuming +20% and -20% cancel and the area is unchanged.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-027",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A number is first decreased by 25% and the result is then increased by 25%. The final value is 375. What was the original number?",
+  "options": [
+   "375",
+   "400",
+   "350",
+   "450"
+  ],
+  "answer": 1,
+  "why": "Net factor = 0.75 x 1.25 = 0.9375, so original = 375/0.9375 = 400. Trap: 375 is the answer only if the +25% and -25% cancelled, but they act on different bases.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-028",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The average age of a group of 6 persons is 30 years. When a 7th person joins, the average age becomes 31 years. What is the age of the new person?",
+  "options": [
+   "31 years",
+   "37 years",
+   "36 years",
+   "38 years"
+  ],
+  "answer": 1,
+  "why": "New total = 7x31 = 217, old total = 6x30 = 180, so new person = 217-180 = 37. Trap: 31 is the new average, not the age; people also forget that the new person must lift the total of all 7.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-029",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A batsman's average increases by 3 runs when he scores 98 runs in his 16th innings. What is his average after the 16th innings?",
+  "options": [
+   "50",
+   "56",
+   "53",
+   "47"
+  ],
+  "answer": 2,
+  "why": "Let new average = a. Then 15(a-3) + 98 = 16a, so a = 98-45 = 53. Trap: 50 is the OLD average (a-3), not the new one; 56 is the new average plus 3 again; 47 subtracts 3 from 50.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-030",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The ratio of boys to girls in a school is 5 : 3. If there are 40 more boys than girls, what is the total number of students?",
+  "options": [
+   "160",
+   "120",
+   "200",
+   "240"
+  ],
+  "answer": 0,
+  "why": "Difference of 2 parts = 40, so 1 part = 20 and the total of 8 parts = 160. Trap: using 40 as the value of 1 part gives 320, or taking the difference as 3 gives other wrong totals.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-031",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A starts a business with Rs. 36000. After 5 months B joins with Rs. 45000. If the year ends after 12 months, what is the ratio of A's profit to B's profit?",
+  "options": [
+   "4 : 5",
+   "48 : 35",
+   "36 : 45",
+   "12 : 7"
+  ],
+  "answer": 1,
+  "why": "A invests for 12 months, B for 12-5 = 7 months. Ratio = 36000x12 : 45000x7 = 432000 : 315000 = 48 : 35. Trap: using the capital ratio 4 : 5 only, or giving B 12 months instead of 7.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-032",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A mother is 4 times as old as her daughter. Five years ago the sum of their ages was 40 years. What is the mother's present age?",
+  "options": [
+   "30 years",
+   "45 years",
+   "40 years",
+   "36 years"
+  ],
+  "answer": 2,
+  "why": "Let daughter = x, mother = 4x. (4x-5)+(x-5) = 40 gives 5x = 50, x = 10, mother = 40. Trap: 36 comes from subtracting 5 from only one person; five years ago BOTH ages were 5 less, so the sum was 10 less than now.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-033",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The average of 11 results is 50. The average of the first six is 49 and the average of the last six is 52. What is the sixth result?",
+  "options": [
+   "52",
+   "51",
+   "56",
+   "60"
+  ],
+  "answer": 2,
+  "why": "The sixth result is counted in both groups: 6x49 + 6x52 = 606 exceeds the total 11x50 = 550 by exactly the sixth result: 606-550 = 56. Trap: forgetting the overlap and treating the groups as 6 + 6 = 12 distinct results.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-034",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A fruit seller sold 40% of his apples and was left with 420 apples. How many apples did he have at first?",
+  "options": [
+   "700",
+   "588",
+   "1050",
+   "840"
+  ],
+  "answer": 0,
+  "why": "420 is 60% of the original, so original = 420x100/60 = 700. Trap: 588 is 420 + 40% of 420, wrongly taking 40% of the remaining number.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-035",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Pure milk costs Rs. 60 per litre. In what ratio (water : milk) must water be added to get a mixture worth Rs. 48 per litre?",
+  "options": [
+   "1 : 5",
+   "4 : 1",
+   "1 : 3",
+   "1 : 4"
+  ],
+  "answer": 3,
+  "why": "Alligation: water (cost 0) and milk (cost 60), mean price 48. Water : milk = (60-48) : (48-0) = 12 : 48 = 1 : 4. Trap: 1 : 5 comes from treating 12 as a fraction of 60 (12/60) instead of a ratio of the two differences; 4 : 1 reverses it.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-036",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Two numbers are in the ratio 3 : 5. If 9 is added to each, the ratio becomes 3 : 4. What is the sum of the original numbers?",
+  "options": [
+   "32",
+   "24",
+   "18",
+   "40"
+  ],
+  "answer": 1,
+  "why": "(3k+9)/(5k+9) = 3/4 gives 12k+36 = 15k+27, so k = 3; numbers are 9 and 15, sum 24. Trap: 32 or 40 come from guessing k; 18 is just 2x9.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-037",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The population of a town is 50000. It grows by 10% in the first year and by 20% in the second year. What is the population after two years?",
+  "options": [
+   "65000",
+   "66000",
+   "66500",
+   "60000"
+  ],
+  "answer": 1,
+  "why": "50000 x 1.10 x 1.20 = 66000. Net growth is 10+20+(10x20)/100 = 32%. Trap: adding 10% + 20% = 30% gives 65000 and forgets the compounding on the second year's larger base.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-038",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A trader mixes 20 kg of rice at Rs. 30/kg with 30 kg of rice at Rs. 40/kg. At what price per kg must he sell the mixture to earn a 20% profit?",
+  "options": [
+   "Rs. 42",
+   "Rs. 40.50",
+   "Rs. 35",
+   "Rs. 43.2"
+  ],
+  "answer": 3,
+  "why": "Cost of mixture = (600+1200)/50 = Rs. 36/kg; selling price = 1.2 x 36 = Rs. 43.2. Trap: using the simple mean (30+40)/2 = 35 as cost gives Rs. 42.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-039",
+  "section": "A",
+  "topic": "apt2",
+  "q": "The sum of the ages of a father and his son is 56 years. Four years ago the father was 3 times as old as the son. What is the son's present age?",
+  "options": [
+   "12 years",
+   "14 years",
+   "16 years",
+   "20 years"
+  ],
+  "answer": 2,
+  "why": "Let son = s: (56-s)-4 = 3(s-4), so 52-s = 3s-12 and s = 16. Check: father 40, son 16; four years ago 36 and 12. Trap: 12 is the son's age four years ago.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-040",
+  "section": "A",
+  "topic": "apt2",
+  "q": "In a school 45% of the students are girls. If the number of boys is 1100, what is the total number of students?",
+  "options": [
+   "2444",
+   "1900",
+   "2500",
+   "2000"
+  ],
+  "answer": 3,
+  "why": "Boys are 55% of the total, so total = 1100x100/55 = 2000. Trap: dividing by the girls' percentage (1100/0.45 = 2444) uses the wrong base.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-041",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A, B and C invest capital in the ratio 3 : 4 : 5 for 12, 8 and 6 months respectively. If the total profit is Rs. 4900, what is C's share?",
+  "options": [
+   "Rs. 1750",
+   "Rs. 1500",
+   "Rs. 2000",
+   "Rs. 1225"
+  ],
+  "answer": 1,
+  "why": "Capital x time = 36 : 32 : 30 = 18 : 16 : 15 (total 49). C's share = 4900x15/49 = 1500. Trap: using only the capital ratio (3 : 4 : 5) would give C 5/12 of the profit (about Rs. 2042) - time of investment must be multiplied in.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-042",
+  "section": "A",
+  "topic": "apt2",
+  "q": "If p% of 50 is 85, what is the value of p?",
+  "options": [
+   "85",
+   "42.5",
+   "120",
+   "170"
+  ],
+  "answer": 3,
+  "why": "p% of 50 = 85 means p x 50/100 = 85, so p = 85x100/50 = 170. Trap: p can exceed 100 because 85 is more than 50; 42.5 comes from dividing 85 by 2 instead of multiplying by 100/50.",
+  "level": 1,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q1-043",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Two men start together to walk to a village, one at 4 kmph and the other at 5 kmph. The faster man arrives 45 minutes before the slower one. What is the distance?",
+  "options": [
+   "15 km",
+   "12 km",
+   "18 km",
+   "20 km"
+  ],
+  "answer": 0,
+  "why": "Time difference: d/4 - d/5 = 3/4 hour, so d/20 = 3/4 and d = 15 km. Trap: forgetting to convert 45 minutes to 0.75 hour (using 45 gives 900) or using the speed difference alone.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q1-044",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A shopkeeper buys a shirt for Rs. 800 and sells it at a profit of 25%. What is the selling price?",
+  "options": [
+   "Rs. 825",
+   "Rs. 1000",
+   "Rs. 960",
+   "Rs. 1025"
+  ],
+  "answer": 1,
+  "why": "Profit = 25% of 800 = 200, so SP = 800+200 = 1000. Trap: adding 25 rupees (825) forgets that percentage applies to the cost price.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-045",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A bicycle is sold for Rs. 1260 at a loss of 10%. What is its cost price?",
+  "options": [
+   "Rs. 1400",
+   "Rs. 1386",
+   "Rs. 1134",
+   "Rs. 1250"
+  ],
+  "answer": 0,
+  "why": "SP = 90% of CP, so CP = 1260x100/90 = 1400. Trap: Rs. 1386 comes from adding 10% of the selling price instead of dividing by 0.9.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-046",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A marked price of Rs. 2500 is given two successive discounts of 20% and 10%. What is the final selling price?",
+  "options": [
+   "Rs. 1750",
+   "Rs. 1875",
+   "Rs. 2000",
+   "Rs. 1800"
+  ],
+  "answer": 3,
+  "why": "2500 x 0.80 x 0.90 = 1800. This equals a single discount of 20+10-(20x10)/100 = 28%. Trap: adding the discounts to 30% gives Rs. 1750.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-047",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A shopkeeper marks his goods 30% above the cost price and then allows a 10% discount. What is his gain percent?",
+  "options": [
+   "20%",
+   "15%",
+   "17%",
+   "27%"
+  ],
+  "answer": 2,
+  "why": "Let CP = 100: marked = 130, SP = 0.9 x 130 = 117, so gain = 17%. Trap: 20% comes from subtracting 10% from 30% directly, but the discount is on the marked price, not the cost.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-048",
+  "section": "A",
+  "topic": "apt3",
+  "q": "By selling an article for Rs. 540, a man gains 20%. At what price should he sell it to gain 35%?",
+  "options": [
+   "Rs. 607.50",
+   "Rs. 594",
+   "Rs. 648",
+   "Rs. 675"
+  ],
+  "answer": 0,
+  "why": "CP = 540/1.20 = 450; new SP = 450 x 1.35 = 607.50. Trap: 594 = 540 x 1.10 (adding the 15% difference to SP) uses the wrong base.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-049",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A man sells two articles at Rs. 1200 each. On one he gains 20% and on the other he loses 20%. What is his overall result?",
+  "options": [
+   "Loss of Rs. 100",
+   "No profit, no loss",
+   "Profit of Rs. 100",
+   "Loss of Rs. 50"
+  ],
+  "answer": 0,
+  "why": "CP1 = 1200/1.2 = 1000, CP2 = 1200/0.8 = 1500; total CP = 2500, total SP = 2400, loss = Rs. 100 (4%). Trap: assuming +20% and -20% cancel. When SP is equal, there is always a loss.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-050",
+  "section": "A",
+  "topic": "apt2",
+  "q": "Three partners share the profit in the ratio 5 : 7 : 8. They were partners for 14 months, 8 months and 7 months respectively. What was the ratio of their investments?",
+  "options": [
+   "20 : 49 : 64",
+   "5 : 7 : 8",
+   "38 : 28 : 21",
+   "70 : 56 : 56"
+  ],
+  "answer": 0,
+  "why": "Profit = investment x time, so investment is proportional to profit/time = 5/14 : 7/8 : 8/7. Multiply by 56: 20 : 49 : 64. Trap: 5 : 7 : 8 ignores time, and 70 : 56 : 56 multiplies profit by time instead of dividing. The institute key 20 : 49 : 64 was re-checked and is correct.",
+  "level": 3,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-051",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A can contains a mixture of liquids A and B in the ratio 7 : 5. When 9 litres of the mixture are drawn off and the can is refilled with liquid B, the ratio of A to B becomes 7 : 9. How many litres of liquid A were in the can initially?",
+  "options": [
+   "21",
+   "10",
+   "20",
+   "25"
+  ],
+  "answer": 0,
+  "why": "Let the can hold T litres: A = 7T/12. Drawing 9 L removes 21/4 L of A, leaving 7T/12-21/4 of A; B left = 5T/12-15/4+9. Setting A/B = 7/9 gives T = 36, so A = 21 L. Trap: forgetting that the 9 litres drawn also contain A, or that B is added after the draw.",
+  "level": 3,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-052",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A shopkeeper sells 12 pens for the same price at which he bought 15 pens. What is his gain percent?",
+  "options": [
+   "20%",
+   "15%",
+   "25%",
+   "12.5%"
+  ],
+  "answer": 2,
+  "why": "Let each pen cost Re 1. He receives Rs. 15 for 12 pens whose cost is Rs. 12, so gain = 3/12 = 25%. Trap: 20% comes from dividing the gain by the 15 (the amount received) instead of by the cost, 12.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-053",
+  "section": "A",
+  "topic": "apt3",
+  "q": "What is the simple interest on Rs. 8000 at 5% per annum for 3 years?",
+  "options": [
+   "Rs. 400",
+   "Rs. 1260",
+   "Rs. 1200",
+   "Rs. 9200"
+  ],
+  "answer": 2,
+  "why": "SI = P x R x T/100 = 8000x5x3/100 = 1200. Trap: Rs. 400 is the interest for only one year; Rs. 9200 is the total amount, not the interest.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-054",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A sum of Rs. 6000 becomes Rs. 7200 in 4 years at simple interest. What is the rate of interest per annum?",
+  "options": [
+   "5%",
+   "20%",
+   "4%",
+   "6%"
+  ],
+  "answer": 0,
+  "why": "SI = 7200-6000 = 1200; rate = 1200x100/(6000x4) = 5%. Trap: 20% is the total percentage gain over 4 years, not the yearly rate.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-055",
+  "section": "A",
+  "topic": "apt3",
+  "q": "What is the compound interest on Rs. 10000 for 2 years at 10% per annum, compounded annually?",
+  "options": [
+   "Rs. 2000",
+   "Rs. 2200",
+   "Rs. 2100",
+   "Rs. 12100"
+  ],
+  "answer": 2,
+  "why": "Amount = 10000 x 1.1 x 1.1 = 12100; CI = 12100-10000 = 2100. Trap: Rs. 2000 is the simple interest; Rs. 12100 is the amount, not the interest.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-056",
+  "section": "A",
+  "topic": "apt3",
+  "q": "What is the difference between compound interest and simple interest on Rs. 5000 for 2 years at 8% per annum?",
+  "options": [
+   "Rs. 16",
+   "Rs. 32",
+   "Rs. 64",
+   "Rs. 400"
+  ],
+  "answer": 1,
+  "why": "For 2 years CI - SI = P(R/100)^2 = 5000 x 0.0064 = 32. Trap: Rs. 400 is one year's interest; Rs. 64 comes from using the rate squared on 10000.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-057",
+  "section": "A",
+  "topic": "apt3",
+  "q": "What is the compound interest on Rs. 8000 for 1 year at 10% per annum, compounded half-yearly?",
+  "options": [
+   "Rs. 800",
+   "Rs. 1680",
+   "Rs. 400",
+   "Rs. 820"
+  ],
+  "answer": 3,
+  "why": "Half-yearly means rate 5% for 2 periods: 8000 x 1.05^2 = 8820, so CI = 820. Trap: Rs. 800 is the plain yearly interest (ignores compounding); Rs. 1680 uses 10% per half-year instead of halving the rate, and Rs. 400 is just the first half-year's interest.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-058",
+  "section": "A",
+  "topic": "apt3",
+  "q": "At 8% simple interest per annum, in how many years will a sum of money double itself?",
+  "options": [
+   "8 years",
+   "10 years",
+   "12.5 years",
+   "15 years"
+  ],
+  "answer": 2,
+  "why": "For doubling, interest = principal, so 8% x T = 100%, T = 100/8 = 12.5 years. Trap: 8 or 10 are guesses from the rate; the rule is T = 100/R.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-059",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A sum of money doubles itself in 5 years at simple interest. In how many years will it become three times?",
+  "options": [
+   "15 years",
+   "10 years",
+   "7.5 years",
+   "12 years"
+  ],
+  "answer": 1,
+  "why": "Doubling in 5 years means interest = principal in 5 years. Tripling needs interest = 2 x principal, i.e. 2 x 5 = 10 years. Trap: 15 years comes from multiplying 5 by 3 instead of 5 by (3-1).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-060",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A can finish a job in 12 days and B can finish it in 15 days. Working together, how many days will they take?",
+  "options": [
+   "6 2/3 days",
+   "13.5 days",
+   "7 days",
+   "27 days"
+  ],
+  "answer": 0,
+  "why": "Combined rate = 1/12+1/15 = 9/60 = 3/20 per day, so time = 20/3 = 6 2/3 days. Trap: 13.5 is the average of 12 and 15; 27 is their sum - rates add, not times.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-061",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A can complete a work in 10 days and B in 15 days. A works alone for 4 days and then leaves. In how many more days will B finish the rest?",
+  "options": [
+   "6 days",
+   "9 days",
+   "11 days",
+   "7.5 days"
+  ],
+  "answer": 1,
+  "why": "A completes 4/10 = 2/5 of the work, leaving 3/5. B needs 3/5 x 15 = 9 days. Trap: 6 days is the combined-time answer for the full job; 11 is just 15-4 and ignores A's contribution rate.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-062",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A is twice as efficient as B, and together they finish a task in 18 days. How many days will A alone take?",
+  "options": [
+   "36 days",
+   "54 days",
+   "18 days",
+   "27 days"
+  ],
+  "answer": 3,
+  "why": "Let B's rate = x, A's = 2x, together 3x = 1/18, so A's rate = 2/54 = 1/27 and A alone takes 27 days. Trap: 54 is B's time (A's time x 2) and 36 is simply double the combined time.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-063",
+  "section": "A",
+  "topic": "apt3",
+  "q": "Pipes A and B can fill a tank in 6 hours and 8 hours respectively, and an outlet C can empty it in 12 hours. If all three are opened together, how long will the empty tank take to fill?",
+  "options": [
+   "4 hours",
+   "3.43 hours",
+   "7.2 hours",
+   "4.8 hours"
+  ],
+  "answer": 3,
+  "why": "Net rate = 1/6+1/8-1/12 = 5/24 per hour, so time = 24/5 = 4.8 hours. Trap: ignoring the outlet gives 24/7 = 3.43 h; the outlet must be subtracted from the filling rate.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-064",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A tank fills in 6 hours by an inlet pipe. Because of a leak at the bottom it takes 8 hours. If the tank is full, how long will the leak take to empty it?",
+  "options": [
+   "12 hours",
+   "2 hours",
+   "24 hours",
+   "14 hours"
+  ],
+  "answer": 2,
+  "why": "Leak rate = 1/6 - 1/8 = 1/24 per hour, so it empties a full tank in 24 hours. Trap: 2 hours is the time difference, but rates (not times) are subtracted.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-065",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A can do a piece of work in 6 days and B in 8 days. They finish the work together and are paid Rs. 3500. What is A's share?",
+  "options": [
+   "Rs. 1500",
+   "Rs. 2000",
+   "Rs. 1750",
+   "Rs. 2100"
+  ],
+  "answer": 1,
+  "why": "Work done is proportional to rates: 1/6 : 1/8 = 4 : 3. A gets 4/7 of 3500 = 2000. Trap: Rs. 1500 reverses the ratio (giving A the smaller share); using 6 : 8 directly fails because the faster worker does more work and earns more.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-066",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A alone can do a work in 6 days and B alone in 8 days. They undertake it for Rs. 3200. With the help of C they finish it in 3 days. How much is C to be paid?",
+  "options": [
+   "Rs. 400",
+   "Rs. 375",
+   "Rs. 600",
+   "Rs. 800"
+  ],
+  "answer": 0,
+  "why": "Together all three do 1/3 per day. A and B do 1/6+1/8 = 7/24, so C does 1/3-7/24 = 1/24 per day, i.e. 3/24 = 1/8 of the job in 3 days. C's pay = 3200/8 = Rs. 400. Institute key (Rs. 400) re-checked and correct.",
+  "level": 3,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-067",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A man takes a loan at 12% per annum simple interest. After 3 years he pays Rs. 5400 as interest only. What was the principal?",
+  "options": [
+   "Rs. 45000",
+   "Rs. 1944",
+   "Rs. 15000",
+   "Rs. 16200"
+  ],
+  "answer": 2,
+  "why": "P = SI x 100/(R x T) = 5400x100/(12x3) = 15000. Trap: ignoring the 3 years gives 5400x100/12 = Rs. 45000, and multiplying (5400x12x3/100) instead of dividing gives Rs. 1944.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-068",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A tank is filled in 5 hours by three pipes A, B and C together. Pipe C is twice as fast as B and B is twice as fast as A. How long will pipe A alone take to fill the tank?",
+  "options": [
+   "20 hours",
+   "25 hours",
+   "35 hours",
+   "15 hours"
+  ],
+  "answer": 2,
+  "why": "Let A's rate = r, B = 2r, C = 4r; together 7r = 1/5, so r = 1/35 and A alone takes 35 hours. Trap: the total of the rate-parts is 1+2+4 = 7, not 3 or 4, so A's time is 5x7 = 35 hours, not 5x4 = 20.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-069",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A jacket is sold for Rs. 1020 after a 15% discount on the marked price. What is the marked price?",
+  "options": [
+   "Rs. 1200",
+   "Rs. 1173",
+   "Rs. 1100",
+   "Rs. 1250"
+  ],
+  "answer": 0,
+  "why": "SP = 85% of MP, so MP = 1020x100/85 = 1200. Trap: adding 15% of 1020 (Rs. 1173) uses the selling price as the base.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-070",
+  "section": "A",
+  "topic": "apt3",
+  "q": "What single discount is equivalent to two successive discounts of 20% and 15%?",
+  "options": [
+   "35%",
+   "30%",
+   "32%",
+   "32.5%"
+  ],
+  "answer": 2,
+  "why": "Retained = 0.80 x 0.85 = 0.68, so discount = 32%. Trap: 35% adds the two discounts directly, ignoring that the second applies to the reduced price.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-071",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A man buys a scooter for Rs. 600, spends Rs. 100 on repairs and sells it for Rs. 840. What is his gain percent?",
+  "options": [
+   "20%",
+   "40%",
+   "16.67%",
+   "14%"
+  ],
+  "answer": 0,
+  "why": "Total cost = 600+100 = 700, gain = 140, gain% = 140/700 = 20%. Trap: 40% takes only the purchase price Rs. 600 as cost, forgetting the repair cost.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-072",
+  "section": "A",
+  "topic": "apt3",
+  "q": "An article costs Rs. 1200. At what price must it be marked so that after a discount of 20% there is still a profit of 10%?",
+  "options": [
+   "Rs. 1650",
+   "Rs. 1500",
+   "Rs. 1584",
+   "Rs. 1440"
+  ],
+  "answer": 0,
+  "why": "Required SP = 1.10 x 1200 = 1320. This is 80% of MP, so MP = 1320/0.8 = 1650. Trap: 1584 = 1320 x 1.2 treats 20% as extra on SP rather than a discount on MP.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-073",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A fruit seller buys oranges at 3 for Rs. 10 and sells them at 2 for Rs. 9. What is his gain percent?",
+  "options": [
+   "25%",
+   "30%",
+   "35%",
+   "15%"
+  ],
+  "answer": 2,
+  "why": "Cost per orange = 10/3, selling price per orange = 9/2 = 4.5. Gain% = (4.5 - 3.33)/3.33 = 35%. Trap: comparing 10 and 9 directly as rupee amounts for different quantities gives a loss, which is wrong.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-074",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A dishonest shopkeeper claims to sell at cost price but uses a weight of 900 g instead of 1 kg. What is his gain percent?",
+  "options": [
+   "10%",
+   "11.11%",
+   "11%",
+   "9.09%"
+  ],
+  "answer": 1,
+  "why": "He charges for 1000 g but gives 900 g. Gain = 100 g on cost of 900 g: 100/900 = 11.11%. Trap: 10% divides the extra by 1000 g (the weight claimed) instead of the 900 g actually given.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-075",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A and B together can do a job in 12 days, B and C in 15 days, and C and A in 20 days. In how many days can A alone do it?",
+  "options": [
+   "24 days",
+   "20 days",
+   "30 days",
+   "60 days"
+  ],
+  "answer": 2,
+  "why": "Adding: 2(A+B+C) = 1/12+1/15+1/20 = 1/5, so A+B+C = 1/10. A = 1/10 - (B+C) = 1/10-1/15 = 1/30, so 30 days. Trap: 10 days is the time for all three together; people also forget to halve the sum of the pair rates.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-076",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A is three times as fast as B and takes 40 days less than B to finish a job. How many days will they take working together?",
+  "options": [
+   "20 days",
+   "15 days",
+   "30 days",
+   "60 days"
+  ],
+  "answer": 1,
+  "why": "If A takes t days, B takes 3t, so 3t-t = 40 and t = 20; B takes 60. Together: 1/20+1/60 = 4/60, so 15 days. Trap: 20 and 60 are the individual times of A and B.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-077",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A man borrows Rs. 5000 at 6% simple interest and lends it at 8% simple interest. What is his gain in 3 years?",
+  "options": [
+   "Rs. 300",
+   "Rs. 100",
+   "Rs. 1200",
+   "Rs. 900"
+  ],
+  "answer": 0,
+  "why": "Net gain = 5000 x (8%-6%) x 3 = 300. Trap: Rs. 100 is the gain for only one year.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-078",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A sum of money amounts to Rs. 1210 in 2 years at 10% compound interest, compounded annually. What is the sum?",
+  "options": [
+   "Rs. 1000",
+   "Rs. 1008",
+   "Rs. 1100",
+   "Rs. 1050"
+  ],
+  "answer": 0,
+  "why": "P x 1.1^2 = 1210, so P = 1210/1.21 = 1000. Trap: dividing by 1.2 (simple-interest style) gives Rs. 1008.33, and dividing by 1.1 once gives Rs. 1100.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-079",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A sum of money at compound interest (annual) becomes Rs. 6600 after 1 year and Rs. 7260 after 2 years. What is the original sum?",
+  "options": [
+   "Rs. 6000",
+   "Rs. 6600",
+   "Rs. 5940",
+   "Rs. 5500"
+  ],
+  "answer": 0,
+  "why": "Growth in year 2 = 7260/6600 = 1.10, so rate = 10% and original sum = 6600/1.10 = 6000. Trap: Rs. 6600 is the amount after year 1; Rs. 5940 subtracts 10% of 6600 instead of dividing by 1.1.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-080",
+  "section": "A",
+  "topic": "apt3",
+  "q": "Pipe A can fill a tank in 20 minutes and pipe B can empty it in 30 minutes. They are opened alternately for 1 minute each, A first. In how many minutes will the empty tank be full?",
+  "options": [
+   "120 minutes",
+   "115 minutes",
+   "60 minutes",
+   "114 minutes"
+  ],
+  "answer": 1,
+  "why": "In every 2 minutes the net gain is 1/20-1/30 = 1/60. After 114 minutes (57 cycles) the tank is 57/60 = 19/20 full; the next minute A adds 1/20 and it is full: 115 minutes. Trap: 120 minutes assumes 60 cycles of 1/60 each, but the tank fills during A's minute before B can empty it.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-081",
+  "section": "A",
+  "topic": "apt3",
+  "q": "30 workers can complete a road in 40 days. After 10 days, 10 workers leave. In how many more days will the remaining workers complete the road?",
+  "options": [
+   "30 days",
+   "45 days",
+   "40 days",
+   "35 days"
+  ],
+  "answer": 1,
+  "why": "Total work = 30x40 = 1200 worker-days; after 10 days, 300 are done, 900 remain. 20 workers need 900/20 = 45 days. Trap: 30 days is the original remaining time, ignoring the departure of workers.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-082",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A, B and C can complete a work in 10, 15 and 30 days respectively. They are together paid Rs. 9000 for completing it jointly. What is B's share?",
+  "options": [
+   "Rs. 4500",
+   "Rs. 3600",
+   "Rs. 2000",
+   "Rs. 3000"
+  ],
+  "answer": 3,
+  "why": "Rates in 30ths: A = 3, B = 2, C = 1, so wages are shared 3 : 2 : 1. B gets 2/6 of 9000 = Rs. 3000. Trap: sharing in the ratio of days (10 : 15 : 30) gives the slowest worker the largest share.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-083",
+  "section": "A",
+  "topic": "apt3",
+  "q": "Two pipes fill a tank in 12 minutes and 16 minutes respectively. Both are opened together, but the first pipe is closed after 4 minutes. In how many minutes in all is the tank full?",
+  "options": [
+   "14 minutes",
+   "12 minutes",
+   "6 2/3 minutes",
+   "10 2/3 minutes"
+  ],
+  "answer": 3,
+  "why": "In 4 minutes both fill 4(1/12+1/16) = 7/12 of the tank. The remaining 5/12 is filled by the 16-minute pipe alone in (5/12)x16 = 6 2/3 minutes. Total = 4 + 6 2/3 = 10 2/3 minutes. Trap: 6 2/3 forgets the first 4 minutes.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-084",
+  "section": "A",
+  "topic": "apt3",
+  "q": "At what rate of simple interest per annum will Rs. 4000 earn Rs. 720 in 2 years?",
+  "options": [
+   "8%",
+   "18%",
+   "9%",
+   "7.2%"
+  ],
+  "answer": 2,
+  "why": "R = SI x 100/(P x T) = 720x100/(4000x2) = 9%. Trap: 18% is the rate for 1 year-equivalent of total (forgetting to divide by T = 2).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-085",
+  "section": "A",
+  "topic": "apt3",
+  "q": "The cost price of 20 articles equals the selling price of 16 articles. What is the profit percent?",
+  "options": [
+   "25%",
+   "20%",
+   "4%",
+   "16%"
+  ],
+  "answer": 0,
+  "why": "Let cost per article = 1. Then SP of 16 articles = 20, so SP of 1 article = 1.25. Profit = 25%. Trap: 20% divides the profit by the SP; 4% is just 20-16 as a number.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-086",
+  "section": "A",
+  "topic": "apt3",
+  "q": "By selling an article at Rs. 2400, a trader loses 20%. For what price should he sell it to gain 20%?",
+  "options": [
+   "Rs. 2880",
+   "Rs. 3000",
+   "Rs. 3200",
+   "Rs. 3600"
+  ],
+  "answer": 3,
+  "why": "CP = 2400/0.8 = Rs. 3000 (loss means SP is 80% of CP). Gain 20%: 3000 x 1.2 = Rs. 3600. Trap: Rs. 2880 = 2400x1.2 uses SP as the base; Rs. 3000 is the cost price itself.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-087",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A can do a job in 20 days and B in 30 days. They work together for 6 days and then B leaves. How many more days does A take to finish the job?",
+  "options": [
+   "14 days",
+   "12 days",
+   "8 days",
+   "10 days"
+  ],
+  "answer": 3,
+  "why": "Together they do 6(1/20+1/30) = 6/12 = 1/2 of the job. The rest, 1/2, takes A alone (1/2)x20 = 10 days. Trap: 14 days = 20-6 ignores B's contribution during the first 6 days.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-088",
+  "section": "A",
+  "topic": "apt3",
+  "q": "What is the compound interest on Rs. 5000 for 3 years at 10% per annum, compounded annually?",
+  "options": [
+   "Rs. 1500",
+   "Rs. 1550",
+   "Rs. 6655",
+   "Rs. 1655"
+  ],
+  "answer": 3,
+  "why": "Amount = 5000 x 1.1^3 = 6655, so CI = 6655-5000 = 1655. Trap: Rs. 1500 is the simple interest; Rs. 6655 is the amount, not the interest.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-089",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A contractor pays Rs. 7200 to 6 workers who each work 12 days at the same daily wage. What is the daily wage of one worker?",
+  "options": [
+   "Rs. 1200",
+   "Rs. 600",
+   "Rs. 150",
+   "Rs. 100"
+  ],
+  "answer": 3,
+  "why": "Total man-days = 6 x 12 = 72, so daily wage = 7200/72 = Rs. 100. Trap: Rs. 1200 divides by workers only (ignoring days) and Rs. 600 divides by days only.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-090",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the highest common factor (HCF) of 36 and 84?",
+  "options": [
+   "6",
+   "12",
+   "4",
+   "18"
+  ],
+  "answer": 1,
+  "why": "36 = 2^2 x 3^2 and 84 = 2^2 x 3 x 7, so HCF = 2^2 x 3 = 12. Trap: 6 stops at the first common factor found; 18 divides 36 but not 84.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-091",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the LCM of 12, 18 and 30?",
+  "options": [
+   "90",
+   "360",
+   "180",
+   "60"
+  ],
+  "answer": 2,
+  "why": "12 = 2^2x3, 18 = 2x3^2, 30 = 2x3x5; take the highest powers: 2^2 x 3^2 x 5 = 180. Trap: 360 multiplies in an extra factor of 2; 90 is not divisible by 12.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-092",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the greatest four-digit number that is exactly divisible by 15, 25, 40 and 75?",
+  "options": [
+   "9000",
+   "9400",
+   "9800",
+   "9600"
+  ],
+  "answer": 3,
+  "why": "LCM(15,25,40,75) = 600. 9999/600 gives quotient 16, so the number is 16 x 600 = 9600. Trap: any multiple of 100 looks right (9800) but must be a multiple of the full LCM 600. Key 9600 re-checked.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-093",
+  "section": "A",
+  "topic": "apt1",
+  "q": "The calendar of the year 2007 will be exactly the same as the calendar of which later year?",
+  "options": [
+   "2014",
+   "2018",
+   "2016",
+   "2017"
+  ],
+  "answer": 1,
+  "why": "2007 is a non-leap year. Each ordinary year shifts the weekday by 1 and each leap year by 2. From 2007 to 2018 there are 11 years including 3 leap years (2008, 2012, 2016): 11+3 = 14 odd days = 0 mod 7, and 2018 is non-leap. Trap: 2014 is only 7 years later with 2 leap years (7+2 = 9 odd days, not a multiple of 7).",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-q1-094",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Convert the decimal number 888 to base 5.",
+  "options": [
+   "444",
+   "131313",
+   "12023",
+   "12021"
+  ],
+  "answer": 2,
+  "why": "Repeated division by 5: 888 = 177x5+3, 177 = 35x5+2, 35 = 7x5+0, 7 = 1x5+2, 1 = 0x5+1; read remainders upward: 12023. Trap: remainders must be read bottom-up; reading them top-down gives 32021, and a slip in the last division gives 12021.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q1-095",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the unit digit of 7^123?",
+  "options": [
+   "1",
+   "7",
+   "3",
+   "9"
+  ],
+  "answer": 2,
+  "why": "Unit digits of powers of 7 repeat every 4: 7, 9, 3, 1. 123 = 4x30+3, so the 3rd in the cycle gives 3. Trap: stopping the cycle at the wrong place gives 7, 9 or 1, which are the other members of the cycle 7, 9, 3, 1.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-096",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the average of all the positive integers from 1 to 200?",
+  "options": [
+   "100.5",
+   "100",
+   "101",
+   "99.5"
+  ],
+  "answer": 0,
+  "why": "Average of an arithmetic series = (first+last)/2 = (1+200)/2 = 100.5. Trap: 100 comes from halving the last term; 101 from using (200+2)/2.",
+  "level": 1,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q1-097",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Convert the decimal number 1000 to base 6.",
+  "options": [
+   "4344",
+   "4434",
+   "4440",
+   "3304"
+  ],
+  "answer": 0,
+  "why": "Divide repeatedly by 6: 1000 = 166x6+4, 166 = 27x6+4, 27 = 4x6+3, 4 = 0x6+4; reading the remainders from the last to the first gives 4344. Trap: writing the remainders in the order obtained gives 4434.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-q1-098",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the remainder when 12345 x 6789 is divided by 11?",
+  "options": [
+   "0",
+   "3",
+   "8",
+   "6"
+  ],
+  "answer": 3,
+  "why": "12345 mod 11 = 3 and 6789 mod 11 = 2; product of remainders = 6, mod 11 = 6. Trap: adding remainders instead of multiplying them, or taking the remainder of only one number.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-099",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many zeros are there at the end of 100! (100 factorial)?",
+  "options": [
+   "20",
+   "10",
+   "25",
+   "24"
+  ],
+  "answer": 3,
+  "why": "Zeros = number of factors of 5 = 100/5 + 100/25 = 20 + 4 = 24. Trap: 20 forgets that 25, 50, 75, 100 each contribute an extra factor of 5.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-100",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many positive factors does 360 have?",
+  "options": [
+   "18",
+   "24",
+   "12",
+   "30"
+  ],
+  "answer": 1,
+  "why": "360 = 2^3 x 3^2 x 5. Number of factors = (3+1)(2+1)(1+1) = 24. Trap: adding the exponents + 1 (3+2+1+1 = 7) or multiplying exponents (3x2x1 = 6) instead of multiplying (exponent+1).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-101",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Three bells ring at intervals of 12, 15 and 20 minutes. If they ring together at 9:00 am, when will they next ring together?",
+  "options": [
+   "9:30 am",
+   "11:00 am",
+   "1:00 pm",
+   "10:00 am"
+  ],
+  "answer": 3,
+  "why": "LCM(12,15,20) = 60 minutes = 1 hour, so the next time is 10:00 am. Trap: 9:30 am comes from guessing half an hour (LCM of 12 and 15 taken wrongly as 30); 11:00 am doubles the true LCM.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-102",
+  "section": "A",
+  "topic": "apt1",
+  "q": "Which digit d makes the number 47d35 divisible by 9?",
+  "options": [
+   "7",
+   "8",
+   "1",
+   "9"
+  ],
+  "answer": 1,
+  "why": "Sum of digits = 4+7+d+3+5 = 19+d must be a multiple of 9, so 19+d = 27 and d = 8. Trap: 1 makes the sum 20 and 9 makes it 28; people also test divisibility by 3 or 11 instead of 9.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-103",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the remainder when 2^100 is divided by 7?",
+  "options": [
+   "1",
+   "4",
+   "0",
+   "2"
+  ],
+  "answer": 3,
+  "why": "Powers of 2 mod 7 repeat every 3: 2, 4, 1. 100 = 3x33+1, so 2^100 behaves like 2^1 and leaves remainder 2. Trap: picking 1 (as if 100 were a multiple of the cycle length 3) or 4 (the second term of the cycle).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-104",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many numbers from 1 to 200 are divisible by 3 or by 5?",
+  "options": [
+   "93",
+   "106",
+   "86",
+   "73"
+  ],
+  "answer": 0,
+  "why": "n(3) = 66, n(5) = 40, n(15) = 13. By inclusion-exclusion: 66+40-13 = 93. Trap: 106 adds 66+40 without subtracting the numbers divisible by both (multiples of 15).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-105",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the smallest number that leaves a remainder of 3 when divided by 8, 12 and 16, and is exactly divisible by 7?",
+  "options": [
+   "147",
+   "51",
+   "99",
+   "195"
+  ],
+  "answer": 0,
+  "why": "LCM(8,12,16) = 48, so the numbers are 48k+3: 51, 99, 147, 195, 243, 291... The first divisible by 7 is 147 (51, 99 give remainders 2 and 1 mod 7, and 147 = 7x21 works). Trap: 51 is the smallest number with remainder 3 but is not divisible by 7.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-106",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many two-digit numbers are divisible by 7?",
+  "options": [
+   "12",
+   "14",
+   "15",
+   "13"
+  ],
+  "answer": 3,
+  "why": "Multiples of 7 from 14 to 98: 98/7 - 1 = 14 - 1 = 13 (1 x 7 = 7 is single digit, so it is excluded). Trap: 14 counts all multiples up to 98 including 7, which is not a two-digit number.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-107",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the sum of the first 25 natural numbers?",
+  "options": [
+   "300",
+   "325",
+   "350",
+   "625"
+  ],
+  "answer": 1,
+  "why": "Sum = n(n+1)/2 = 25x26/2 = 325. Trap: 625 is 25^2, the sum of the first 25 odd numbers; 300 is 24x25/2 (one term short).",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-108",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many prime numbers are there between 50 and 80?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 1,
+  "why": "The primes are 53, 59, 61, 67, 71, 73, 79 - that is 7 numbers. Trap: 57 (3x19), 69 (3x23) and 77 (7x11) look prime but are not.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-109",
+  "section": "A",
+  "topic": "apt1",
+  "q": "What is the smallest number by which 180 must be multiplied so that the product is a perfect square?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "10"
+  ],
+  "answer": 2,
+  "why": "180 = 2^2 x 3^2 x 5. Only the prime 5 has an odd exponent, so multiplying by 5 gives 900 = 30^2. Trap: 10 or 3 come from fixing the wrong prime.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-q1-110",
+  "section": "A",
+  "topic": "apt1",
+  "q": "The sum of two numbers is 45 and their HCF is 9. If the numbers are different and each is a multiple of 9, how many such pairs of numbers exist (unordered)?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "why": "Numbers are 9a and 9b with a+b = 5 and a, b co-prime: (1,4) and (2,3), giving (9,36) and (18,27). Trap: counting only one pair, or including (5,0) which is not valid.",
+  "level": 2,
+  "src": "original"
+ }
+]

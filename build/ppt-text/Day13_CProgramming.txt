@@ -1,0 +1,153 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Array
+• Array is collection of similar data elements in contiguous memory locations.
+• It is a collection of similar type elements.
+• Elements of array share the same name i.e. name of the array.
+• And they are identified by unique index in the array called as subscript.
+• Array indexing starts from 0.
+• Very first element of array receives by default index as 0 and last (nth position) element receives index 
+as n-1
+• Checking array bounds should be done by programmer.
+• We can implement array statically or dynamically.
+• If it is static implementation of array memory once given can't be shrinked or grown at runtime.
+• In case of static implementation base address of array is always locked by compiler.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+1D Array Example
+• &arr[0] = 0x100
+• &arr = 0x100
+• arr = 0x100 
+• *arr
+0
+1
+2
+3
+4
+1
+2
+3
+4
+5
+0x100
+0x102
+0x104
+0x106
+0x108
+arr[0]
+arr[1]
+arr[2]
+arr[3]
+arr[4]
+0x100
+0x100
+arr
+void main()
+{
+int arr[5] = { 1, 2, 3, 4, 5 };
+int j;
+for(j=0;j<5;j++)
+printf(“\n%d”,arr[j]);
+printf(“size = %d”,sizeof(arr));
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Points to be noted 
+• If array is initialized partially at the time of declaration then elements which are not initialized are set 
+with default value 0(ZERO).
+• It is necessary to specify last dimension in case of all dimension of array only in case of 1D array we 
+can skip last dimension providing members of array are initialized at the time of declaration.
+• Array bounds is job of programmer.
+• When we request array a location is identified with array name stores always first element address of 
+first element because of which array interchangeability with pointer is possible
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Passing Array to Function
+• Arrays are passed to function by address.
+• The address of starting element of array ( Base address ) is passed to the function.
+• The address is collected in a pointer.
+• We can use pointer as well as array notation to access array elements in the function.
+• In a function definition, a formal parameter that is declared as an array is actually a pointer.
+• When an array is passed, its base address is passed call-by-value.
+• The array elements themselves are not copied.
+• As a notational convenience, the compiler allows array bracket notation to be used in declaring
+pointers as parameters.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Pointer Arithmetic
+• When pointer is incremented or decremented by 1, it changes by the size of data type to which it is 
+pointing (scale factor)
+• When integer ‘n’ is added or subtracted from a pointer, it changes by ‘n’ times size of  data type to 
+which pointer is pointing.
+• Multiplication or division of any integer with pointer is meaning less.
+• Addition, multiplication and division of two pointers is meaning less.
+• Subtraction of two pointers have meaning only in case of arrays.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Array and Pointer
+• An array name represents the address of the beginning of the array in memory.
+• When an array is declared, the compiler must allocate a base address and a sufficient amount of
+storage (RAM) to contain all the elements of the array.
+• The base address of the array is the initial location in memory where the array is stored.
+• It is the address of the first element (index 0) of the array.
+• Example:
+• int arr[5] ;
+• arr[i] is internally resolved as *(arr+i)
+• arr[i] == *(arr+i)
+• *(i+arr) == i[arr]
+• int *ptr=arr;
+• *(ptr+i) == ptr[i]
+• *(i+ptr) == i[ptr]
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Pointer and Constant
+1.
+Show that if we do not declare variable as constant then we can modify it.
+2.
+Demo of const variables are assigned values at the time of declaration.
+3.
+Declare one pointer variable and try to modify value of constant  (float *fptr; fptr=&PI;)
+4.
+const float PI=3.14;     
+const float *fptr;    
+fptr=&PI;   / /*fptr=40.5 // not allowed as *fptr is constant
+float fval=48.23;      fptr=&fval;         print(fval,*fptr)
+Conclusion is : value at fptr where it is pointing to is constant where as fptr is not constant, initially fptr is pointing to int const 
+later it points to char const.
+5.  const float * const fptr=&PI;
+we cant do following:
+-change the value inside pointer
+-change the address location of ptr
+Conclusion : value at fptr where it is pointing to is constant where as fptr is also constant
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

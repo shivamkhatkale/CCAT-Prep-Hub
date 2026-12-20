@@ -1,0 +1,74 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Nested structures
+• One can define a structure which in turn can contain another structure as one of its members.
+• Example:
+typedef struct
+{ int dd;  int mm;  int yy;  }DATE;
+typedef struct
+{ int rollno;
+int marks;
+struct
+{
+char fname[10];
+char mname[10];
+char lname[10];
+}name;
+DATE dob;
+}STUDENT;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Arrays of structure
+• C does not limit a programmer to storing simple data types inside an array. User defined structures too 
+can be elements of an array. 
+• <keyword_struct> <struct_name> <struct_variablename>[sizeof_elements];
+• struct student s[10];
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Passing Structure to a Function by Value and by Reference
+• A structure can be passed to any function from main function or from any sub function.
+• Structure definition will be available within the function only.
+• Example
+struct student
+{ int rollno; int age; };
+void display(student s);  // passing structure by value in function argument
+//display(st); // calling function
+void show(student *s); // passing structure by reference in function argument
+//show(&st); // calling function
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Structures and Pointers
+• Just like a variable, you can declare a pointer pointing to a structure and assign the beginning address 
+of a structure to it. 
+void main()
+{
+struct student s1={10,”Akshita”,78.67};
+struct student *ptr = &s1;
+printf(“size=%d”,sizeof(ptr));
+printf(“roll=%d,nm=%s,avg=%f”,ptrroll, 
+ptrname, ptravg);
+}
+Pointer to Structure
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

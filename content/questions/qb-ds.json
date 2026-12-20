@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "B-ds-001",
+    "section": "B",
+    "topic": "ds1",
+    "q": "In a linear search of a list of n elements, when does the worst case occur?",
+    "options": [
+      "Only when the key is at the first position",
+      "Only when the key is at the last position",
+      "When the key is at the last position or is not present in the list",
+      "Only when the key is not present in the list"
+    ],
+    "answer": 2,
+    "why": "The worst case is the maximum number of comparisons, n. That happens both when the key sits at the last position and when it is absent, because every element is checked. Choosing only one of the two cases misses half of the answer.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-002",
+    "section": "B",
+    "topic": "ds1",
+    "q": "A list holds n distinct elements and each position is equally likely to hold the key. On average, how many comparisons does a successful linear search make?",
+    "options": [
+      "n / 2",
+      "n",
+      "(n + 1) / 2",
+      "n - 1"
+    ],
+    "answer": 2,
+    "why": "Finding the key at position k costs k comparisons, so the average of 1..n is (n+1)/2, which is still Theta(n). n/2 forgets that position 1 needs one comparison, not zero.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-003",
+    "section": "B",
+    "topic": "ds1",
+    "q": "What is the output of the program?",
+    "code": "int search(int a[], int n, int k, int *cmp) {\n    int i;\n    *cmp = 0;\n    for (i = 0; i < n; i++) {\n        (*cmp)++;\n        if (a[i] == k) return i;\n    }\n    return -1;\n}\nint main(void) {\n    int a[] = {4, 9, 7, 1, 7}, c;\n    int idx = search(a, 5, 7, &c);\n    printf(\"%d %d\", idx, c);\n    return 0;\n}",
+    "expect": "2 3",
+    "options": [
+      "3 4",
+      "2 3",
+      "2 2",
+      "-1 5"
+    ],
+    "answer": 1,
+    "why": "Linear search stops at the first match: 7 is at index 2 after 3 comparisons (4, 9, 7). Choosing 3 4 treats the second 7 as the match, but the function returns at the first one.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-004",
+    "section": "B",
+    "topic": "ds1",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i, j, count = 0;\n    for (i = 0; i < 6; i++)\n        for (j = 0; j < i; j++)\n            count++;\n    printf(\"%d\", count);\n    return 0;\n}",
+    "expect": "15",
+    "options": [
+      "21",
+      "15",
+      "36",
+      "30"
+    ],
+    "answer": 1,
+    "why": "For i = 0..5 the inner loop runs i times: 0+1+2+3+4+5 = 15, which is n(n-1)/2. Students who count j <= i get 21, and n*n gives 36.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-005",
+    "section": "B",
+    "topic": "ds1",
+    "q": "What is the output of the program? (The loop pattern is O(n log n).)",
+    "code": "int main(void) {\n    int i, j, count = 0, n = 16;\n    for (i = 0; i < n; i++)\n        for (j = 1; j < n; j *= 2)\n            count++;\n    printf(\"%d\", count);\n    return 0;\n}",
+    "expect": "64",
+    "options": [
+      "16",
+      "256",
+      "64",
+      "80"
+    ],
+    "answer": 2,
+    "why": "The outer loop runs 16 times; the inner loop doubles j through 1, 2, 4, 8, which is 4 iterations (log2 16). The total is 16 x 4 = 64. Counting 5 inner iterations gives 80, and treating the inner loop as n steps gives 256.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-006",
+    "section": "B",
+    "topic": "ds1",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int i, count = 0;\n    for (i = 2; i < 1000; i = i * i)\n        count++;\n    printf(\"%d\", count);\n    return 0;\n}",
+    "expect": "4",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "10"
+    ],
+    "answer": 2,
+    "why": "i takes the values 2, 4, 16, 256 and then 65536, so the body runs 4 times: the loop is O(log log n), not O(log n). Counting 65536 as an iteration gives 5, and assuming log2(1000) is about 10 gives 10.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-007",
+    "section": "B",
+    "topic": "ds1",
+    "q": "An algorithm with O(n^2) running time takes 2 seconds for n = 1000. About how long will it take for n = 3000?",
+    "options": [
+      "18 seconds",
+      "6 seconds",
+      "9 seconds",
+      "54 seconds"
+    ],
+    "answer": 0,
+    "why": "Tripling n multiplies an n^2 cost by 3^2 = 9, so 2 x 9 = 18 s. 6 s assumes linear growth, 9 s forgets the original 2 s and 54 s uses a cubic factor.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-008",
+    "section": "B",
+    "topic": "ds1",
+    "q": "A recursive function satisfies T(n) = T(n/2) + 1 with T(1) = 1. What is its time complexity?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "answer": 1,
+    "why": "The problem size halves on every call and each call does constant work, so about log2 n calls are made. O(n) would need the work per level to double, which does not happen here.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-009",
+    "section": "B",
+    "topic": "ds2",
+    "q": "What is the maximum number of comparisons binary search needs on a sorted array of 1024 elements?",
+    "options": [
+      "11",
+      "10",
+      "512",
+      "1024"
+    ],
+    "answer": 0,
+    "why": "Each comparison halves the range, so floor(log2 1024) + 1 = 11 comparisons are needed in the worst case. Answering 10 forgets the final comparison on a one-element range.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-010",
+    "section": "B",
+    "topic": "ds2",
+    "q": "What is the maximum number of comparisons binary search needs for an unsuccessful search in a sorted array of 100 elements?",
+    "options": [
+      "6",
+      "8",
+      "50",
+      "7"
+    ],
+    "answer": 3,
+    "why": "floor(log2 100) + 1 = 6 + 1 = 7. Rounding log2 100 = 6.64 up to 7 and then adding one gives 8, a common double count.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-011",
+    "section": "B",
+    "topic": "ds2",
+    "q": "Binary search with lo = 0, hi = n-1 and mid = (lo+hi)/2 looks for 70 in {10,20,30,40,50,60,70,80,90,100,110}. Which indexes are probed, in order?",
+    "options": [
+      "5, 7, 6",
+      "5, 8, 6",
+      "5, 6",
+      "5, 8, 7"
+    ],
+    "answer": 1,
+    "why": "mid = 5 holds 60 < 70, so lo = 6; mid = (6+10)/2 = 8 holds 90 > 70, so hi = 7; mid = (6+7)/2 = 6 holds 70. Using hi = mid instead of mid-1, or mixing up the halves, gives the wrong sequences.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-012",
+    "section": "B",
+    "topic": "ds2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a[] = {3, 8, 15, 21, 27, 34, 42, 56, 63, 71, 80, 95, 99};\n    int lo = 0, hi = 12, key = 63, steps = 0, pos = -1;\n    while (lo <= hi) {\n        int mid = (lo + hi) / 2;\n        steps++;\n        if (a[mid] == key) { pos = mid; break; }\n        else if (a[mid] < key) lo = mid + 1;\n        else hi = mid - 1;\n    }\n    printf(\"%d %d\", pos, steps);\n    return 0;\n}",
+    "expect": "8 4",
+    "options": [
+      "8 4",
+      "8 3",
+      "7 4",
+      "9 4"
+    ],
+    "answer": 0,
+    "why": "Probes: mid=6 (42 < 63) so lo=7; mid=9 (71 > 63) so hi=8; mid=7 (56 < 63) so lo=8; mid=8 holds 63. Result is index 8 after 4 iterations. Index 7 or a count of 3 come from off-by-one errors in the lo/hi updates.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-013",
+    "section": "B",
+    "topic": "ds2",
+    "q": "What is the output of the program? (Look carefully at the loop condition.)",
+    "code": "int find(int a[], int n, int key) {\n    int lo = 0, hi = n - 1;\n    while (lo < hi) {\n        int mid = (lo + hi) / 2;\n        if (a[mid] == key) return mid;\n        if (a[mid] < key) lo = mid + 1;\n        else hi = mid - 1;\n    }\n    return -1;\n}\nint main(void) {\n    int a[] = {10, 20, 30, 40, 50, 60};\n    printf(\"%d\", find(a, 6, 60));\n    return 0;\n}",
+    "expect": "-1",
+    "options": [
+      "5",
+      "6",
+      "-1",
+      "0"
+    ],
+    "answer": 2,
+    "why": "With while (lo < hi) the loop ends when lo == hi, so the last remaining candidate is never examined. Searching for 60, the last element, finishes with lo = hi = 5 and returns -1. The correct condition is lo <= hi.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-014",
+    "section": "B",
+    "topic": "ds2",
+    "q": "What is the best-case (asymptotic lower bound) time complexity of binary search?",
+    "options": [
+      "Omega(1)",
+      "Omega(log n)",
+      "Omega(n)",
+      "Theta(n)"
+    ],
+    "answer": 0,
+    "why": "In the best case the key is the very first middle element, found in one comparison, so the lower bound is Omega(1). Omega(log n) describes the average/worst case. The institute quiz lists this item without Omega(1) among its options and keys 'none of the above'; here Omega(1) is given explicitly.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-015",
+    "section": "B",
+    "topic": "ds2",
+    "q": "Why is binary search no faster than linear search on a sorted singly linked list?",
+    "options": [
+      "A linked list cannot be kept sorted",
+      "Nodes in a list cannot be compared",
+      "A linked list has no last node",
+      "The middle node cannot be reached directly; it needs a traversal from the head"
+    ],
+    "answer": 3,
+    "why": "Binary search relies on O(1) random access to the middle index, which arrays give. In a list, finding the middle costs O(n), so the total is no better than linear search.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-016",
+    "section": "B",
+    "topic": "ds2",
+    "q": "A binary search may make at most 4 comparisons in the worst case. What is the largest sorted array it can handle?",
+    "options": [
+      "16 elements",
+      "15 elements",
+      "8 elements",
+      "4 elements"
+    ],
+    "answer": 1,
+    "why": "With k comparisons you can cover 2^k - 1 elements: 2^4 - 1 = 15. Choosing 16 forgets the -1, because the first middle element is itself one of the compared elements.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-017",
+    "section": "B",
+    "topic": "ds2",
+    "q": "What is the output of the program?",
+    "code": "int main(void) {\n    int a[] = {1, 2, 2, 2, 3, 4};\n    int lo = 0, hi = 5, res = -1;\n    while (lo <= hi) {\n        int mid = (lo + hi) / 2;\n        if (a[mid] == 2) { res = mid; hi = mid - 1; }\n        else if (a[mid] < 2) lo = mid + 1;\n        else hi = mid - 1;\n    }\n    printf(\"%d\", res);\n    return 0;\n}",
+    "expect": "1",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": 3,
+    "why": "Instead of stopping at a match, the code remembers it and keeps searching the left half (hi = mid-1). For {1,2,2,2,3,4} mid=2 matches, then mid=0 is too small, then mid=1 matches again: the first occurrence is index 1. A plain binary search would return 2.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-018",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Selection sort (find the minimum of the unsorted part and swap it to the front) is applied to 30 20 60 50 10 40. What is the array after 3 passes?",
+    "options": [
+      "10 20 60 50 30 40",
+      "10 20 30 40 50 60",
+      "10 30 20 40 50 60",
+      "10 20 30 50 60 40"
+    ],
+    "answer": 3,
+    "why": "Pass 1 swaps 10 with 30: 10 20 60 50 30 40. Pass 2 keeps 20. Pass 3 swaps 30 with 60: 10 20 30 50 60 40. The institute quiz keys 10 20 30 60 50 40, which is what the exchange-style variant (swap a[i] with every smaller a[j]) gives; with the standard swap-the-minimum algorithm the answer is 10 20 30 50 60 40.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-019",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Bubble sort (compare adjacent elements, the largest sinks to the end) is applied to 30 20 60 50 10 40. What is the array after 3 passes?",
+    "options": [
+      "30 20 10 50 40 60",
+      "30 10 20 40 50 60",
+      "20 10 30 40 50 60",
+      "10 20 30 40 50 60"
+    ],
+    "answer": 2,
+    "why": "Pass 1 gives 20 30 50 10 40 60, pass 2 gives 20 30 10 40 50 60 and pass 3 gives 20 10 30 40 50 60. Each pass fixes only one element at the end, and the small element 10 moves just one place left per pass.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-020",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Insertion sort is applied to 7 3 9 2 5 1. What does the array look like after the first 3 insertion steps (elements at index 1, 2 and 3 inserted)?",
+    "options": [
+      "3 7 9 2 5 1",
+      "1 2 3 5 7 9",
+      "2 3 5 7 9 1",
+      "2 3 7 9 5 1"
+    ],
+    "answer": 3,
+    "why": "Step 1 inserts 3 giving 3 7 9 2 5 1; step 2 leaves 9 in place; step 3 inserts 2 at the front giving 2 3 7 9 5 1. The right part is still untouched, which distinguishes insertion sort from selection sort.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-021",
+    "section": "B",
+    "topic": "ds3",
+    "q": "What is the output of the program? (It counts the swaps made by bubble sort.)",
+    "code": "int main(void) {\n    int a[] = {4, 3, 2, 1, 5, 0}, n = 6, i, j, t, swaps = 0;\n    for (i = 0; i < n - 1; i++)\n        for (j = 0; j < n - 1 - i; j++)\n            if (a[j] > a[j + 1]) {\n                t = a[j]; a[j] = a[j + 1]; a[j + 1] = t;\n                swaps++;\n            }\n    printf(\"%d\", swaps);\n    return 0;\n}",
+    "expect": "11",
+    "options": [
+      "15",
+      "9",
+      "6",
+      "11"
+    ],
+    "answer": 3,
+    "why": "Swaps in bubble sort equal the number of inversions: 4 is above 3,2,1,0 (4); 3 above 2,1,0 (3); 2 above 1,0 (2); 1 above 0 (1); 5 above 0 (1) = 11. n(n-1)/2 = 15 holds only for a completely reversed array.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-022",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Selection sort (swap only when the minimum is not already in place) sorts 5 4 3 2 1. How many swaps are made?",
+    "options": [
+      "10",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "why": "Pass 1 swaps 5 and 1: 1 4 3 2 5; pass 2 swaps 4 and 2: 1 2 3 4 5; the remaining passes find the minimum already in place. Total 2 swaps. Bubble sort would need 10 swaps for the same input; selection sort needs at most n-1.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-023",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Insertion sort on 8 3 5 1 9 2 needs how many element shifts (moves of an element one place right) in total?",
+    "options": [
+      "15",
+      "7",
+      "9",
+      "5"
+    ],
+    "answer": 2,
+    "why": "The shift count equals the number of inversions: 8 is above 3,5,1,2 (4); 3 above 1,2 (2); 5 above 1,2 (2); 1 above none; 9 above 2 (1) = 9. The maximum, 15, occurs only for reverse-sorted input.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-024",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Which of these sorting algorithms has the same order of time complexity (Theta(n^2) for selection, Theta(n log n) for merge) in every case, best, average and worst?",
+    "options": [
+      "Selection sort and merge sort",
+      "Bubble sort and insertion sort",
+      "Insertion sort and merge sort",
+      "Bubble sort and selection sort"
+    ],
+    "answer": 0,
+    "why": "Selection sort always scans the remaining part to find the minimum, and merge sort always splits and merges, so their order never changes. Bubble sort (with a swapped flag) and insertion sort drop to O(n) on sorted input.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-025",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Which sorting algorithm is also called 'sinking sort'?",
+    "options": [
+      "Bubble sort",
+      "Selection sort",
+      "Insertion sort",
+      "Quick sort"
+    ],
+    "answer": 0,
+    "why": "In bubble sort the largest elements sink to the end of the array pass by pass (smaller ones bubble up). Selection and insertion sort do not move elements by adjacent swaps in this way.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-026",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Which algorithm does NOT use the divide-and-conquer strategy?",
+    "options": [
+      "Merge sort",
+      "Quick sort",
+      "Binary search",
+      "Insertion sort"
+    ],
+    "answer": 3,
+    "why": "Insertion sort grows a sorted prefix one element at a time without dividing the problem. Merge sort, quick sort and binary search each split the problem into smaller parts.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-027",
+    "section": "B",
+    "topic": "ds3",
+    "q": "Which statement about stability of sorting algorithms is true?",
+    "options": [
+      "Selection sort is stable because it makes at most n-1 swaps",
+      "Quick sort is stable because it partitions around a pivot",
+      "Merge sort is not stable because it uses extra memory",
+      "Insertion sort and merge sort are stable; selection sort and quick sort (usual versions) are not"
+    ],
+    "answer": 3,
+    "why": "Stable means equal keys keep their original order. Insertion and merge sort never jump an element over an equal one. Selection sort's long-distance swap can reorder equals (for example 2a 2b 1 becomes 1 2b 2a), and quick sort partitioning also does.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-028",
+    "section": "B",
+    "topic": "ds3",
+    "q": "What is the worst-case time complexity of quick sort (with the first or last element as pivot) and when does it occur?",
+    "options": [
+      "O(n log n), when the array is already sorted",
+      "O(n^2), when all pivots split the array exactly in half",
+      "O(n), when the array is already sorted",
+      "O(n^2), when the array is already sorted"
+    ],
+    "answer": 3,
+    "why": "A pivot that is always the smallest or largest element leaves one side empty, giving n levels of partitioning with O(n) work each. Sorted input does exactly that. Perfectly halving pivots give the best case, O(n log n).",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-029",
+    "section": "B",
+    "topic": "ds3",
+    "q": "In selection sort, what is the maximum number of passes needed to sort n elements?",
+    "options": [
+      "n",
+      "n / 2",
+      "2n",
+      "n - 1"
+    ],
+    "answer": 3,
+    "why": "After n-1 passes the first n-1 positions hold their final values, so the last element is automatically in place. Answering n counts a pointless last pass.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-ds-030",
+    "section": "B",
+    "topic": "ds3",
+    "q": "What is the output of the program? (Bubble sort with an early-exit flag.)",
+    "code": "int main(void) {\n    int a[] = {2, 3, 4, 5, 1}, n = 5, i, t, swapped, passes = 0;\n    do {\n        swapped = 0;\n        passes++;\n        for (i = 0; i < n - 1; i++)\n            if (a[i] > a[i + 1]) {\n                t = a[i]; a[i] = a[i + 1]; a[i + 1] = t;\n                swapped = 1;\n            }\n    } while (swapped);\n    printf(\"%d\", passes);\n    return 0;\n}",
+    "expect": "5",
+    "options": [
+      "5",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "why": "The small value 1 moves only one place left per pass, so 4 passes are needed to bring it to the front (2 3 4 1 5, 2 3 1 4 5, 2 1 3 4 5, 1 2 3 4 5); the 5th pass finds no swap. Total passes = 5. A big element at the front would sort in one pass, but a small element at the end is the worst for bubble sort.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-031",
+    "section": "B",
+    "topic": "ds4",
+    "q": "What is the output of the program?",
+    "code": "struct node { int data; struct node *next; };\nstruct node *add(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = NULL;\n    if (h == NULL) return n;\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = n;\n    return h;\n}\nint main(void) {\n    struct node *h = NULL;\n    h = add(h, 3);\n    h = add(h, 8);\n    h = add(h, 5);\n    h = add(h, 1);\n    struct node *t;\n    for (t = h; t; t = t->next) printf(\"%d \", t->data);\n    return 0;\n}",
+    "expect": "3 8 5 1",
+    "options": [
+      "1 5 8 3",
+      "3 8 5 1",
+      "3 8 5",
+      "8 5 1"
+    ],
+    "answer": 1,
+    "why": "add() appends at the tail, so the list is 3 -> 8 -> 5 -> 1 and a head-to-tail traversal prints the values in insertion order. 1 5 8 3 would be the result of inserting at the head instead.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-032",
+    "section": "B",
+    "topic": "ds4",
+    "q": "What is the output of the program?",
+    "code": "struct node { int data; struct node *next; };\nstruct node *addf(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = h;\n    return n;\n}\nint main(void) {\n    struct node *h = NULL, *t;\n    h = addf(h, 4);\n    h = addf(h, 7);\n    h = addf(h, 2);\n    h = addf(h, 9);\n    for (t = h; t; t = t->next) printf(\"%d \", t->data);\n    return 0;\n}",
+    "expect": "9 2 7 4",
+    "options": [
+      "4 7 2 9",
+      "4 9",
+      "9 2 7",
+      "9 2 7 4"
+    ],
+    "answer": 3,
+    "why": "Each call places the new node in front of the old head, so the last value inserted ends up first: 9 2 7 4. The result is the reverse of the insertion order.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-033",
+    "section": "B",
+    "topic": "ds4",
+    "q": "The list is 2 -> 4 -> 6 -> 8 -> 10. What is the output of the program?",
+    "code": "struct node { int data; struct node *next; };\nstruct node *add(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = NULL;\n    if (h == NULL) return n;\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = n;\n    return h;\n}\nint mid(struct node *h) {\n    struct node *s = h, *f = h;\n    while (f && f->next) { s = s->next; f = f->next->next; }\n    return s->data;\n}\nint main(void) {\n    struct node *h = NULL;\n    h = add(h, 2);\n    h = add(h, 4);\n    h = add(h, 6);\n    h = add(h, 8);\n    h = add(h, 10);\n    printf(\"%d\", mid(h));\n    return 0;\n}",
+    "expect": "6",
+    "options": [
+      "6",
+      "4",
+      "10",
+      "5"
+    ],
+    "answer": 0,
+    "why": "The slow pointer moves one node while the fast pointer moves two, so when fast reaches the end slow is on the middle node: for five nodes the third one, 6. 5 would be the node count, and 4 comes from stopping one step early.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-034",
+    "section": "B",
+    "topic": "ds4",
+    "q": "What is the output of the program?",
+    "code": "struct node { int data; struct node *next; };\nstruct node *add(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = NULL;\n    if (h == NULL) return n;\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = n;\n    return h;\n}\nvoid rev(struct node *p) {\n    if (p == NULL) return;\n    rev(p->next);\n    printf(\"%d \", p->data);\n}\nint main(void) {\n    struct node *h = NULL;\n    h = add(h, 3);\n    h = add(h, 5);\n    h = add(h, 8);\n    rev(h);\n    return 0;\n}",
+    "expect": "8 5 3",
+    "options": [
+      "8 5 3",
+      "3 5 8",
+      "8 3",
+      "5 3"
+    ],
+    "answer": 0,
+    "why": "The function recursively prints the rest of the list first and then the current node's data, which prints the list backwards from the tail: 8 5 3. Placing the printf before the recursive call would print the original order 3 5 8.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-035",
+    "section": "B",
+    "topic": "ds4",
+    "q": "What is the output of the program?",
+    "code": "struct node { int data; struct node *next; };\nstruct node *add(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = NULL;\n    if (h == NULL) return n;\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = n;\n    return h;\n}\nstruct node *rev(struct node *h) {\n    struct node *prev = NULL, *cur = h, *nx;\n    while (cur) {\n        nx = cur->next;\n        cur->next = prev;\n        prev = cur;\n        cur = nx;\n    }\n    return prev;\n}\nint main(void) {\n    struct node *h = NULL;\n    h = add(h, 1);\n    h = add(h, 2);\n    h = add(h, 3);\n    h = add(h, 4);\n    h = add(h, 5);\n    h = rev(h);\n    struct node *t;\n    for (t = h; t; t = t->next) printf(\"%d \", t->data);\n    return 0;\n}",
+    "expect": "5 4 3 2 1",
+    "options": [
+      "1 2 3 4 5",
+      "5 4 3 2 1",
+      "1",
+      "5 4 3 2"
+    ],
+    "answer": 1,
+    "why": "The loop reverses every next pointer using prev/cur/nx and returns prev, the old tail, as the new head. Traversing from it prints 5 4 3 2 1. Forgetting to save cur->next in nx would lose the rest of the list.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-036",
+    "section": "B",
+    "topic": "ds4",
+    "q": "What is the output of the program? (The function deletes nodes whose data equals key.)",
+    "code": "struct node { int data; struct node *next; };\nstruct node *add(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = NULL;\n    if (h == NULL) return n;\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = n;\n    return h;\n}\nstruct node *del(struct node *h, int key) {\n    while (h && h->data == key) h = h->next;\n    struct node *t = h;\n    while (t && t->next) {\n        if (t->next->data == key) t->next = t->next->next;\n        else t = t->next;\n    }\n    return h;\n}\nint main(void) {\n    struct node *h = NULL;\n    h = add(h, 1);\n    h = add(h, 2);\n    h = add(h, 2);\n    h = add(h, 3);\n    h = add(h, 4);\n    h = del(h, 2);\n    struct node *t;\n    for (t = h; t; t = t->next) printf(\"%d \", t->data);\n    return 0;\n}",
+    "expect": "1 3 4",
+    "options": [
+      "1 2 3 4",
+      "1 3 4",
+      "1 3",
+      "3 4"
+    ],
+    "answer": 1,
+    "why": "Both nodes holding 2 are unlinked while the head is advanced past leading matches, so the remaining list is 1 -> 3 -> 4. Without the inner while loop only the first matching node would go. The head node is not a match here, so the head stays 1.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-037",
+    "section": "B",
+    "topic": "ds4",
+    "q": "What is the time complexity of inserting a new node at the head of a singly linked list that stores only a head pointer?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n^2)"
+    ],
+    "answer": 0,
+    "why": "Only the new node and the head pointer change, whatever the list length. Adding at the tail needs a traversal from the head (O(n)) unless a tail pointer is kept.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-038",
+    "section": "B",
+    "topic": "ds4",
+    "q": "For a singly linked list with only a head pointer, which operation takes O(n) time?",
+    "options": [
+      "Inserting a node at the beginning",
+      "Deleting the first node",
+      "Reading the data of the first node",
+      "Deleting the last node"
+    ],
+    "answer": 3,
+    "why": "To delete the last node, the pointer of the second-last node must be changed, and finding that node needs a traversal of the list. The first-node operations touch only the head and are O(1).",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-039",
+    "section": "B",
+    "topic": "ds4",
+    "q": "The following code is meant to insert a node after a given node p. Which statement order is correct?",
+    "options": [
+      "p->next = n; n->next = p->next;",
+      "n->next = p->next; p->next = n;",
+      "n->next = p; p->next = n;",
+      "p->next = n->next; n->next = p;"
+    ],
+    "answer": 1,
+    "why": "The new node must first take over p's old successor (n->next = p->next) and only then can p be re-pointed to n. Reversing the two lines makes n->next point to n itself and the rest of the list is lost.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-040",
+    "section": "B",
+    "topic": "ds5",
+    "q": "What is the output of the program? (The list keeps a pointer to the last node.)",
+    "code": "struct node { int data; struct node *next; };\nstruct node *addc(struct node *last, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v;\n    if (last == NULL) { n->next = n; return n; }\n    n->next = last->next;\n    last->next = n;\n    return n;\n}\nint main(void) {\n    struct node *last = NULL, *t;\n    int i;\n    for (i = 1; i <= 4; i++) last = addc(last, i);\n    t = last->next;\n    do { printf(\"%d \", t->data); t = t->next; } while (t != last->next);\n    return 0;\n}",
+    "expect": "1 2 3 4",
+    "options": [
+      "4 3 2 1",
+      "1 4",
+      "4 1 2 3",
+      "1 2 3 4"
+    ],
+    "answer": 3,
+    "why": "Each new node is placed after the current last node and becomes the new last, so the order from last->next (the first node) is the insertion order 1 2 3 4. The traversal prints each node once and stops when it returns to the start.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-041",
+    "section": "B",
+    "topic": "ds5",
+    "q": "What is the output of the program?",
+    "code": "struct node { int data; struct node *next; };\nstruct node *addc(struct node *last, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v;\n    if (last == NULL) { n->next = n; return n; }\n    n->next = last->next;\n    last->next = n;\n    return n;\n}\nint main(void) {\n    struct node *last = NULL, *t;\n    int i;\n    for (i = 1; i <= 3; i++) last = addc(last, i);\n    t = last;\n    do { printf(\"%d \", t->data); t = t->next; } while (t != last);\n    return 0;\n}",
+    "expect": "3 1 2",
+    "options": [
+      "1 2 3",
+      "3 3 1",
+      "1 2 3 1",
+      "3 1 2"
+    ],
+    "answer": 3,
+    "why": "The pointer t starts at the last node (value 3), so 3 is printed first; following next wraps around to 1 and 2, and the loop ends when t is back at last. Starting at last->next would print 1 2 3.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-042",
+    "section": "B",
+    "topic": "ds5",
+    "q": "In a singly circular linked list, how can the end of the list be detected during traversal?",
+    "options": [
+      "The next pointer of a node is NULL",
+      "The data of the node is 0",
+      "The next pointer of a node points back to the starting node",
+      "The next pointer of a node points to the previous node"
+    ],
+    "answer": 2,
+    "why": "No node has a NULL next in a circular list; the last node links back to the first. A traversal that tests for NULL never ends (infinite loop).",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-043",
+    "section": "B",
+    "topic": "ds5",
+    "q": "What is the output of the program? (Counting 3 steps each time round a circle of 7 nodes, remove the node reached. Which node survives?)",
+    "code": "int main(void) {\n    int a[8] = {0,1,1,1,1,1,1,1}, left = 7, i = 0, c, last = 0;\n    while (left > 1) {\n        c = 0;\n        while (c < 3) {\n            i = i % 7 + 1;\n            if (a[i]) c++;\n        }\n        a[i] = 0;\n        left--;\n    }\n    for (i = 1; i <= 7; i++) if (a[i]) last = i;\n    printf(\"%d\", last);\n    return 0;\n}",
+    "expect": "4",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "1"
+    ],
+    "answer": 1,
+    "why": "Removal order with step 3 is 3, 6, 2, 7, 5, 1, leaving node 4 as the survivor. Wrong answers come from counting from the wrong node after a deletion (the count restarts at the node after the removed one).",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-044",
+    "section": "B",
+    "topic": "ds5",
+    "q": "Floyd's cycle detection moves two pointers through a singly linked list. Which statement describes it correctly?",
+    "options": [
+      "Both pointers move one node per step; a cycle exists if one reaches NULL",
+      "The slow pointer moves one node and the fast pointer two nodes per step; a cycle exists if they meet",
+      "The fast pointer moves one node and the slow pointer two nodes; they meet at the head",
+      "Two pointers start at both ends of the list and move towards each other"
+    ],
+    "answer": 1,
+    "why": "With a loop in the list the faster pointer eventually laps the slower one and they meet inside the cycle; without a loop the fast pointer reaches NULL. Both moving at the same speed can never meet.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-045",
+    "section": "B",
+    "topic": "ds5",
+    "q": "What is the output of the program? (Floyd's algorithm on a list whose last node points back to the second node.)",
+    "code": "struct node { int data; struct node *next; };\nstruct node *add(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node));\n    n->data = v; n->next = NULL;\n    if (h == NULL) return n;\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = n;\n    return h;\n}\nint hascycle(struct node *h) {\n    struct node *s = h, *f = h;\n    while (f && f->next) {\n        s = s->next; f = f->next->next;\n        if (s == f) return 1;\n    }\n    return 0;\n}\nint main(void) {\n    struct node *h = NULL;\n    h = add(h, 1);\n    h = add(h, 2);\n    h = add(h, 3);\n    h = add(h, 4);\n    h = add(h, 5);\n    struct node *t = h;\n    while (t->next) t = t->next;\n    t->next = h->next;\n    printf(\"%d\", hascycle(h));\n    return 0;\n}",
+    "expect": "1",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Infinite loop"
+    ],
+    "answer": 1,
+    "why": "Node 5 points back to node 2. The slow pointer moves 1 step and the fast pointer 2 steps each round, and they meet inside the cycle, so the function returns 1 and the program does not hang. The result 0 would mean no cycle was found.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-046",
+    "section": "B",
+    "topic": "ds5",
+    "q": "Which operation is O(1) in a singly circular linked list that keeps a pointer to its LAST node?",
+    "options": [
+      "Deletion of the last node",
+      "Searching for a given value",
+      "Reversing the list",
+      "Insertion at both the beginning and the end"
+    ],
+    "answer": 3,
+    "why": "last->next is the first node, so a node can be added in front of it or after last in constant time. Deleting the last node still needs the node before it, which requires a traversal.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-047",
+    "section": "B",
+    "topic": "ds5",
+    "q": "To delete the node X of a singly linked list when ONLY a pointer to X is given (X is not the tail), which approach works in O(1)?",
+    "options": [
+      "Set X to NULL",
+      "Free X and leave the previous node untouched",
+      "Copy the next node's data into X and unlink the next node",
+      "Traverse from the head to find the previous node"
+    ],
+    "answer": 2,
+    "why": "Without the previous pointer you cannot unlink X itself, but you can overwrite X with its successor's data and delete the successor. Freeing X alone leaves a dangling pointer in the previous node; traversal makes it O(n).",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-048",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the postfix form of the infix expression A + B * C?",
+    "options": [
+      "AB+C*",
+      "BC*A+",
+      "+A*BC",
+      "ABC*+"
+    ],
+    "answer": 3,
+    "why": "Multiplication has higher precedence, so B * C is converted first (BC*) and then added to A: ABC*+. AB+C* is the result of ignoring precedence and evaluating strictly left to right; +A*BC is a prefix form.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-049",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Convert the infix expression (A+B)*C-D/E to postfix.",
+    "options": [
+      "AB+C*D-E/",
+      "ABC*+DE/-",
+      "AB+CDE/*-",
+      "AB+C*DE/-"
+    ],
+    "answer": 3,
+    "why": "Brackets force A+B first: AB+; multiplying by C gives AB+C*; D/E gives DE/; the final subtraction goes last: AB+C*DE/-. AB+C*D-E/ evaluates the minus before the division and ABC*+DE/- ignores the brackets.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-050",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the prefix form of the infix expression A+B*C-D?",
+    "options": [
+      "+A*BC-D",
+      "-+A*BCD",
+      "ABC*+D-",
+      "-+AB*CD"
+    ],
+    "answer": 1,
+    "why": "B*C binds first (*BC), A plus that gives +A*BC, and subtracting D puts the minus in front: -+A*BCD. ABC*+D- is the postfix form; the prefix operator always comes before its operands.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-051",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Evaluate the postfix expression 5 6 2 + * 12 4 / -.",
+    "options": [
+      "29",
+      "37",
+      "7",
+      "43"
+    ],
+    "answer": 1,
+    "why": "6 2 + = 8; 5 * 8 = 40; 12 4 / = 3; 40 - 3 = 37. The first pop is the right operand; skipping the division step or mixing up the order of the operands gives values such as 29, 7 or 43.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-052",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Evaluate the postfix expression 9 3 - 2 * 8 4 / +.",
+    "options": [
+      "10",
+      "6",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "why": "9 3 - = 6; 6 * 2 = 12; 8 4 / = 2; 12 + 2 = 14. Reading 8 4 / as 4 / 8 or dropping a step produces values such as 10 or 16.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-053",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Evaluate the prefix expression - * 2 3 / 8 4.",
+    "options": [
+      "0",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "why": "Scanning right to left: 8 4 / = 2, 2 3 * = 6, then 6 - 2 = 4. Adding instead of subtracting gives 8; 16 comes from not dividing first.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-054",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the output of the program?",
+    "code": "int st[50], top = -1;\nvoid push(int x) { st[++top] = x; }\nint pop(void) { return st[top--]; }\nint main(void) {\n    push(10); push(20); push(30);\n    printf(\"%d \", pop());\n    printf(\"%d \", pop());\n    printf(\"%d\", pop());\n    return 0;\n}",
+    "expect": "30 20 10",
+    "options": [
+      "10 20 30",
+      "30 10",
+      "30 20 10",
+      "10 30"
+    ],
+    "answer": 2,
+    "why": "A stack is last-in-first-out: after pushing 10, 20 and 30 the pops return 30, 20 and 10. The pops are separate statements because the evaluation order of arguments in one printf is unspecified. 10 20 30 would be queue order.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-055",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the output of the program?",
+    "code": "int st[50], top = -1;\nvoid push(int x) { st[++top] = x; }\nint pop(void) { return st[top--]; }\nint main(void) {\n    int a, b, c;\n    push(1); push(2);\n    a = pop();\n    push(3); push(4);\n    b = pop();\n    c = pop();\n    printf(\"%d %d %d\", a, b, c);\n    return 0;\n}",
+    "expect": "2 4 3",
+    "options": [
+      "2 4 3",
+      "4 3 1",
+      "2 4 1",
+      "4 2 1"
+    ],
+    "answer": 0,
+    "why": "Stack states: [1,2] pop 2 gives [1]; push 3 and 4 gives [1,3,4]; pop 4 gives [1,3]; pop 3 gives [1]. The printed values are 2 4 3. 4 2 1 forgets that 2 was already popped.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-056",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Which stack operation can cause stack underflow?",
+    "options": [
+      "Push on an empty stack",
+      "Pop on an empty stack",
+      "Peek on a full stack",
+      "Push on a stack with one free slot"
+    ],
+    "answer": 1,
+    "why": "Underflow means removing from an empty stack; overflow is the opposite, pushing onto a full stack. Peek on a full stack works normally.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-ds-057",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Which of the following statements is true?",
+    "options": [
+      "A stack is a buffer in which data items are retrieved in the reverse order from which they were placed",
+      "A linked list is a collection of structures ordered by their physical placement in memory like an array",
+      "A doubly linked list has no beginning and no end",
+      "A stack retrieves its elements in the same order they were placed"
+    ],
+    "answer": 0,
+    "why": "That is the LIFO property of a stack. List nodes are ordered by pointers, not by physical placement, and a doubly linked list does have a first and a last node (their outer pointers are NULL), unlike a circular list.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-ds-058",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Which of these expressions has balanced brackets (checked with a stack)?",
+    "options": [
+      "[x+y)*z",
+      "((p+q)*r",
+      "(a+b)*[c-d]",
+      "s+t)*(u"
+    ],
+    "answer": 2,
+    "why": "Each closing bracket must match the most recent unmatched opening bracket. (a+b)*[c-d] nests correctly; [x+y) closes ) while [ is on top, ((p+q)*r leaves one ( unmatched, and s+t)*(u closes a bracket that was never opened.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-059",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the output of the program?",
+    "code": "int check(const char *s) {\n    char st[50]; int top = -1, i;\n    for (i = 0; s[i]; i++) {\n        char c = s[i];\n        if (c == '(' || c == '[') st[++top] = c;\n        else {\n            if (top < 0) return 0;\n            char o = st[top--];\n            if ((c == ')' && o != '(') || (c == ']' && o != '[')) return 0;\n        }\n    }\n    return top == -1;\n}\nint main(void) {\n    printf(\"%d%d%d\", check(\"([])\"), check(\"([)]\"), check(\"(()\"));\n    return 0;\n}",
+    "expect": "100",
+    "options": [
+      "110",
+      "100",
+      "101",
+      "111"
+    ],
+    "answer": 1,
+    "why": "([]) is properly nested (1). ([)] meets ) while [ is on top of the stack (0). (() ends with one ( still on the stack, so top != -1 (0). The output is 100.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-060",
+    "section": "B",
+    "topic": "ds6",
+    "q": "Operations on an initially empty stack: push A, push B, pop, push C, push D, pop, pop, push E. What are the contents from bottom to top at the end?",
+    "options": [
+      "A E",
+      "A C E",
+      "A B E",
+      "A D E"
+    ],
+    "answer": 0,
+    "why": "A B -> pop gives A; push C D gives A C D; two pops give A; push E gives A E. A common slip is to forget that two consecutive pops remove both D and C.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-061",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the output of the program?",
+    "code": "struct node { int data; struct node *prev, *next; };\nstruct node *addl(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node)), *t = h;\n    n->data = v; n->next = NULL; n->prev = NULL;\n    if (!h) return n;\n    while (t->next) t = t->next;\n    t->next = n; n->prev = t;\n    return h;\n}\nint main(void) {\n    struct node *h = NULL, *t;\n    int i;\n    for (i = 1; i <= 4; i++) h = addl(h, i * 10);\n    t = h;\n    while (t->next) t = t->next;\n    for (; t; t = t->prev) printf(\"%d \", t->data);\n    return 0;\n}",
+    "expect": "40 30 20 10",
+    "options": [
+      "10 20 30 40",
+      "40",
+      "40 30 20 10",
+      "10 40"
+    ],
+    "answer": 2,
+    "why": "The first loop walks next pointers to the tail node (40); the second loop follows prev pointers back to the head, printing the list in reverse: 40 30 20 10. That backward traversal is what a doubly linked list allows without recursion.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-062",
+    "section": "B",
+    "topic": "ds6",
+    "q": "What is the output of the program? (A middle node is deleted from a doubly linked list.)",
+    "code": "struct node { int data; struct node *prev, *next; };\nstruct node *addl(struct node *h, int v) {\n    struct node *n = malloc(sizeof(struct node)), *t = h;\n    n->data = v; n->next = NULL; n->prev = NULL;\n    if (!h) return n;\n    while (t->next) t = t->next;\n    t->next = n; n->prev = t;\n    return h;\n}\nint main(void) {\n    struct node *h = NULL, *t, *d;\n    h = addl(h, 10); h = addl(h, 20); h = addl(h, 30);\n    d = h->next;\n    d->prev->next = d->next;\n    d->next->prev = d->prev;\n    free(d);\n    for (t = h; t->next; t = t->next) printf(\"%d \", t->data);\n    printf(\"%d \", t->data);\n    for (; t; t = t->prev) printf(\"%d \", t->data);\n    return 0;\n}",
+    "expect": "10 30 30 10",
+    "options": [
+      "10 30 30 20",
+      "10 20 30 10",
+      "10 30 30 10",
+      "10 30 20 10"
+    ],
+    "answer": 2,
+    "why": "After unlinking 20, the forward walk prints 10 30; the walk then continues backward from the tail, and since 30's prev was updated to 10 the backward part is 30 10. If d->next->prev were not updated, the backward walk would visit the freed node 20.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-063",
+    "section": "B",
+    "topic": "ds7",
+    "q": "What is the output of the program?",
+    "code": "#define N 5\nint q[N], f = 0, r = -1, cnt = 0;\nvoid enq(int x) { r = (r + 1) % N; q[r] = x; cnt++; }\nint deq(void) { int x = q[f]; f = (f + 1) % N; cnt--; return x; }\nint main(void) {\n    enq(10); enq(20); enq(30);\n    printf(\"%d \", deq());\n    printf(\"%d \", deq());\n    printf(\"%d\", deq());\n    return 0;\n}",
+    "expect": "10 20 30",
+    "options": [
+      "30 20 10",
+      "10 30",
+      "30",
+      "10 20 30"
+    ],
+    "answer": 3,
+    "why": "A queue is first-in-first-out: values leave in the order they entered, 10 20 30. A stack would give 30 20 10.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-064",
+    "section": "B",
+    "topic": "ds7",
+    "q": "What is the output of the program? (circular queue of size 5)",
+    "code": "#define N 5\nint q[N], f = 0, r = -1, cnt = 0;\nvoid enq(int x) { r = (r + 1) % N; q[r] = x; cnt++; }\nint deq(void) { int x = q[f]; f = (f + 1) % N; cnt--; return x; }\nint main(void) {\n    enq(1); enq(2); enq(3); enq(4);\n    printf(\"%d \", deq());\n    printf(\"%d \", deq());\n    enq(5); enq(6);\n    printf(\"%d \", deq());\n    printf(\"f=%d r=%d\", f, r);\n    return 0;\n}",
+    "expect": "1 2 3 f=3 r=0",
+    "options": [
+      "1 2 3 f=3 r=5",
+      "1 2 3 f=2 r=0",
+      "1 2 3 f=2 r=1",
+      "1 2 3 f=3 r=0"
+    ],
+    "answer": 3,
+    "why": "Four enqueues fill indexes 0-3; two dequeues return 1 and 2 (f=2). Enqueue 5 goes to index 4 and enqueue 6 wraps round to index 0 because r = (r+1) % 5. The last dequeue returns 3 (f=3). An index of 5 can never appear.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-065",
+    "section": "B",
+    "topic": "ds7",
+    "q": "In a linear array queue of size N (front and rear start at 0 and -1), which condition indicates that the queue is full?",
+    "options": [
+      "rear == N",
+      "front == N - 1",
+      "rear == front",
+      "rear == N - 1"
+    ],
+    "answer": 3,
+    "why": "rear points to the last used index, so when rear reaches N-1 no more slots remain at the back (even if the front has moved on). rear == N would mean the index is already out of bounds.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-066",
+    "section": "B",
+    "topic": "ds7",
+    "q": "A circular queue of size N is implemented with front and rear indexes and one slot always kept empty to tell full from empty. Which condition means FULL?",
+    "options": [
+      "rear == N - 1",
+      "(rear + 1) % N == front",
+      "rear == front",
+      "(front + 1) % N == rear"
+    ],
+    "answer": 1,
+    "why": "If advancing rear by one (with wrap-around) would land on front, only the sacrificed slot remains, so the queue is full. rear == front is the empty condition in this scheme.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-067",
+    "section": "B",
+    "topic": "ds7",
+    "q": "A circular queue has capacity 8. front = 6 and rear = 1 (both are indexes of the first and last element, and the queue is not empty). How many elements does it hold?",
+    "options": [
+      "4",
+      "-5",
+      "3",
+      "2"
+    ],
+    "answer": 0,
+    "why": "The queue wraps: indexes 6, 7, 0, 1 are used, which is (rear - front + N) % N + 1 = 4. Plain rear - front is negative (-5) because the wrap-around is ignored, (rear - front + N) % N = 3 forgets the +1, and N - front = 2 counts only the part before the wrap.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-068",
+    "section": "B",
+    "topic": "ds7",
+    "q": "A priority queue always removes the smallest value first. Operations: insert 40, insert 10, insert 30, remove, insert 20, remove, remove. What is the sequence of removed values?",
+    "options": [
+      "10 20 30",
+      "40 10 30",
+      "10 40 30",
+      "10 30 40"
+    ],
+    "answer": 0,
+    "why": "The first remove returns 10; after inserting 20 the queue holds 40, 30, 20, so the next remove gives 20 and then 30. A normal FIFO queue would give 40 10 30.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-069",
+    "section": "B",
+    "topic": "ds7",
+    "q": "A min-priority queue is used: insert 5, 3, 8; remove; insert 1; remove; insert 9; remove; remove. What is the third value removed?",
+    "options": [
+      "8",
+      "5",
+      "9",
+      "1"
+    ],
+    "answer": 1,
+    "why": "Removals in order are 3 1 5 8: after removing 3 and then 1, the queue holds 5, 8, 9 and the smallest, 5, comes out third. FIFO order would remove 8 third.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-070",
+    "section": "B",
+    "topic": "ds7",
+    "q": "A queue is implemented with a singly linked list that has both a head and a tail pointer. Which pair of operations is then O(1)?",
+    "options": [
+      "Enqueue at the tail and dequeue at the head",
+      "Enqueue at the head and dequeue at the tail",
+      "Dequeue at the tail and enqueue at the tail",
+      "Searching and deleting an arbitrary value"
+    ],
+    "answer": 0,
+    "why": "The tail pointer gives direct access for insertion and the head gives direct access for deletion. Removing the tail would require finding the second-last node, which is O(n) in a singly linked list.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-071",
+    "section": "B",
+    "topic": "ds7",
+    "q": "A circular queue of size 6 stores its length in a separate count variable instead of leaving one slot empty. Which statement is true?",
+    "options": [
+      "All 6 slots can be used; the queue is full when count == 6",
+      "Only 5 slots can be used",
+      "The queue cannot tell empty from full",
+      "front must always be 0"
+    ],
+    "answer": 0,
+    "why": "The counter removes the ambiguity between the empty and full states, so every slot can hold data. Only the version without a counter or flag has to sacrifice one slot.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-072",
+    "section": "B",
+    "topic": "ds8",
+    "q": "The keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST in this order. What is the output of the in-order traversal?",
+    "options": [
+      "50 30 70 20 40 60 80 35",
+      "50 30 20 40 35 70 60 80",
+      "20 30 35 40 50 60 70 80",
+      "20 35 40 30 60 80 70 50"
+    ],
+    "answer": 2,
+    "why": "In-order traversal (left, root, right) of any BST prints the keys in ascending order. The other options are the insertion order, the pre-order and the post-order sequences.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-073",
+    "section": "B",
+    "topic": "ds8",
+    "q": "The keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST in this order. What is the output of the program?",
+    "code": "struct node { int key; struct node *l, *r; };\nstruct node *ins(struct node *t, int k) {\n    if (!t) { t = malloc(sizeof(struct node)); t->key = k; t->l = t->r = NULL; return t; }\n    if (k < t->key) t->l = ins(t->l, k);\n    else t->r = ins(t->r, k);\n    return t;\n}\nvoid ino(struct node *t) { if (t) { ino(t->l); printf(\"%d \", t->key); ino(t->r); } }\nvoid pre(struct node *t) { if (t) { printf(\"%d \", t->key); pre(t->l); pre(t->r); } }\nvoid post(struct node *t) { if (t) { post(t->l); post(t->r); printf(\"%d \", t->key); } }\nint ht(struct node *t) { if (!t) return 0; int a = ht(t->l), b = ht(t->r); return 1 + (a > b ? a : b); }\nint main(void) {\n    struct node *root = NULL;\n    int a[] = {50, 30, 70, 20, 40, 60, 80, 35}, i;\n    for (i = 0; i < 8; i++) root = ins(root, a[i]);\n    pre(root);\n    return 0;\n}",
+    "expect": "50 30 20 40 35 70 60 80",
+    "options": [
+      "20 30 35 40 50 60 70 80",
+      "20 35 40 30 60 80 70 50",
+      "50 30 20 40 35 70 60 80",
+      "50 30 70 20 40 60 80 35"
+    ],
+    "answer": 2,
+    "why": "Pre-order (root, left, right) visits 50, then the left subtree 30 (20, 40 (35)), then the right subtree 70 (60, 80). The ascending list is in-order and the level-by-level list is BFS order.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-074",
+    "section": "B",
+    "topic": "ds8",
+    "q": "The keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted into an empty BST in this order. What is the output of the program?",
+    "code": "struct node { int key; struct node *l, *r; };\nstruct node *ins(struct node *t, int k) {\n    if (!t) { t = malloc(sizeof(struct node)); t->key = k; t->l = t->r = NULL; return t; }\n    if (k < t->key) t->l = ins(t->l, k);\n    else t->r = ins(t->r, k);\n    return t;\n}\nvoid ino(struct node *t) { if (t) { ino(t->l); printf(\"%d \", t->key); ino(t->r); } }\nvoid pre(struct node *t) { if (t) { printf(\"%d \", t->key); pre(t->l); pre(t->r); } }\nvoid post(struct node *t) { if (t) { post(t->l); post(t->r); printf(\"%d \", t->key); } }\nint ht(struct node *t) { if (!t) return 0; int a = ht(t->l), b = ht(t->r); return 1 + (a > b ? a : b); }\nint main(void) {\n    struct node *root = NULL;\n    int a[] = {50, 30, 70, 20, 40, 60, 80, 35}, i;\n    for (i = 0; i < 8; i++) root = ins(root, a[i]);\n    post(root);\n    return 0;\n}",
+    "expect": "20 35 40 30 60 80 70 50",
+    "options": [
+      "50 30 20 40 35 70 60 80",
+      "20 30 35 40 50 60 70 80",
+      "20 35 40 30 60 80 70 50",
+      "50 70 80 60 30 40 35 20"
+    ],
+    "answer": 2,
+    "why": "Post-order (left, right, root) prints each node after both subtrees, so the root 50 comes last: 20 35 40 30 60 80 70 50. The reverse of this sequence is a root-right-left order, not pre-order.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-075",
+    "section": "B",
+    "topic": "ds8",
+    "q": "What is the output of the program? (Heights count nodes on the longest path; an empty tree has height 0.)",
+    "code": "struct node { int key; struct node *l, *r; };\nstruct node *ins(struct node *t, int k) {\n    if (!t) { t = malloc(sizeof(struct node)); t->key = k; t->l = t->r = NULL; return t; }\n    if (k < t->key) t->l = ins(t->l, k);\n    else t->r = ins(t->r, k);\n    return t;\n}\nvoid ino(struct node *t) { if (t) { ino(t->l); printf(\"%d \", t->key); ino(t->r); } }\nvoid pre(struct node *t) { if (t) { printf(\"%d \", t->key); pre(t->l); pre(t->r); } }\nvoid post(struct node *t) { if (t) { post(t->l); post(t->r); printf(\"%d \", t->key); } }\nint ht(struct node *t) { if (!t) return 0; int a = ht(t->l), b = ht(t->r); return 1 + (a > b ? a : b); }\nint main(void) {\n    struct node *root = NULL;\n    int a[] = {50, 30, 70, 20, 40, 60, 80, 35}, i;\n    for (i = 0; i < 8; i++) root = ins(root, a[i]);\n    printf(\"%d\", ht(root));\n    return 0;\n}",
+    "expect": "4",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "why": "The longest path is 50 -> 30 -> 40 -> 35, which has 4 nodes, so the height is 4. Counting edges would give 3; the number of keys is 8.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-076",
+    "section": "B",
+    "topic": "ds8",
+    "q": "Keys 10, 20, 30, 40, 50 are inserted in that order into an empty BST. What is the height of the tree (number of nodes on the longest path)?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "1"
+    ],
+    "answer": 1,
+    "why": "Each key is larger than all previous ones, so it goes to the right of the last node and the tree degenerates into a right-skewed chain of height 5. This is the worst case, where search costs O(n).",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-077",
+    "section": "B",
+    "topic": "ds8",
+    "q": "What is the minimum possible height (in nodes) of a binary tree with 15 nodes?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "15"
+    ],
+    "answer": 1,
+    "why": "A complete tree has 2^h - 1 nodes for height h: 2^4 - 1 = 15, so 4 levels suffice. Height 3 holds at most 7 nodes; 15 would be a chain.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-078",
+    "section": "B",
+    "topic": "ds8",
+    "q": "A binary tree has 20 nodes with degree 2 (two children). How many leaf nodes does it have?",
+    "options": [
+      "21",
+      "20",
+      "19",
+      "40"
+    ],
+    "answer": 0,
+    "why": "In any binary tree, leaves = (nodes with two children) + 1. So 20 + 1 = 21. Answers 20 and 19 are off-by-one slips.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-079",
+    "section": "B",
+    "topic": "ds8",
+    "q": "What is the maximum number of nodes in a binary tree of height h (a single node has height 1)?",
+    "options": [
+      "2^h - 1",
+      "2^h",
+      "2^(h+1) - 1",
+      "h^2"
+    ],
+    "answer": 0,
+    "why": "Level i can hold 2^(i-1) nodes; summing levels 1..h gives 2^h - 1. 2^(h+1) - 1 is the formula when the root is at height 0.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-080",
+    "section": "B",
+    "topic": "ds8",
+    "q": "A full binary tree (every node has 0 or 2 children) has 31 nodes. How many are leaves?",
+    "options": [
+      "15",
+      "8",
+      "16",
+      "31"
+    ],
+    "answer": 2,
+    "why": "With i internal nodes a full binary tree has i + 1 leaves and 2i + 1 nodes in total: 2i + 1 = 31 gives i = 15 and 16 leaves. 15 is the number of internal nodes.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-081",
+    "section": "B",
+    "topic": "ds8",
+    "q": "A BST is built by inserting 8, 3, 10, 1, 6, 14, 4, 7, 13. The node 3 is then deleted using its in-order successor to replace it. What is the pre-order traversal afterwards?",
+    "options": [
+      "8 1 6 4 7 10 14 13",
+      "8 3 1 6 4 7 10 14 13",
+      "8 4 1 6 7 10 14 13",
+      "1 4 6 7 8 10 13 14"
+    ],
+    "answer": 2,
+    "why": "Node 3 has two children, so the in-order successor (smallest key of its right subtree, 4) replaces it. The tree is 8 (4 (1, 6 (-, 7)), 10 (-, 14 (13))); pre-order is root-left-right. Using the predecessor 1 instead gives a different tree.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-082",
+    "section": "B",
+    "topic": "ds8",
+    "q": "Using the BST built by inserting 8, 3, 10, 1, 6, 14, 4, 7, 13, the root 8 is deleted using its in-order successor. Which key becomes the new root?",
+    "options": [
+      "7",
+      "13",
+      "10",
+      "14"
+    ],
+    "answer": 2,
+    "why": "The in-order successor is the smallest key of the right subtree. The right subtree of 8 is rooted at 10 which has no left child, so 10 itself is the successor. 7 is the predecessor.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-083",
+    "section": "B",
+    "topic": "ds8",
+    "q": "A binary tree has pre-order 1 2 4 5 3 6 7 and in-order 4 2 5 1 6 3 7. What is its post-order traversal?",
+    "options": [
+      "4 5 2 6 7 3 1",
+      "4 2 5 6 3 7 1",
+      "4 2 5 1 6 3 7",
+      "7 6 5 4 3 2 1"
+    ],
+    "answer": 0,
+    "why": "The pre-order starts with the root 1; in the in-order list 4 2 5 are left of 1 and 6 3 7 are right. Repeating this for subtrees gives the tree 1 (2 (4,5), 3 (6,7)) whose post-order is 4 5 2 6 7 3 1. Printing the in-order list again is the usual mistake.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-084",
+    "section": "B",
+    "topic": "ds8",
+    "q": "Which pair of traversals is NOT sufficient to reconstruct a unique binary tree?",
+    "options": [
+      "Pre-order and in-order",
+      "Post-order and in-order",
+      "Pre-order and post-order",
+      "Level-order and in-order"
+    ],
+    "answer": 2,
+    "why": "Pre- and post-order both give the root but cannot decide whether a single child is left or right, so different trees (for example a left chain and a right chain) share the same pair. Any pair that includes the in-order traversal is enough.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-085",
+    "section": "B",
+    "topic": "ds8",
+    "q": "Which key is the root of the BST built from 15, 10, 20, 8, 12, 17, 25 inserted in this order, and how many comparisons does searching for 17 need (including the match)?",
+    "options": [
+      "Root 15; 3 comparisons",
+      "Root 8; 3 comparisons",
+      "Root 15; 4 comparisons",
+      "Root 25; 2 comparisons"
+    ],
+    "answer": 0,
+    "why": "The first inserted key is always the root. Searching for 17: compare with 15 (go right), 20 (go left), 17 (match) = 3 comparisons.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-086",
+    "section": "B",
+    "topic": "ds8",
+    "q": "How many structurally different binary search trees can be built with the 3 keys 1, 2, 3?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "5"
+    ],
+    "answer": 3,
+    "why": "The count is the Catalan number C(3) = 5: root 1 (two shapes), root 2 (one balanced shape) and root 3 (two shapes). 6 = 3! counts insertion orders, but different orders can create the same tree.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-087",
+    "section": "B",
+    "topic": "ds9",
+    "q": "A graph has edges 0-1, 0-2, 1-3, 1-4, 2-5, 4-5 and neighbours are always visited in ascending order. What is the output of the program?",
+    "code": "int adj[6][6];\nint vis[6];\nvoid edge(int a, int b) { adj[a][b] = adj[b][a] = 1; }\nint main(void) {\n    edge(0,1); edge(0,2); edge(1,3); edge(1,4); edge(2,5); edge(4,5);\n    int q[6], f = 0, r = 0, i, u;\n    q[r++] = 0; vis[0] = 1;\n    while (f < r) {\n        u = q[f++];\n        printf(\"%d \", u);\n        for (i = 0; i < 6; i++)\n            if (adj[u][i] && !vis[i]) { vis[i] = 1; q[r++] = i; }\n    }\n    return 0;\n}",
+    "expect": "0 1 2 3 4 5",
+    "options": [
+      "0 1 3 4 5 2",
+      "0 1 3 4 2 5",
+      "0 1 2 3 4 5",
+      "0 2 1 5 4 3"
+    ],
+    "answer": 2,
+    "why": "BFS uses a queue and visits level by level: 0; then its neighbours 1 and 2; then 3 and 4 (from 1) and 5 (from 2). The depth-first order for the same graph is a different sequence.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-088",
+    "section": "B",
+    "topic": "ds9",
+    "q": "For the same graph (edges 0-1, 0-2, 1-3, 1-4, 2-5, 4-5, neighbours in ascending order) what is the output of the program?",
+    "code": "int adj[6][6];\nint vis[6];\nvoid edge(int a, int b) { adj[a][b] = adj[b][a] = 1; }\nvoid dfs(int u) {\n    int i;\n    vis[u] = 1;\n    printf(\"%d \", u);\n    for (i = 0; i < 6; i++)\n        if (adj[u][i] && !vis[i]) dfs(i);\n}\nint main(void) {\n    edge(0,1); edge(0,2); edge(1,3); edge(1,4); edge(2,5); edge(4,5);\n    dfs(0);\n    return 0;\n}",
+    "expect": "0 1 3 4 5 2",
+    "options": [
+      "0 1 2 3 4 5",
+      "0 2 5 4 1 3",
+      "0 1 3 4 5 2",
+      "0 1 4 5 2 3"
+    ],
+    "answer": 2,
+    "why": "DFS goes as deep as possible first: 0, then 1, then 3 (a dead end), back to 1, then 4, then 5, then 2. A breadth-first traversal would print 0 1 2 3 4 5.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-089",
+    "section": "B",
+    "topic": "ds9",
+    "q": "How many edges does a complete undirected graph on 10 vertices (no loops, no parallel edges) have?",
+    "options": [
+      "100",
+      "45",
+      "90",
+      "10"
+    ],
+    "answer": 1,
+    "why": "Every pair of vertices is joined: n(n-1)/2 = 45. 90 would be a complete directed graph, and n^2 = 100 counts loops and both directions.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-090",
+    "section": "B",
+    "topic": "ds9",
+    "q": "A spanning tree of a connected graph with 9 vertices and 15 edges is formed. How many edges must be removed from the graph?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "why": "A spanning tree has V - 1 = 8 edges, so 15 - 8 = 7 edges must be removed. 8 is the number of edges kept, not removed.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-091",
+    "section": "B",
+    "topic": "ds9",
+    "q": "In an adjacency matrix of an undirected graph with 6 vertices, the sum of all entries is 14. How many edges does the graph have?",
+    "options": [
+      "14",
+      "28",
+      "3",
+      "7"
+    ],
+    "answer": 3,
+    "why": "Each undirected edge sets two entries (a[u][v] and a[v][u]), so edges = sum / 2 = 7. Answering 14 treats each entry as one edge.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-092",
+    "section": "B",
+    "topic": "ds9",
+    "q": "What is the space needed by an adjacency matrix for a graph with V vertices and E edges, compared to an adjacency list?",
+    "options": [
+      "Matrix O(V + E); list O(V^2)",
+      "Both O(V)",
+      "Matrix O(E); list O(V^2)",
+      "Matrix O(V^2); list O(V + E)"
+    ],
+    "answer": 3,
+    "why": "The matrix stores a cell for every vertex pair regardless of edges, while the list stores one entry per vertex and per edge end, which is far smaller for sparse graphs.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-093",
+    "section": "B",
+    "topic": "ds9",
+    "q": "The degrees of the vertices of an undirected graph are 3, 3, 2, 2, 2, 2. How many edges does it have?",
+    "options": [
+      "7",
+      "14",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "why": "The handshake lemma says the sum of degrees equals twice the number of edges: 3+3+2+2+2+2 = 14, so there are 7 edges. 14 is the degree sum, not the edge count.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-094",
+    "section": "B",
+    "topic": "ds9",
+    "q": "Keys 15, 25, 35, 8, 18, 28 are inserted in this order into a hash table of size 10 with h(k) = k % 10 and linear probing. What is the output of the program (index of key 28)?",
+    "code": "#define M 10\nint t[M];\nvoid ins(int k) {\n    int i = k % M;\n    while (t[i] != -1) i = (i + 1) % M;\n    t[i] = k;\n}\nint main(void) {\n    int i, ks[] = {15, 25, 35, 8, 18, 28};\n    for (i = 0; i < M; i++) t[i] = -1;\n    for (i = 0; i < 6; i++) ins(ks[i]);\n    for (i = 0; i < M; i++) if (t[i] == 28) printf(\"%d\", i);\n    return 0;\n}",
+    "expect": "0",
+    "options": [
+      "0",
+      "9",
+      "8",
+      "3"
+    ],
+    "answer": 0,
+    "why": "15, 25, 35 go to 5, 6, 7 and 8 goes to 8. Key 18 hashes to 8 (taken) and settles at 9. Key 28 hashes to 8, probes 9 (taken) and wraps around to 0 using (i + 1) % M. Forgetting the wrap-around gives an out-of-range index.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-095",
+    "section": "B",
+    "topic": "ds9",
+    "q": "Keys 23, 43, 13, 27, 33 are inserted in this order into a table of size 10 with h(k) = k mod 10 and linear probing. In which slot is 33 stored?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 1,
+    "why": "23 -> 3, 43 collides and takes 4, 13 collides at 3, 4 and takes 5, 27 -> 7, and 33 probes 3, 4, 5 (all taken) and settles at 6. Slot 3 is only its home position.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-096",
+    "section": "B",
+    "topic": "ds9",
+    "q": "Keys 10, 22, 31, 4, 15, 28, 17, 88, 59 are stored using separate chaining in a table of 11 slots with h(k) = k mod 11. What is the length of the longest chain?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "why": "Slots: 10->10, 22->0, 31->9, 4->4, 15->4, 28->6, 17->6, 88->0, 59->4. Slot 4 holds 4, 15, 59 (3 keys); slots 0 and 6 hold two each.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-097",
+    "section": "B",
+    "topic": "ds9",
+    "q": "Keys 11, 22, 33, 44 are inserted into a table of size 11 with h(k) = k mod 11 and quadratic probing, index = (h(k) + j*j) mod 11 for j = 0, 1, 2, ... At which index is 44 stored?",
+    "options": [
+      "3",
+      "9",
+      "4",
+      "2"
+    ],
+    "answer": 1,
+    "why": "All four keys hash to 0. 11 takes 0; 22 goes to 0+1 = 1; 33 tries 0, 1 and then 0+4 = 4; 44 tries 0, 1, 4 and finally 0+9 = 9. With linear probing 44 would have landed at index 3.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-098",
+    "section": "B",
+    "topic": "ds9",
+    "q": "Which statement about BFS and DFS on a graph with V vertices and E edges (adjacency list) is correct?",
+    "options": [
+      "Both take O(V + E) time",
+      "BFS takes O(V + E) and DFS takes O(V * E)",
+      "Both take O(V^2) time with adjacency lists",
+      "BFS takes O(E) and DFS O(log V)"
+    ],
+    "answer": 0,
+    "why": "Each vertex is visited once and each adjacency list is scanned once, giving O(V + E) for both traversals. With an adjacency matrix both become O(V^2).",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-099",
+    "section": "B",
+    "topic": "ds9",
+    "q": "Which data structure does an iterative depth-first search use to remember the vertices still to be explored?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Priority queue",
+      "Hash table only"
+    ],
+    "answer": 0,
+    "why": "DFS goes deep and backtracks to the most recently discovered unexplored vertex, which is last-in-first-out. BFS uses a queue.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-ds-100",
+    "section": "B",
+    "topic": "ds9",
+    "q": "A directed graph has 5 vertices and adjacency matrix row sums 2, 1, 0, 3, 1. How many edges does it have?",
+    "options": [
+      "14",
+      "5",
+      "3.5",
+      "7"
+    ],
+    "answer": 3,
+    "why": "In a directed graph each edge appears exactly once in the matrix (a[u][v] only), so edges = sum of all entries = 2+1+0+3+1 = 7. Dividing by two is only for undirected graphs.",
+    "level": 3,
+    "src": "original"
+  }
+]

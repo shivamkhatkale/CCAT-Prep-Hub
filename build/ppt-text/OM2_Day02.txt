@@ -1,0 +1,180 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C++ Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Structure
+• Structure is a collection of similar or dissimilar data. It is used to bind logically related data into a single 
+unit.
+• This data can be modified b any function to which the structure is passed.
+• Thus there is no security provided for the data within a structure.
+• This concept is modified by C++ to bind data as well as functions.
+• By default all members in structure are accessible everywhere in the program by dot(.) or arrow() operators.
+• But such access can be restricted by applying access specifiers
+private: Accessible only within the struct
+public: Accessible within & outside struct 
+Access Specifier
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Structure in C & C++
+struct in c 
+struct in c ++
+we can include only variables into the structure.
+we can include the variables as well as the functions in 
+structure.
+We need to pass a structure variable by value or by 
+address to the functions.
+We don't pass the structure variable to the functions to 
+accept it / display it.The functions inside the struct are 
+called with the variable and DOT operator.
+By default all the variables of structure are accessible 
+outside the structure. ( using structure variable name)
+By default all the members are accessible outside the 
+structure, but we can restrict their access by applying 
+the keywords private /public/ protected.
+struct Time t1;
+struct Time t1;
+AcceptTime(struct Time &t1);
+t1.AcceptTime(); //function call
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Structure in C & C++
+struct time {
+int hr, min, sec;
+};
+void display( struct time *p) {
+printf(“%d:%d:%d”, phr, 
+pmin, psec);
+}
+struct time t;
+display(&t);
+struct time {
+int hr, min, sec;
+void display(){
+printf(“%d:%d:%d”,
+thishr, thismin, thissec);
+}
+};
+time t;
+t.display();
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+OOP and POP
+OOP (Object Oriented Programming )
+POP (Procedural Oriented Programming)
+Emphasis on data of the program
+Emphasis on steps or algorithm
+OOP follows bottom up approach.
+OOP follows top down approach.
+A program is divided to objects and their interactions.
+Programs are divide into small data units i.e. classes
+A program is divided into funtions and they interacts. 
+Programs are divided into small code units i.e. functions
+Objects communicates with each other by passing messeges.
+Functions communicate with each other by passing parameters.
+Inheritance is supported.
+Inheritance is not supported.
+Access control is supported via access modifiers.
+(private/ public/ protected)
+No access modifiers are supported.
+Encapsulation is used to hide data.
+No data hiding present. Data is globally accessible.
+C++, Java
+C , Pascal
+It overloads functions, constructors, and operators.
+Neither it overload functions nor operators
+Classes or function can become a friend of another class with the keyword 
+"friend".
+Note: "friend" keyword is used only in c++
+No concept of friend function.
+Concept of virtual function appear during inheritance.
+No concept of virtual classes .
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Namespace
+• To prevent name conflicts/ collision / ambiguity in large projects
+• to group/orgaize functionally equivalent / related types toghther.
+• If we want to access value of global variable then we should use scope resolution operator ( ::)
+• We can not instantiate namespace. 
+• It is designed to avoid name ambiguity and grouping related types.
+• If we want to define namespace then we should use namespace keyword.
+• We can not define namespace inside function/class.
+• If name of the namespaces are same then name of members must be different.
+• We can not define main function inside namespace.
+• Namespace can contain:
+1. Variable
+2.
+Function
+3. Types[ structure/union/class]
+4. Enum
+5. Nested Namespace
+Note : 
+• If we define member without namespace then it is considered as
+member of global namespace.
+• If we want to access members of namespace frequently
+then we should use using directive.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+cin and cout
+• C++ provides an easier way for input and output.
+• Console Output  :  Monitor
+• iostream is the standard header file of C++ for using cin and cout.
+• cout is external object of ostream class.
+• cout is member of std namespace and std namespace is declared in iostream header file.
+• cout uses insertion operator(<<)
+• Console Input  :  Keyborad
+• cin is an external object of istream class.
+• cin is a member of std namespace and std namespace is declared in header file.
+• cin uses Extraction operator( >> )
+• The output:
+• cout << “Hello C++”;
+• The input:
+• cin >> var;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Escape Sequence and Manipulators
+• Manipulators are helping functions that can modify the input/output stream.
+•
+It does not mean that we change the value of a variable, it only modifies the I/O stream using insertion 
+(<<) and extraction (>>) operators.
+• Header File : #include<iomanip> // input output manipulation
+• Setbase(16) or hex
+• setbase(8) or oct
+• setbase(10) or dec
+• endl
+• Escape Sequences
+• \b , \t , \n ,  \\, \’ , \”
+• setw (val)
+• setfill(char c)
+• setprecision (val)
+• Example : 
+double f =3.14159;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

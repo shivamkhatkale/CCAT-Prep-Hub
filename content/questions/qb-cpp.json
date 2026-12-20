@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "B-cpp1-001",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "Making data members private and giving access only through public member functions is an example of which OOP principle?",
+    "options": [
+      "Polymorphism",
+      "Inheritance",
+      "Function overloading",
+      "Encapsulation (data hiding)"
+    ],
+    "answer": 3,
+    "why": "Encapsulation binds data and the functions that work on it into one class and restricts direct access to the data. Students often pick polymorphism because it is the most talked-about OOP word, but it is about one interface with many forms.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp1-002",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "A Vehicle and its Engine have a ________ relationship.",
+    "options": [
+      "Is-a (inheritance)",
+      "Has-a (association / composition)",
+      "No relationship",
+      "Polymorphic relationship"
+    ],
+    "answer": 1,
+    "why": "An engine is a part of a vehicle, so the Vehicle class would contain an Engine object: a has-a relationship. Is-a is used only when one class is a specialised kind of another (Car is-a Vehicle).",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-cpp1-003",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "What is the main advantage of inheritance?",
+    "options": [
+      "Code of an existing class can be reused and extended in new classes",
+      "It hides the data of a class from all other classes",
+      "It lets one function name perform many different tasks",
+      "It handles run-time errors automatically"
+    ],
+    "answer": 0,
+    "why": "A derived class gets the members of its base class, so common code is written once. Hiding data is encapsulation and one name for many tasks is overloading/polymorphism.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-cpp1-004",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "Which of these features is available in C++ but NOT in C?",
+    "options": [
+      "Recursion",
+      "Structures",
+      "Function overloading",
+      "Pointers to functions"
+    ],
+    "answer": 2,
+    "why": "C++ lets several functions share a name if their parameter lists differ. Recursion, structures and function pointers all exist in C already, which is why they are the tempting wrong answers.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp1-005",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "What is the output of the program?",
+    "code": "struct Time {\n    int h, m;\n    void show() { cout << h << \":\" << m; }\n};\nint main() {\n    Time t = {2, 30};\n    t.show();\n    return 0;\n}",
+    "expect": "2:30",
+    "options": [
+      "2:30",
+      "30:2",
+      "Compilation error (a struct cannot contain functions)",
+      "23:0"
+    ],
+    "answer": 0,
+    "why": "In C++ a struct may hold member functions, just like a class (only the default access differs). The compilation-error option is the C habit: in C a struct can hold only data.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp1-006",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "What is the output of the program?",
+    "code": "namespace first  { int v = 5; }\nnamespace second { int v = 7; }\nint main() {\n    int v = 1;\n    cout << v << first::v << second::v;\n    return 0;\n}",
+    "expect": "157",
+    "options": [
+      "155",
+      "157",
+      "577",
+      "117"
+    ],
+    "answer": 1,
+    "why": "The local v is used for the plain name, and the scope resolution operator picks the v from each namespace: 1, 5 and 7 with no separators. The same name in different namespaces does not clash.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp1-007",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "What is the output of the program?",
+    "code": "int main() {\n    cout << sizeof('a') << \" \" << sizeof(char);\n    return 0;\n}",
+    "expect": "1 1",
+    "options": [
+      "4 1",
+      "1 4",
+      "1 1",
+      "4 4"
+    ],
+    "answer": 2,
+    "why": "In C++ a character literal has type char, so sizeof('a') is 1. In C it is an int (usually 4), which is the classic C versus C++ difference and the source of the wrong answer 4 1.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp1-008",
+    "section": "B",
+    "topic": "cpp1",
+    "q": "Which statement best describes object oriented programming compared with procedural programming?",
+    "options": [
+      "The program is a sequence of functions working on shared global data",
+      "Data and functions are always kept in separate files",
+      "Only one function, main(), is allowed to use data",
+      "The program is built from objects that combine data with the functions that act on it"
+    ],
+    "answer": 3,
+    "why": "OOP puts state and behaviour together in objects and works bottom-up. The procedural style described by the wrong options emphasises the steps (algorithm) and top-down decomposition.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-001",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "int main() {\n    int a = 10;\n    int &r = a;\n    r++;\n    cout << a << \" \" << r;\n    return 0;\n}",
+    "expect": "11 11",
+    "options": [
+      "10 11",
+      "11 11",
+      "11 10",
+      "10 10"
+    ],
+    "answer": 1,
+    "why": "A reference is another name for a, so r++ increments a itself. Both names show 11. Thinking that r is a copy gives the wrong answers that keep a at 10.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-002",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "void swapV(int x, int y) { int t = x; x = y; y = t; }\nvoid swapR(int &x, int &y) { int t = x; x = y; y = t; }\nint main() {\n    int a = 1, b = 2, c = 3, d = 4;\n    swapV(a, b);\n    swapR(c, d);\n    cout << a << b << \" \" << c << d;\n    return 0;\n}",
+    "expect": "12 43",
+    "options": [
+      "12 43",
+      "21 43",
+      "12 34",
+      "21 34"
+    ],
+    "answer": 0,
+    "why": "swapV works on copies, so a and b stay 1 and 2. swapR receives references to c and d and really exchanges them, giving 4 and 3.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-003",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "int main() {\n    int a = 1, b = 2;\n    int &r = a;\n    r = b;\n    b = 5;\n    cout << a << \" \" << r << \" \" << b;\n    return 0;\n}",
+    "expect": "2 2 5",
+    "options": [
+      "1 5 5",
+      "2 5 5",
+      "2 2 5",
+      "1 2 5"
+    ],
+    "answer": 2,
+    "why": "A reference cannot be re-seated: r = b copies b's value (2) into a, and r still names a. Changing b to 5 later does not affect a or r. The tempting answer 1 5 5 assumes r now refers to b.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-004",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "int& at(int *p, int i) { return p[i]; }\nint main() {\n    int a[3] = {1, 2, 3};\n    at(a, 1) = 99;\n    at(a, 2)++;\n    cout << a[0] << \" \" << a[1] << \" \" << a[2];\n    return 0;\n}",
+    "expect": "1 99 4",
+    "options": [
+      "1 2 3",
+      "1 99 3",
+      "1 2 4",
+      "1 99 4"
+    ],
+    "answer": 3,
+    "why": "The function returns a reference to the array element, so the call can appear on the left of = and with ++. Both changes land in the array. If it returned int by value the array would stay 1 2 3.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-005",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What happens when this program is compiled?",
+    "code": "int main() {\n    int x = 5;\n    int &r;\n    r = x;\n    cout << r;\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It prints 5",
+      "Compilation error: a reference must be initialised when it is declared",
+      "It prints a garbage value",
+      "It prints 0"
+    ],
+    "answer": 1,
+    "why": "Unlike a pointer, a reference must be bound to an object in its declaration; there is no such thing as an unbound reference. Assigning later (r = x) does not count as binding.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-006",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "#define SQM(x) x * x\ninline int sqi(int x) { return x * x; }\nint main() {\n    cout << SQM(1 + 2) << \" \" << sqi(1 + 2);\n    return 0;\n}",
+    "expect": "5 9",
+    "options": [
+      "9 9",
+      "5 5",
+      "5 9",
+      "9 5"
+    ],
+    "answer": 2,
+    "why": "The macro is plain text replacement: 1 + 2 * 1 + 2 = 5. The inline function evaluates its argument first (3) and returns 9, which is why inline functions are preferred over macros.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-007",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "Which statement about an inline function in C++ is correct?",
+    "options": [
+      "inline is only a request; the compiler may ignore it, and the arguments are still type-checked",
+      "The compiler must paste the body at every call",
+      "The preprocessor expands it exactly like a macro, without type checking",
+      "An inline function cannot take parameters"
+    ],
+    "answer": 0,
+    "why": "The compiler decides whether to expand the call. Unlike macros, an inline function is a real function with type checking and single evaluation of arguments.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-008",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "struct P {\n    int x;\n    P() { x = 7; }\n};\nint main() {\n    P p;\n    cout << p.x;\n    return 0;\n}",
+    "expect": "7",
+    "options": [
+      "0",
+      "Compilation error: x is private",
+      "Garbage value",
+      "7"
+    ],
+    "answer": 3,
+    "why": "Members of a struct are public by default and the constructor sets x to 7. The private-error option is right for a class, not for a struct.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp2-009",
+    "section": "B",
+    "topic": "cpp2",
+    "q": "What is the output of the program?",
+    "code": "int main() {\n    double d = 1.5;\n    double &r = d;\n    cout << (sizeof(r) == sizeof(d)) << \" \" << (&r == &d);\n    return 0;\n}",
+    "expect": "1 1",
+    "options": [
+      "0 1",
+      "1 1",
+      "1 0",
+      "0 0"
+    ],
+    "answer": 1,
+    "why": "sizeof on a reference gives the size of the referred object and &r is the address of the referred object, because r is only another name for d. Do not assume a reference behaves like a pointer here.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-001",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "In C++, when no access specifier is written, the members of a class are ________ and the members of a struct are ________.",
+    "options": [
+      "public, private",
+      "private, private",
+      "private, public",
+      "protected, public"
+    ],
+    "answer": 2,
+    "why": "A class defaults to private and a struct to public; that is the only difference between the two keywords. Swapping them is the usual slip.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-002",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "What happens when this program is compiled?",
+    "code": "class Account {\n    int balance;\npublic:\n    Account() { balance = 100; }\n};\nint main() {\n    Account a;\n    cout << a.balance;\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "Compilation error: balance is private",
+      "It prints 100",
+      "It prints 0",
+      "It prints a garbage value"
+    ],
+    "answer": 0,
+    "why": "balance has no access specifier in a class, so it is private and main cannot read it directly. A public getter would be needed.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-003",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "What is the output of the program?",
+    "code": "class Counter {\n    int n;\npublic:\n    Counter() : n(0) {}\n    Counter add(int k) { n += k; return *this; }\n    int get() { return n; }\n};\nint main() {\n    Counter c;\n    c.add(1).add(2).add(3);\n    cout << c.get();\n    return 0;\n}",
+    "expect": "1",
+    "options": [
+      "6",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": 3,
+    "why": "add returns a copy of the object (return type Counter, not Counter&). Only the first call changes c; the next calls act on temporary copies. Returning Counter& would make the chain give 6.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-004",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "What is the output of the program?",
+    "code": "class A {\n    static int cnt;\npublic:\n    A() { cnt++; }\n    ~A() { }\n    static int get() { return cnt; }\n};\nint A::cnt = 0;\nint main() {\n    A x;\n    { A y, z; }\n    A w;\n    cout << A::get();\n    return 0;\n}",
+    "expect": "4",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 2,
+    "why": "cnt is one shared variable and the constructor runs for x, y, z and w. The destructor does not decrement it, so the count is 4. Answer 2 wrongly assumes y and z are subtracted when they die.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-005",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "Which part of a class takes up space inside every object of that class?",
+    "options": [
+      "Member functions",
+      "Non-static data members",
+      "Static data members",
+      "Constructors and destructors"
+    ],
+    "answer": 1,
+    "why": "Each object stores its own copy of the non-static data members. Member functions and static members exist once for the whole class, not per object.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-006",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "What is the output of the program?",
+    "code": "class P {\n    int x;\npublic:\n    P() : x(5) {}\n    void setA(int x) { x = x; }\n    void setB(int x) { this->x = x; }\n    int get() { return x; }\n};\nint main() {\n    P p;\n    p.setA(9);\n    cout << p.get() << \" \";\n    p.setB(9);\n    cout << p.get();\n    return 0;\n}",
+    "expect": "5 9",
+    "options": [
+      "9 9",
+      "5 5",
+      "9 5",
+      "5 9"
+    ],
+    "answer": 3,
+    "why": "In setA the parameter x hides the member, so x = x assigns the parameter to itself. setB uses this->x to reach the member. That is the main use of the this pointer.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-007",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "What is the output of the program?",
+    "code": "class Box {\n    int w;\npublic:\n    void set(int v) { w = v; }\n    int get() { return w; }\n};\nint main() {\n    Box b;\n    Box *p = &b;\n    Box &r = b;\n    b.set(1);\n    p->set(p->get() + 1);\n    r.set(r.get() * 10);\n    cout << b.get();\n    return 0;\n}",
+    "expect": "20",
+    "options": [
+      "20",
+      "2",
+      "11",
+      "10"
+    ],
+    "answer": 0,
+    "why": "The object, the pointer and the reference all name the same Box: 1, then 2, then 20. The other answers stop early or treat the pointer or reference as a separate copy.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-008",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "Which statement about the size of an empty class (no data members) is correct?",
+    "options": [
+      "Its objects occupy at least 1 byte so that different objects have different addresses",
+      "Its objects occupy 0 bytes",
+      "Its objects occupy the size of one pointer, always 8 bytes",
+      "sizeof cannot be applied to a class without data members"
+    ],
+    "answer": 0,
+    "why": "C++ guarantees that distinct objects have distinct addresses, so even an empty class has size of at least 1. Zero is the tempting but wrong answer.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp3-009",
+    "section": "B",
+    "topic": "cpp3",
+    "q": "What is the output of the program?",
+    "code": "class Node {\npublic:\n    Node *self() { return this; }\n};\nint main() {\n    Node a, b;\n    cout << (a.self() == &a) << (b.self() == &a) << (a.self() == b.self());\n    return 0;\n}",
+    "expect": "100",
+    "options": [
+      "111",
+      "100",
+      "101",
+      "110"
+    ],
+    "answer": 1,
+    "why": "this holds the address of the object on which the function was called. a.self() equals &a (1), b.self() is the address of b, which is not &a (0), and the two objects have different addresses (0).",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-001",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "Which difference between two functions with the same name is enough to overload them?",
+    "options": [
+      "A different return type only",
+      "Different parameter names only",
+      "A different number or different types of parameters",
+      "A different function body only"
+    ],
+    "answer": 2,
+    "why": "The compiler chooses an overload from the argument list, so the parameter types or count must differ. Return type and parameter names are not part of the signature used for overloading.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-002",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What is the output of the program?",
+    "code": "void f(int x)    { cout << \"int \"; }\nvoid f(double x) { cout << \"double \"; }\nvoid f(char x)   { cout << \"char \"; }\nint main() {\n    f(1);\n    f(1.5);\n    f('x');\n    f(2.5f);\n    return 0;\n}",
+    "expect": "int double char double",
+    "options": [
+      "int double int double",
+      "int double char float",
+      "int int char int",
+      "int double char double"
+    ],
+    "answer": 3,
+    "why": "'x' is an exact match for char. A float argument is promoted to double, not converted to int, and there is no float overload. Remember: exact match, then promotion, then conversion.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-003",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What happens when this program is compiled?",
+    "code": "void f(int x)    { cout << \"int\"; }\nvoid f(double x) { cout << \"double\"; }\nint main() {\n    f(10L);\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It prints int",
+      "It prints double",
+      "Compilation error: the call to f is ambiguous",
+      "It prints int because long is closer to int"
+    ],
+    "answer": 2,
+    "why": "A long argument needs a conversion to int and an equally ranked conversion to double. Neither is better, so the call is ambiguous. Casting the argument, for example f((int)10L), fixes it.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-004",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What is the output of the program?",
+    "code": "int vol(int l, int w = 2, int h = 3) { return l * w * h; }\nint main() {\n    cout << vol(2) << \" \" << vol(2, 5) << \" \" << vol(2, 5, 7);\n    return 0;\n}",
+    "expect": "12 30 70",
+    "options": [
+      "4 10 70",
+      "12 30 30",
+      "12 10 70",
+      "12 30 70"
+    ],
+    "answer": 3,
+    "why": "Missing arguments are taken from the defaults, from left to right: vol(2) = 2*2*3, vol(2,5) = 2*5*3, vol(2,5,7) = 70. Forgetting the default of h gives the wrong answers.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-005",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "Which function declaration is INVALID in C++?",
+    "options": [
+      "void f(int a, int b = 2);",
+      "void f(int a = 1, int b);",
+      "void f(int a = 1, int b = 2);",
+      "void f(int a, int b = 2, int c = 3);"
+    ],
+    "answer": 1,
+    "why": "Default arguments must be given from the rightmost parameter towards the left; a parameter without a default cannot follow one that has a default.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-006",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What happens when this program is compiled?",
+    "code": "void f(int a)            { cout << \"one\"; }\nvoid f(int a, int b = 0) { cout << \"two\"; }\nint main() {\n    f(1);\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "Compilation error: the call f(1) is ambiguous",
+      "It prints one",
+      "It prints two",
+      "It prints onetwo"
+    ],
+    "answer": 0,
+    "why": "Both overloads can be called with one argument, since the second has a default for b. The compiler cannot rank them, so the call is ambiguous; mixing overloading and default arguments is risky.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-007",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What is the output of the program?",
+    "code": "void p(int &x)       { cout << \"ref \"; }\nvoid p(const int &x) { cout << \"cref \"; }\nint main() {\n    int a = 1;\n    const int c = 2;\n    p(a);\n    p(c);\n    p(5);\n    return 0;\n}",
+    "expect": "ref cref cref",
+    "options": [
+      "ref ref cref",
+      "ref cref cref",
+      "ref cref ref",
+      "cref cref cref"
+    ],
+    "answer": 1,
+    "why": "A modifiable lvalue prefers the non-const reference. A const object and a temporary such as 5 cannot bind to int&, so they use the const reference version.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-008",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What is the output of the program?",
+    "code": "void f(bool b)          { cout << \"bool\"; }\nvoid f(const string &s) { cout << \"string\"; }\nint main() {\n    f(\"hi\");\n    return 0;\n}",
+    "expect": "bool",
+    "options": [
+      "string",
+      "Compilation error: ambiguous call",
+      "Runtime error",
+      "bool"
+    ],
+    "answer": 3,
+    "why": "A string literal is a const char*. Converting a pointer to bool is a standard conversion and beats the user-defined conversion to std::string, so the bool version is chosen. Most students guess string.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-009",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "Function overloading is an example of ________ polymorphism.",
+    "options": [
+      "run-time, resolved through the virtual table",
+      "run-time, resolved by the linker",
+      "compile-time (static), resolved by the compiler from the argument types",
+      "compile-time, resolved by the return type"
+    ],
+    "answer": 2,
+    "why": "The compiler picks the matching function while compiling, so it is static binding. Run-time choice through a vtable belongs to virtual functions, not overloading.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp4-010",
+    "section": "B",
+    "topic": "cpp4",
+    "q": "What is the output of the program?",
+    "code": "void show(int n = 5);\nint main() {\n    show();\n    show(8);\n    return 0;\n}\nvoid show(int n) { cout << n << \" \"; }",
+    "expect": "5 8",
+    "options": [
+      "5 8",
+      "8 8",
+      "5 5",
+      "Compilation error: no default in the definition"
+    ],
+    "answer": 0,
+    "why": "The default value is given in the declaration and must not be repeated in the definition. The call without an argument uses 5. Writing the default again in the definition would be the actual error.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-001",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A()  { cout << \"C \"; }\n    ~A() { cout << \"D \"; }\n};\nint main() {\n    A a;\n    cout << \"M \";\n    return 0;\n}",
+    "expect": "C M D",
+    "options": [
+      "M C D",
+      "C M D",
+      "C D M",
+      "D M C"
+    ],
+    "answer": 1,
+    "why": "The constructor runs when a is created, main prints M, and the destructor runs when a goes out of scope at the end of main.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-002",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class T {\n    int id;\npublic:\n    T(int i) : id(i) { cout << \"C\" << id << \" \"; }\n    ~T()             { cout << \"D\" << id << \" \"; }\n};\nint main() {\n    T a(1), b(2), c(3);\n    return 0;\n}",
+    "expect": "C1 C2 C3 D3 D2 D1",
+    "options": [
+      "C1 C2 C3 D1 D2 D3",
+      "C3 C2 C1 D3 D2 D1",
+      "C1 C2 C3 D3 D2 D1",
+      "C1 C2 C3 D2 D3 D1"
+    ],
+    "answer": 2,
+    "why": "Local objects are constructed in order of declaration and destroyed in the reverse order, like a stack. Same-order destruction (D1 D2 D3) is the common wrong guess.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-003",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class T {\n    int id;\npublic:\n    T(int i) : id(i) { cout << \"C\" << id << \" \"; }\n    ~T()             { cout << \"D\" << id << \" \"; }\n};\nint main() {\n    T a(1);\n    {\n        T b(2);\n        T c(3);\n    }\n    T d(4);\n    return 0;\n}",
+    "expect": "C1 C2 C3 D3 D2 C4 D4 D1",
+    "options": [
+      "C1 C2 C3 D3 D2 C4 D4 D1",
+      "C1 C2 C3 D2 D3 C4 D4 D1",
+      "C1 C2 C3 C4 D4 D3 D2 D1",
+      "C1 C2 C3 D3 D2 C4 D1 D4"
+    ],
+    "answer": 0,
+    "why": "b and c die at the closing brace of the inner block, in reverse order (D3 D2). d is created afterwards, and at the end of main d (the newer object) is destroyed before a.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-004",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class Engine {\npublic:\n    Engine() { cout << \"E \"; }\n    ~Engine() { cout << \"e \"; }\n};\nclass Wheel {\npublic:\n    Wheel() { cout << \"W \"; }\n    ~Wheel() { cout << \"w \"; }\n};\nclass Car {\n    Wheel w;\n    Engine e;\npublic:\n    Car() { cout << \"Car \"; }\n    ~Car() { cout << \"car \"; }\n};\nint main() {\n    Car c;\n    return 0;\n}",
+    "expect": "W E Car car e w",
+    "options": [
+      "E W Car car w e",
+      "Car W E e w car",
+      "W E Car car w e",
+      "W E Car car e w"
+    ],
+    "answer": 3,
+    "why": "Member objects are built in the order they are declared in the class (w before e), then the Car body runs. Destruction is the exact reverse: the Car body first, then e, then w.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-005",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class M {\npublic:\n    M(int v) { cout << \"M\" << v << \" \"; }\n};\nclass H {\n    M a, b;\npublic:\n    H() : b(2), a(1) { cout << \"H \"; }\n};\nint main() {\n    H h;\n    return 0;\n}",
+    "expect": "M1 M2 H",
+    "options": [
+      "M1 M2 H",
+      "M2 M1 H",
+      "H M2 M1",
+      "M1 M2"
+    ],
+    "answer": 0,
+    "why": "Members are initialised in the order of their declaration in the class, not the order in the initialiser list. a is declared first, so M1 appears before M2.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-006",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A()      { cout << \"default \"; }\n    A(int x) { cout << \"param \"; }\n};\nint main() {\n    A p;\n    A q(5);\n    A r = 7;\n    A *s = new A;\n    delete s;\n    return 0;\n}",
+    "expect": "default param param default",
+    "options": [
+      "default param default default",
+      "default param param default",
+      "default param param param",
+      "param param param default"
+    ],
+    "answer": 1,
+    "why": "A r = 7 is initialisation with one argument, so the one-argument constructor runs. new A uses the default constructor. A has no destructor message, so nothing prints on delete.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-007",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What happens when this program is compiled?",
+    "code": "class A {\npublic:\n    A(int x) { }\n};\nint main() {\n    A obj;\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It compiles and obj is initialised with 0",
+      "It compiles with a warning",
+      "It compiles and obj is left uninitialised",
+      "Compilation error: no default constructor for A"
+    ],
+    "answer": 3,
+    "why": "Once a class defines any constructor, the compiler does not generate a default one. A obj; therefore has no matching constructor. Providing a default or an A(int x = 0) would fix it.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-008",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class T {\n    int id;\npublic:\n    T(int i) : id(i) { cout << \"C\" << id << \" \"; }\n    ~T()             { cout << \"D\" << id << \" \"; }\n};\nT g(0);\nint main() {\n    cout << \"start \";\n    T a(1);\n    cout << \"end \";\n    return 0;\n}",
+    "expect": "C0 start C1 end D1 D0",
+    "options": [
+      "start C0 C1 end D1 D0",
+      "C0 start C1 end D0 D1",
+      "C0 start C1 end D1 D0",
+      "C0 C1 start end D1 D0"
+    ],
+    "answer": 2,
+    "why": "A global object is constructed before main starts and destroyed after main ends. The local object a is destroyed first when main returns.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-009",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "What is the output of the program?",
+    "code": "class T {\npublic:\n    T()  { cout << \"C \"; }\n    ~T() { cout << \"D \"; }\n};\nint main() {\n    T arr[3];\n    cout << \"- \";\n    return 0;\n}",
+    "expect": "C C C - D D D",
+    "options": [
+      "C C C - D D D",
+      "C - D",
+      "D D D - C C C",
+      "C C - D D"
+    ],
+    "answer": 0,
+    "why": "Declaring an array of 3 objects calls the constructor 3 times (before the cout), and the destructor 3 times at scope end.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp5-010",
+    "section": "B",
+    "topic": "cpp5",
+    "q": "Which statement about constructors is correct?",
+    "options": [
+      "A constructor must return void",
+      "A constructor has the same name as its class and no return type",
+      "A constructor can be declared virtual",
+      "A constructor must be called explicitly by the programmer"
+    ],
+    "answer": 1,
+    "why": "Constructors have no return type (not even void), are called automatically at object creation and cannot be virtual. Students often add void by mistake.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-001",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What is the purpose of the #ifndef / #define / #endif lines at the top and bottom of a header file?",
+    "options": [
+      "To make the header file load faster at run time",
+      "To declare the functions as inline",
+      "To stop the header from being included more than once in a translation unit",
+      "To hide the header from other files"
+    ],
+    "answer": 2,
+    "why": "These include guards let the preprocessor skip the body the second time the header is seen, which prevents redefinition errors for classes.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-002",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What is the difference between #include <file.h> and #include \"file.h\"?",
+    "options": [
+      "Quotes include the file twice, brackets only once",
+      "Angle brackets search the project directory first",
+      "There is no difference at all",
+      "Quotes search the current project directory first and then the standard directories; angle brackets search the standard directories"
+    ],
+    "answer": 3,
+    "why": "With double quotes the preprocessor tries the project folder first; angle brackets are meant for standard headers. Reversing the two is the usual mistake.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-003",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What is the output of the program?",
+    "code": "class Student {\n    int roll;\npublic:\n    Student(int r) : roll(r) {}\n    int get() const { return roll; }\n};\nvoid show(const Student &s) { cout << s.get(); }\nint main() {\n    Student s(42);\n    show(s);\n    return 0;\n}",
+    "expect": "42",
+    "options": [
+      "0",
+      "Compilation error: get() is const",
+      "42",
+      "Compilation error: s is const"
+    ],
+    "answer": 2,
+    "why": "A const object may call only const member functions. get() is const, so the call is legal. If the const were missing from get(), show would not compile.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-004",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What happens when this program is compiled?",
+    "code": "class P {\n    int v;\npublic:\n    P() : v(0) {}\n    void inc() { v++; }\n    int get() const { return v; }\n};\nvoid f(const P &p) {\n    p.inc();\n}\nint main() {\n    P p;\n    f(p);\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It compiles and v becomes 1",
+      "It compiles and v stays 0",
+      "It compiles with a warning only",
+      "Compilation error: inc() is not const but is called on a const object"
+    ],
+    "answer": 3,
+    "why": "Through a const reference only const member functions are callable. inc() modifies v and is not marked const, so the call is rejected at compile time.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-005",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What is the output of the program?",
+    "code": "class C {\n    mutable int hits;\n    int v;\npublic:\n    C() : hits(0), v(9) {}\n    int get() const { hits++; return v; }\n    int count() const { return hits; }\n};\nint main() {\n    const C c;\n    c.get();\n    c.get();\n    cout << c.count();\n    return 0;\n}",
+    "expect": "2",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "Compilation error: modifying a member in a const function"
+    ],
+    "answer": 1,
+    "why": "A mutable member may be changed even inside a const member function or through a const object. The error answer applies to ordinary members, not to mutable ones.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-006",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What is the output of the program?",
+    "code": "class Vault {\n    int code;\npublic:\n    Vault() : code(1234) {}\n    friend void peek(Vault &v);\n};\nvoid peek(Vault &v) { cout << v.code; }\nint main() {\n    Vault v;\n    peek(v);\n    return 0;\n}",
+    "expect": "1234",
+    "options": [
+      "1234",
+      "0",
+      "Compilation error: code is private",
+      "1"
+    ],
+    "answer": 0,
+    "why": "A friend function is allowed to read private members even though it is not a member. Note that it is called like a normal function, not as v.peek().",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-007",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "Which statement about a friend function is correct?",
+    "options": [
+      "It is a member function that is always public",
+      "It can access private members only through the this pointer",
+      "It is inherited by every derived class",
+      "It is not a member of the class but can access its private and protected members"
+    ],
+    "answer": 3,
+    "why": "Friendship is granted by the class and gives a non-member access to private data. It is not inherited and the function has no this pointer because it is not a member.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-008",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What is the output of the program?",
+    "code": "class Cfg {\n    const int limit;\n    static int made;\npublic:\n    Cfg(int l) : limit(l) { made++; }\n    int lim() const { return limit; }\n    static int total() { return made; }\n};\nint Cfg::made = 0;\nint main() {\n    Cfg a(3), b(8);\n    cout << a.lim() + b.lim() << \" \" << Cfg::total();\n    return 0;\n}",
+    "expect": "11 2",
+    "options": [
+      "11 2",
+      "11 0",
+      "8 2",
+      "11 1"
+    ],
+    "answer": 0,
+    "why": "A const data member must be set in the member initialiser list, which each constructor does. The static counter is shared by both objects and reaches 2.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-009",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "A class has a const data member. Where must it be initialised?",
+    "options": [
+      "Inside the constructor body using this->x = value",
+      "In the constructor's member initialiser list",
+      "Anywhere using a setter function",
+      "It cannot be initialised and is always 0"
+    ],
+    "answer": 1,
+    "why": "A const member cannot be assigned, only initialised, and that happens before the constructor body in the initialiser list. Assigning in the body gives a compile error.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp6-010",
+    "section": "B",
+    "topic": "cpp6",
+    "q": "What happens when this program is compiled?",
+    "code": "class A {\n    int v;\npublic:\n    A() : v(1) {}\n    static int peek() { return v; }\n};\nint main() {\n    cout << A::peek();\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It prints 1",
+      "It prints 0",
+      "Compilation error: a static member function cannot access a non-static member",
+      "It prints a garbage value"
+    ],
+    "answer": 2,
+    "why": "A static member function has no this pointer and belongs to no object, so it cannot use the non-static data member v directly.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-001",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "int main() {\n    int *p = new int(5);\n    *p = *p + 3;\n    cout << *p;\n    delete p;\n    return 0;\n}",
+    "expect": "8",
+    "options": [
+      "5",
+      "3",
+      "8",
+      "Garbage value"
+    ],
+    "answer": 2,
+    "why": "new int(5) allocates an int holding 5; adding 3 gives 8. The other answers ignore the update or the initial value.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-002",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the correct way to free an array created with 'int *a = new int[10];'?",
+    "options": [
+      "Use the scalar form: delete a;",
+      "Use the array form: delete[] a;",
+      "Use free(a);",
+      "Use delete(a[10]);"
+    ],
+    "answer": 1,
+    "why": "Memory from new[] must be released with delete[]. Using plain delete on an array is undefined behaviour, and free() must only pair with malloc().",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-003",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A()  { cout << \"C \"; }\n    ~A() { cout << \"D \"; }\n};\nint main() {\n    A *p = new A;\n    cout << \"M \";\n    delete p;\n    return 0;\n}",
+    "expect": "C M D",
+    "options": [
+      "C M D",
+      "C D M",
+      "M C D",
+      "C M"
+    ],
+    "answer": 0,
+    "why": "new calls the constructor and delete calls the destructor immediately at that statement. Heap objects are not destroyed automatically at the end of the block. Without delete the output would be C M.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-004",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A()  { cout << \"C \"; }\n    ~A() { cout << \"D \"; }\n};\nint main() {\n    A *p = new A[3];\n    delete[] p;\n    return 0;\n}",
+    "expect": "C C C D D D",
+    "options": [
+      "C D",
+      "C C C D",
+      "C D D D",
+      "C C C D D D"
+    ],
+    "answer": 3,
+    "why": "new A[3] constructs three objects, and delete[] destroys all three. Plain delete would destroy only one object and is undefined behaviour.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-005",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "class A {\n    int x;\npublic:\n    A(int v = 0) : x(v) { cout << \"ctor \"; }\n    A(const A &o) : x(o.x) { cout << \"copy \"; }\n};\nvoid f(A a) { }\nA make() { A t(1); return t; }\nint main() {\n    A a(5);\n    A b = a;\n    f(a);\n    A c(a);\n    return 0;\n}",
+    "expect": "ctor copy copy copy",
+    "options": [
+      "ctor copy copy",
+      "ctor copy copy copy",
+      "ctor ctor copy copy",
+      "ctor copy ctor copy"
+    ],
+    "answer": 1,
+    "why": "The copy constructor runs for A b = a, for passing a by value to f, and for A c(a). Plain assignment is not involved. Passing by const reference would remove one copy.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-006",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "class A {\n    int x;\npublic:\n    A(int v) : x(v) { cout << \"c\" << x << \" \"; }\n    A(const A &o) : x(o.x + 10) { cout << \"k\" << x << \" \"; }\n    A& operator=(const A &o) { x = o.x + 100; cout << \"a\" << x << \" \"; return *this; }\n};\nint main() {\n    A a(1);\n    A b = a;\n    A c(2);\n    c = a;\n    return 0;\n}",
+    "expect": "c1 k11 c2 a101",
+    "options": [
+      "c1 a101 c2 a101",
+      "c1 k11 c2 k11",
+      "c1 k11 c2 a11",
+      "c1 k11 c2 a101"
+    ],
+    "answer": 3,
+    "why": "A b = a is initialisation, so the copy constructor runs; c = a is assignment of an existing object, so operator= runs. Mixing up initialisation and assignment is the classic trap.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-007",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "class S {\n    int *p;\npublic:\n    S(int v) { p = new int(v); }\n    void set(int v) { *p = v; }\n    int get() { return *p; }\n};\nint main() {\n    S a(1);\n    S b = a;\n    b.set(9);\n    cout << a.get() << \" \" << b.get();\n    return 0;\n}",
+    "expect": "9 9",
+    "options": [
+      "9 9",
+      "1 9",
+      "1 1",
+      "9 1"
+    ],
+    "answer": 0,
+    "why": "The compiler-generated copy constructor copies the pointer, not the pointed int (shallow copy), so both objects share one heap int. A user-defined copy constructor with new would give 1 9.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-008",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "What is the output of the program?",
+    "code": "class S {\n    int *p;\npublic:\n    S(int v) { p = new int(v); }\n    S(const S &o) { p = new int(*o.p); }\n    void set(int v) { *p = v; }\n    int get() { return *p; }\n};\nint main() {\n    S a(1);\n    S b = a;\n    b.set(9);\n    cout << a.get() << \" \" << b.get();\n    return 0;\n}",
+    "expect": "1 9",
+    "options": [
+      "9 9",
+      "1 1",
+      "1 9",
+      "9 1"
+    ],
+    "answer": 2,
+    "why": "The user-defined copy constructor allocates separate memory and copies the value (deep copy), so changing b does not affect a.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-009",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "The rule of three says that if a class needs one of the following, it probably needs all three. Which set is meant?",
+    "options": [
+      "Default constructor, destructor and static member",
+      "Constructor, destructor and friend function",
+      "Copy constructor, move constructor and virtual destructor",
+      "Destructor, copy constructor and copy assignment operator"
+    ],
+    "answer": 3,
+    "why": "A class owning a resource (like heap memory) needs a destructor to release it, and then also a copy constructor and copy assignment to avoid shallow copies and double deletes.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp7-010",
+    "section": "B",
+    "topic": "cpp7",
+    "q": "A class with a pointer member allocated in its constructor is copied with the default copy constructor, and both objects are later destroyed. What is the typical problem?",
+    "options": [
+      "Both destructors delete the same memory (double free) because the copy is shallow",
+      "The pointer is set to NULL automatically",
+      "The second object cannot be created",
+      "The memory leaks only after the program ends"
+    ],
+    "answer": 0,
+    "why": "A shallow copy leaves two pointers to one block. When both destructors run, the same memory is released twice, which is undefined behaviour. A deep copy gives each object its own block.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-001",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class P {\npublic:\n    int x;\n    P(int v) : x(v) {}\n    P operator+(const P &o) { return P(x + o.x); }\n};\nint main() {\n    P a(3), b(4);\n    P c = a + b;\n    cout << c.x;\n    return 0;\n}",
+    "expect": "7",
+    "options": [
+      "3",
+      "7",
+      "4",
+      "12"
+    ],
+    "answer": 1,
+    "why": "a + b is translated to a.operator+(b), which builds a new P holding 3 + 4. Operators on objects need an operator function; without it the expression would not compile.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-002",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class N {\npublic:\n    int v;\n    N(int x) : v(x) {}\n    N& operator++()    { v += 10; return *this; }\n    N  operator++(int) { N old(v); v += 1; return old; }\n};\nint main() {\n    N a(1);\n    N b = a++;\n    N c = ++a;\n    cout << a.v << \" \" << b.v << \" \" << c.v;\n    return 0;\n}",
+    "expect": "12 1 12",
+    "options": [
+      "12 2 12",
+      "2 1 12",
+      "12 1 12",
+      "12 1 2"
+    ],
+    "answer": 2,
+    "why": "The dummy int parameter marks the postfix form. a++ returns the old value 1 and makes a 2; ++a adds 10 to get 12 and returns it. b stays 1 and c copies 12.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-003",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "How is the postfix increment operator distinguished from the prefix one when overloading it?",
+    "options": [
+      "The postfix version is declared static",
+      "The postfix version returns void",
+      "The postfix version takes an extra dummy int parameter",
+      "The postfix version is written as operator++ and the prefix as operator--"
+    ],
+    "answer": 2,
+    "why": "C++ uses operator++() for prefix and operator++(int) for postfix; the int is never used and is only a marker.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-004",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "Which of the following operators CANNOT be overloaded in C++?",
+    "options": [
+      "Scope resolution operator ::",
+      "Subscript operator []",
+      "Function call operator ()",
+      "Arrow operator ->"
+    ],
+    "answer": 0,
+    "why": "The operators ::, ., .*, ?: and sizeof cannot be overloaded. [] () and -> may be overloaded, but only as member functions.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-005",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What happens when this program is compiled?",
+    "code": "class A {\npublic:\n    int v;\n    A(int x) : v(x) {}\n    A operator+(A &o) { return A(v + o.v); }\n};\nint main() {\n    A a(1);\n    A c = 5 + a;\n    cout << c.v;\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It prints 6",
+      "Compilation error: no operator+ for int + A",
+      "It prints 5",
+      "It prints 1"
+    ],
+    "answer": 1,
+    "why": "A member operator+ is called on its left operand, so the left side must be an A. For 5 + a to work, operator+ must be a non-member (friend) function taking two parameters.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-006",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class A {\n    int v;\npublic:\n    A(int x) : v(x) {}\n    friend A operator+(int n, A a) { return A(n + a.v); }\n    int get() { return v; }\n};\nint main() {\n    A a(1);\n    A c = 5 + a;\n    cout << c.get();\n    return 0;\n}",
+    "expect": "6",
+    "options": [
+      "5",
+      "1",
+      "Compilation error",
+      "6"
+    ],
+    "answer": 3,
+    "why": "The non-member operator+(int, A) receives 5 as the first parameter and a as the second, so the left operand does not have to be an object. Here the friend lets it read the private v.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-007",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class V {\npublic:\n    int x, y;\n    V(int a, int b) : x(a), y(b) {}\n    bool operator==(const V &o) const { return x == o.x && y == o.y; }\n};\nint main() {\n    V a(1, 2), b(1, 2), c(2, 1);\n    cout << (a == b) << (a == c) << (&a == &b);\n    return 0;\n}",
+    "expect": "100",
+    "options": [
+      "110",
+      "101",
+      "111",
+      "100"
+    ],
+    "answer": 3,
+    "why": "operator== compares the values: a and b are equal (1), a and c differ (0). &a == &b compares addresses of two different objects, so it is 0 and does not call operator==.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-008",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    int v;\n    A(int x) : v(x) {}\n    void operator=(const A &o) { v = o.v * 2; }\n};\nint main() {\n    A a(3), b(0);\n    b = a;\n    A c = a;\n    cout << b.v << \" \" << c.v;\n    return 0;\n}",
+    "expect": "6 3",
+    "options": [
+      "6 3",
+      "6 6",
+      "3 3",
+      "3 6"
+    ],
+    "answer": 0,
+    "why": "b = a is assignment, so the user operator= doubles the value. A c = a is initialisation, which uses the compiler-generated copy constructor and copies 3 unchanged.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-009",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class Arr {\n    int d[3];\npublic:\n    Arr() { d[0] = 10; d[1] = 20; d[2] = 30; }\n    int& operator[](int i) { return d[i]; }\n};\nint main() {\n    Arr a;\n    a[1] = 5;\n    a[2] += a[1];\n    cout << a[0] << \" \" << a[1] << \" \" << a[2];\n    return 0;\n}",
+    "expect": "10 5 35",
+    "options": [
+      "10 20 30",
+      "10 5 35",
+      "10 5 30",
+      "10 5 25"
+    ],
+    "answer": 1,
+    "why": "operator[] returns a reference, so a[1] = 5 changes the stored element and a[2] += a[1] adds 5 to 30. Returning int by value would not compile for assignment.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-010",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class Out {\npublic:\n    int n;\n    Out(int x) : n(x) {}\n};\nostream& operator<<(ostream &os, const Out &o) {\n    return os << \"[\" << o.n << \"]\";\n}\nint main() {\n    Out a(1), b(2);\n    cout << a << b << 3;\n    return 0;\n}",
+    "expect": "[1][2]3",
+    "options": [
+      "[1][2]",
+      "[1]23",
+      "[1][2]3",
+      "a b 3"
+    ],
+    "answer": 2,
+    "why": "operator<< returns the stream, so the calls chain: cout << a gives cout back, then b, then 3. It must be a non-member because the left operand is a stream, not an Out.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp8-011",
+    "section": "B",
+    "topic": "cpp8",
+    "q": "What is the output of the program?",
+    "code": "class Fn {\n    int k;\npublic:\n    Fn(int x) : k(x) {}\n    int operator()(int a) const { return a * k; }\n};\nint main() {\n    Fn twice(2), thrice(3);\n    cout << twice(5) << \" \" << thrice(twice(1));\n    return 0;\n}",
+    "expect": "10 6",
+    "options": [
+      "7 5",
+      "10 6",
+      "10 3",
+      "5 6"
+    ],
+    "answer": 1,
+    "why": "The function call operator makes an object callable. twice(5) = 10 and thrice(twice(1)) = 3 * 2 = 6. These objects are called function objects (functors).",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-001",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    B() { cout << \"B \"; }\n};\nint main() {\n    B b;\n    return 0;\n}",
+    "expect": "A B",
+    "options": [
+      "B A",
+      "B",
+      "A",
+      "A B"
+    ],
+    "answer": 3,
+    "why": "The base class part is built first, so A's constructor runs before B's body. Reading it in the opposite order is the common error.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-002",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A()  { cout << \"A \"; }\n    ~A() { cout << \"~A \"; }\n};\nclass B : public A {\npublic:\n    B()  { cout << \"B \"; }\n    ~B() { cout << \"~B \"; }\n};\nclass C : public B {\npublic:\n    C()  { cout << \"C \"; }\n    ~C() { cout << \"~C \"; }\n};\nint main() {\n    C c;\n    return 0;\n}",
+    "expect": "A B C ~C ~B ~A",
+    "options": [
+      "A B C ~C ~B ~A",
+      "C B A ~A ~B ~C",
+      "A B C ~A ~B ~C",
+      "C B A ~C ~B ~A"
+    ],
+    "answer": 0,
+    "why": "Constructors run from the base down to the most derived class; destructors run in exactly the opposite order.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-003",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A()      { cout << \"A0 \"; }\n    A(int x) { cout << \"A1 \"; }\n};\nclass B : public A {\npublic:\n    B()      { cout << \"B0 \"; }\n    B(int x) : A(x) { cout << \"B1 \"; }\n};\nint main() {\n    B p;\n    B q(1);\n    return 0;\n}",
+    "expect": "A0 B0 A1 B1",
+    "options": [
+      "A0 B0 A0 B1",
+      "A1 B0 A1 B1",
+      "A0 B0 A1 B1",
+      "B0 A0 B1 A1"
+    ],
+    "answer": 2,
+    "why": "Without an explicit base initialiser, the base default constructor runs. B(int) names A(x) in its initialiser list, so the one-argument base constructor is used.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-004",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the default mode of inheritance for 'class D : B { };' ?",
+    "options": [
+      "public",
+      "protected",
+      "There is no default; it is an error",
+      "private"
+    ],
+    "answer": 3,
+    "why": "For a class, the default inheritance mode is private; for a struct it is public. Many students assume public.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-005",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What happens when this program is compiled?",
+    "code": "class A {\nprotected:\n    int v;\npublic:\n    A() : v(5) {}\n};\nclass B : public A {\npublic:\n    int get() { return v; }\n};\nint main() {\n    B b;\n    cout << b.get() << \" \" << b.v;\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "Compilation error: b.v is protected and cannot be accessed from main",
+      "It prints 5 5",
+      "It prints 5 followed by a garbage value",
+      "It prints 0 5"
+    ],
+    "answer": 0,
+    "why": "A derived class can use a protected member inside its own member functions (b.get() is fine), but code outside the hierarchy such as main cannot touch b.v.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-006",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    void show() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    void show() { cout << \"B \"; }\n};\nint main() {\n    B b;\n    b.show();\n    b.A::show();\n    A *p = &b;\n    p->show();\n    return 0;\n}",
+    "expect": "B A A",
+    "options": [
+      "B B B",
+      "B A A",
+      "B A B",
+      "A A A"
+    ],
+    "answer": 1,
+    "why": "B::show hides A::show. The scope resolution b.A::show() reaches the hidden one, and a pointer of type A* chooses A::show because show is not virtual.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-007",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    void f(int x)    { cout << \"A::f(int) \"; }\n};\nclass B : public A {\npublic:\n    void f(double x) { cout << \"B::f(double) \"; }\n};\nint main() {\n    B b;\n    b.f(1);\n    return 0;\n}",
+    "expect": "B::f(double)",
+    "options": [
+      "A::f(int)",
+      "A::f(int) B::f(double)",
+      "B::f(double)",
+      "Compilation error: ambiguous call"
+    ],
+    "answer": 2,
+    "why": "A derived member function hides all base functions of the same name, whatever their parameters; overloading does not cross class scopes. Only B::f is considered, so 1 is converted to double. A using A::f; line would bring A's version back.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-008",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    B() { cout << \"B \"; }\n};\nclass C : public A {\npublic:\n    C() { cout << \"C \"; }\n};\nclass D : public B, public C {\npublic:\n    D() { cout << \"D \"; }\n};\nint main() {\n    D d;\n    return 0;\n}",
+    "expect": "A B A C D",
+    "options": [
+      "A B C D",
+      "A B A C D A",
+      "A B A C D",
+      "A A B C D"
+    ],
+    "answer": 2,
+    "why": "D inherits two separate copies of A (one through B, one through C), so A is constructed twice. Virtual inheritance would give a single A.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-009",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A() { cout << \"A \"; }\n};\nclass B : virtual public A {\npublic:\n    B() { cout << \"B \"; }\n};\nclass C : virtual public A {\npublic:\n    C() { cout << \"C \"; }\n};\nclass D : public B, public C {\npublic:\n    D() { cout << \"D \"; }\n};\nint main() {\n    D d;\n    return 0;\n}",
+    "expect": "A B C D",
+    "options": [
+      "A B C D",
+      "A B A C D",
+      "B C D",
+      "A B C A D"
+    ],
+    "answer": 0,
+    "why": "With virtual inheritance, the most derived class constructs the single shared A subobject first, then B, C and finally D. This removes the duplicate base of the diamond problem.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp9-010",
+    "section": "B",
+    "topic": "cpp9",
+    "q": "Which of the following is NOT inherited by a derived class?",
+    "options": [
+      "Public data member",
+      "Protected member function",
+      "Public member function",
+      "Constructor"
+    ],
+    "answer": 3,
+    "why": "Constructors, destructor, copy constructor, assignment operator and friends are not inherited. Public and protected members are.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-001",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void f() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    void f() { cout << \"B \"; }\n};\nint main() {\n    A *p = new B;\n    p->f();\n    delete p;\n    return 0;\n}",
+    "expect": "B",
+    "options": [
+      "A",
+      "B",
+      "A B",
+      "Compilation error"
+    ],
+    "answer": 1,
+    "why": "f is virtual, so the call through an A* is resolved at run time from the real object type (B). Without virtual the answer would be A.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-002",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    void f() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    void f() { cout << \"B \"; }\n};\nint main() {\n    A *p = new B;\n    p->f();\n    delete p;\n    return 0;\n}",
+    "expect": "A",
+    "options": [
+      "B",
+      "A",
+      "A B",
+      "B A"
+    ],
+    "answer": 1,
+    "why": "Without virtual the call is bound at compile time using the pointer type (A*), so A::f runs even though the object is a B. This is the most common beginner mistake.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-003",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A() { cout << \"A \"; }\n    virtual ~A() { cout << \"~A \"; }\n};\nclass B : public A {\npublic:\n    B() { cout << \"B \"; }\n    ~B() { cout << \"~B \"; }\n};\nint main() {\n    A *p = new B;\n    delete p;\n    return 0;\n}",
+    "expect": "A B ~B ~A",
+    "options": [
+      "A B ~A",
+      "A B ~A ~B",
+      "A B ~B ~A",
+      "A B"
+    ],
+    "answer": 2,
+    "why": "Because the base destructor is virtual, delete through the base pointer calls ~B first and then ~A. With a non-virtual destructor only ~A would run, leaking whatever B owns (undefined behaviour).",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-004",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void show() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    void show() { cout << \"B \"; }\n};\nvoid print(A a) { a.show(); }\nint main() {\n    B b;\n    print(b);\n    return 0;\n}",
+    "expect": "A",
+    "options": [
+      "A",
+      "B",
+      "A B",
+      "Compilation error"
+    ],
+    "answer": 0,
+    "why": "Passing a B by value to an A parameter slices the object: only the A part is copied, so inside print it really is an A. Passing A& or A* keeps the dynamic type.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-005",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void show() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    void show() { cout << \"B \"; }\n};\nint main() {\n    B b;\n    A a = b;\n    A &r = b;\n    A *p = &b;\n    a.show();\n    r.show();\n    p->show();\n    return 0;\n}",
+    "expect": "A B B",
+    "options": [
+      "A A A",
+      "B B B",
+      "B A B",
+      "A B B"
+    ],
+    "answer": 3,
+    "why": "A a = b slices (a is a pure A, so A). A reference or a pointer keeps the real object, so virtual dispatch calls B::show for both.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-006",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void f(int x) { cout << \"A::f \"; }\n};\nclass B : public A {\npublic:\n    void f(double x) { cout << \"B::f \"; }\n};\nint main() {\n    A *p = new B;\n    p->f(1);\n    return 0;\n}",
+    "expect": "A::f",
+    "options": [
+      "A::f",
+      "B::f",
+      "A::f B::f",
+      "Compilation error"
+    ],
+    "answer": 0,
+    "why": "B::f(double) has a different parameter type, so it does not override A::f(int); it only hides it. The virtual call through A* finds no override and uses A::f. The override keyword would flag this mistake.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-007",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void f() { cout << \"A \"; }\n    void g() { f(); }\n};\nclass B : public A {\npublic:\n    void f() { cout << \"B \"; }\n};\nint main() {\n    B b;\n    b.g();\n    return 0;\n}",
+    "expect": "B",
+    "options": [
+      "A",
+      "A B",
+      "B",
+      "Compilation error"
+    ],
+    "answer": 2,
+    "why": "g() is inherited from A and calls f() through the this pointer. Since f is virtual, the call goes to the real object's version, B::f.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-008",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What happens when this program is compiled?",
+    "code": "class Shape {\npublic:\n    virtual double area() = 0;\n};\nint main() {\n    Shape s;\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "It compiles and area() returns 0",
+      "Compilation error: Shape is abstract and cannot be instantiated",
+      "It compiles and fails at run time",
+      "It compiles with a warning only"
+    ],
+    "answer": 1,
+    "why": "A class with a pure virtual function (= 0) is abstract, so no object of it can be created. Pointers or references to Shape are allowed.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-009",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class Shape {\npublic:\n    virtual double area() = 0;\n};\nclass Sq : public Shape {\n    double s;\npublic:\n    Sq(double x) : s(x) {}\n    double area() { return s * s; }\n};\nclass Rect : public Shape {\n    double w, h;\npublic:\n    Rect(double a, double b) : w(a), h(b) {}\n    double area() { return w * h; }\n};\nint main() {\n    Shape *arr[2] = { new Sq(3), new Rect(2, 5) };\n    double total = 0;\n    for (int i = 0; i < 2; i++) total += arr[i]->area();\n    cout << total;\n    return 0;\n}",
+    "expect": "19",
+    "options": [
+      "9",
+      "10",
+      "0",
+      "19"
+    ],
+    "answer": 3,
+    "why": "Each element is a Shape pointer, but virtual dispatch calls Sq::area (9) and Rect::area (10), summing to 19. Student answers 9 or 10 forget one of the objects.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-010",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    A() { f(); }\n    virtual void f() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    B() { f(); }\n    void f() { cout << \"B \"; }\n};\nint main() {\n    B b;\n    return 0;\n}",
+    "expect": "A B",
+    "options": [
+      "B B",
+      "A B",
+      "A A",
+      "B A"
+    ],
+    "answer": 1,
+    "why": "While A's constructor runs, the object is only an A, so the virtual call inside it resolves to A::f. After B's part is built, the call in B() gives B::f.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-011",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What does the compiler add to a class that has at least one virtual function so that run-time dispatch works?",
+    "options": [
+      "A separate copy of every virtual function inside each object",
+      "A global table shared by all classes",
+      "A hidden pointer (vptr) in each object pointing to a per-class table of function addresses (vtable)",
+      "Nothing; the call is resolved by the linker"
+    ],
+    "answer": 2,
+    "why": "Each object gets a vptr that points to the vtable of its real class; a virtual call looks up the function through it. The table exists once per class, not once per object.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-012",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void f() { cout << \"A \"; }\n};\nclass B : public A {\npublic:\n    void f() { cout << \"B \"; }\n};\nclass C : public B {\npublic:\n    void f() { cout << \"C \"; }\n};\nint main() {\n    A *p = new C;\n    p->f();\n    p->A::f();\n    B b;\n    A *q = &b;\n    q->f();\n    return 0;\n}",
+    "expect": "C A B",
+    "options": [
+      "C A B",
+      "C C B",
+      "A A A",
+      "C A A"
+    ],
+    "answer": 0,
+    "why": "The first call is virtual and reaches C::f. Qualifying with A:: turns off virtual dispatch and calls A's version. q points to a B, so q->f() is B::f.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-cpp10-013",
+    "section": "B",
+    "topic": "cpp10",
+    "q": "What is the output of the program?",
+    "code": "class A {\npublic:\n    virtual void f(int x = 1) { cout << \"A\" << x << \" \"; }\n};\nclass B : public A {\npublic:\n    void f(int x = 2) { cout << \"B\" << x << \" \"; }\n};\nint main() {\n    A *p = new B;\n    p->f();\n    return 0;\n}",
+    "expect": "B1",
+    "options": [
+      "B2",
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "answer": 3,
+    "why": "The function is chosen at run time (B::f) but default arguments are bound at compile time from the static type A*, so the default is 1. A real exam trap.",
+    "level": 3,
+    "src": "original"
+  }
+]

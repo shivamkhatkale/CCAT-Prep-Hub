@@ -1,0 +1,140 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+scanf
+• scanf is a standard library function used to receive formatted input from the standard input device 
+(usually the screen) 
+• Requires header file stdio.h
+• Format scanf( formatstring [, value ] ... ); 
+• Should have one format specifier for each address passed, and types should match 
+• Example - scanf(“%f”,&temp);
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Type Modifiers and Type Qualifier
+1.Type Qualifiers(Special properties of the data)
+a.const qualifier (value will not be changed)
+b.volatile qualifier (special properties relevant to optimizations)
+2.Type Modifiers(It modifies the ranage) 
+a.Signed
+b.Unsigned
+c.Short.
+d.Long.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Type modifiers
+• char (-128 to 127 or 0 to 255)
+• unsingned char (0 to 255)
+• signed char (-128 to 127) // by defualt each char variable is signed char
+• int (-32,768 to 32,767     or    -2,147,483,648 to 2,147,483,647)
+• unsinged int (0 to 65,535 or 0 to 4,294,967,295)
+• short int(-32,768 to 32,767)
+• unsingned short(0 to 65,535)
+• long (-9223372036854775808 to 9223372036854775807)
+• unsinged long(0 to 18446744073709551615)
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Character Set
+•
+The character set is the fundamental raw material of any language and they are used to represent 
+information.
+•
+These characters can be combined to form variables. C uses constants, variables, operators, 
+keywords and expressions as building blocks to form a basic C program.
+Character Set
+Source 
+character set
+Alphabets (A-
+Z[65-90], a-
+z[97-122])
+Digits(0 to 9) 
+[48-57]
+Special 
+Characters(+,-
+,*,~,&,|,! Etc)
+White 
+Spaces(\t,\b,\
+n,\0,\\,\*)
+Execution 
+character set
+Escape 
+Sequence
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Escape Sequence
+• \n    adds new line
+• \t    adds horizontal tabspace
+• \r    returns carriage to the beginning of line
+• \b    moves cursor one character back
+(Note: Its effect cant be visualized on eclipse , it can be visualized when we use printer)
+• \f    formfeed
+• \v    vertical tab
+• \a    adds alert
+• \\
+considers \as a backslash character
+• \* escape the actual meaning of next character
+# Escape Sequnce
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Constants
+• Numeric constants
+• Integer constants 
+• Decimal  
+• Octal
+• Hexadecimal
+• Real constants 
+• floating point form 
+• exponential form
+• Character constants
+• Single character constants
+• String constants
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Constant
+•
+The constant is the entity whose value remains same during the execution of the program.
+Literal constant:
+Integer literal constant:
+1.Integer constant have at least one digit no decimal point 
+2.No spaces and blank spaces are allowed 
+3.If integer literal constant is starts with 0 it is assumed to Octal number system
+023 is valid literal constant which means 23 is in octal number system and equivalent to 19 in decimal number system.
+4.If integer literal starts with 0X or oX it is assumed to be hexadecimal number system.
+5.if integer literal constant is terminated with L l then it is assumed to be long or 
+it is terminated with u or U it is considered as unsigned integer.
+23l is long integer 23u is unsigned integer.
+Floating point literal constant
+1.Must have at least one digit, it can be either positive or negative by default it is positive.
+2.It should have decimal point
+3.Floating point by default is considered to be double eg.23.45 is double.
+4.It can be modified using length modifier f or F i.e 23.45 is written as 23.45f then it is considered of type float instead of double
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

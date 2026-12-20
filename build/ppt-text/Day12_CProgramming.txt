@@ -1,0 +1,65 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Level of Indirection
+• We can declare n indirection level of pointers as shown in diagram.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Void pointer and null pointer
+• void * is a pointer which is designed to hold address of any location. It is a generic pointer.
+• Example :
+• char *cptr=100
+//assumes address is of character whose scale factor is 1byte
+• *cptr derefers 1 byte from given base address 100
+• Examle:
+• int *ptr=100; //assumes address is of integer whose scale factor is 4 bytes
+• *ptr derefers 4 bytes from given base address 100
+• void pointer is not aware of scale factor i.e. how many bytes to be dereferred from given base address. 
+Hence if we want to receive value at void pointer it is necessary always typecast prior its to use.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Pointer and ++
+• A pointer in c is an address, which is a numeric value. 
+• Therefore, you can perform arithmetic operations on a pointer just as you can on a numeric value. 
+There are four arithmetic operators that can be used on pointers: ++, --, +, and -.
+• Icrementing a pointer Variable Depends Upon data type of the Pointer variable.
+• new value = current address + i * size_of(data type)
+Three Rules should be used to increment/decrement 
+pointer :
+1. Address+1=Address
+2. Address++ = Address
+3. ++Address = Address
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Pointer to function
+• Pointer as a function parameter is used to hold addresses of arguments passed during function call.
+•
+This is also known as call by reference. When a function is called by reference any change made to 
+the reference variable will effect the original variable.
+tions returning Pointer variables
+A function can also return a pointer to the calling function.
+In this case you must be careful, because local variables of function doesn't live outside the function. They have scope
+only inside the function. Hence if you return a pointer connected to a local variable, that pointer will be pointing to
+nothing when the function end
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

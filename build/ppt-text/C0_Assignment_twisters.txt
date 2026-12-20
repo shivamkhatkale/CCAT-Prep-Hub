@@ -1,0 +1,74 @@
+EXAMPLE 
+Program to calculate Simple Interest 
+#include<stdio.h> 
+int main(void) 
+{ 
+ 
+float si, prin, roi,noy;  
+ 
+// declaration 
+ 
+printf("Enter Principle , Rate of Interest & Number of years : "); 
+ 
+scanf("%f%f%f", &prin, &roi, &noy);  // input the values 
+ 
+si = prin * roi * noy / 100; 
+ 
+// formula for simple interest 
+ 
+printf("Principle = %f\nSimple Interest = %f", prin , si); 
+ 
+//display result 
+ 
+return 0; 
+} 
+ 
+ 
+ASSIGNMENT 
+ 
+Print the ASCII value of user entered character in decimal, hex, 
+octal and character format.
+
+=====PAGE=====
+
+TWISTERS 
+ 
+1. #include <stdio.h> 
+ 
+int main( void ) 
+{ 
+ 
+int a , b ; 
+ 
+a = 2 + 3 * 4; 
+ 
+b = 5 – 6 + 7; 
+ 
+printf("a = %d , b = %d", a , b ); 
+return 0; 
+} 
+A. a = 14 , b = 8 
+B. a = 14 , b = 6 
+C. a = 20 , b = 8 
+D. none of the above 
+ 
+Answer : B 
+ 
+ 
+2. #include<stdio.h> 
+ 
+int main() 
+{ 
+ 
+float a = 2.3f; 
+ 
+printf("%u %u %u", sizeof(char), sizeof(1.2), sizeof(a)); 
+ 
+return 0; 
+} 
+A. 1  4    4 
+B. 1  4    8 
+C. 1  8    4 
+D. none of these 
+ 
+Answer : C

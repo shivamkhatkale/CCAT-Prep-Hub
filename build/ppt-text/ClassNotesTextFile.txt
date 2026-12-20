@@ -1,0 +1,269 @@
+# Operating System Concepts:
+# DAY-01:
+Q. Why there is a need of an OS?
+- as any user cannot interacts dierctly with any hardware device, hence there is need of some 
+interface between user & hardware.
+Q. What is an OS?
+- An OS is a "system software" (i.e. collection of system programs) acts as an interface between 
+user & hardware.
+- It also acts as an interface between programs & hardware.
+- As an OS allocates required resources like main memory, CPU time, IO devices access etc... for 
+running programs, hence it is also called as a "resource allocator"
+- As an OS manages limited available resources among all the running programs, it is also called as 
+a "resource manager".
+- an OS controls an execution of all programs as well it also controls hardware devices which are 
+connected to the system, and hence an OS is also called as a "control program".
+Q. What is an OS from end user point view:
+- an OS is a software which comes either in a CD/DVD/PD.
+- An OS is a software comes either in a CD/DVD/PD in a binary format, which mainly contains 
+following three components:
+1. "Kernel": kernel is a core part/program of an OS which runs continuosly into the main memory 
+does basic minimal functionalities of an OS.
+e.g.    Linux: vmlinuz
+Windows: win32krnl.exe
+2. Utility softwares: these are softwares comes with an OS which provides extra utility 
+functionalities
+e.g. file manager, task manager, shell etc...
+3. Application softwares:
+e.g. google chrome, browser application, notepad, MS Office etc....
++ Functions of an OS:
+core functionalities/basic minimal functionalities/compulsory functionalities
+"kernel" functionalities of an OS:
+1. Process Management
+2. Memory Management
+3. CPU Scheduling
+4. Hardware Abstraction
+5. File & IO Management
+-------------------------------------------------------------------
+- extra utility functionalities/optional functionalities
+6. Protection & Security
+7. User Interfacing
+8. Networking
+
+=====PAGE=====
+
+---------------------------------------------------------------------------------
+$./program.out enter -> program gets loaded into the main memory
+$.\a.exe -> enter ---> executable file gets loaded into the main memory from the hdd.
+Q. What is a Program?
+- set of instructions given to the machine to do specific task
+Q. What is a Process?
+- program in execution i.e. when a program gets loaded into the main memory it becomes a process.
++ "loader": it is system program (part of an OS), which loads an executable file from hdd into the 
+main memory.
+- to starts an execution of a program --> OS (loader)
+- to allocate CPU time for a process  
+--> OS
+- to give control of an IO device
+--> OS
+- for any program to completes its execution following resources are required:
+- main memory: RAM
+- CPU time: 1 
+- input device access: KBD
+- output device access: Monitor
+etc...
++ "installation of OS": it is a process to store OS programs onto the hard disk drive.
++ "booting": it is a process in which bootstrap program locates a kernel which is onto the hard disk 
+drive and load it into the main memory.
+- bootstrap program is special program which is exists already into the hard disk drive in a boot 
+sector (first sector of HDD ).
+- "bootstrap program" gets loaded into the main memory by "bootstrap loader".
+--------------------------------------------------------------------------------------
+- in a single memory cell: we can store either 0 Or 1 -> bit
+- bit: binary digit
+- 1 byte = 8 bits = 8 memory cells
+- smallest addressable unit =  1 byte -> if processor want to read/write data into the main memory 
+min 8 bits/memory cells must be selected.
+- there are two methods by which processor can write data into the main memory:
+1. "big endian format": in this method, processor writes data into the memory in its binary 
+equivalent format as it is.
+2. "little endian format": in this method, processor writes data into the memory in the reverse order 
+of its binary equivalent format.
+
+=====PAGE=====
+
+int num = 300;
+sizeof(int): 4 bytes = 32 bits
+00000000 00000000 00000001 00101100
+MSB
+   LSB
+100101100
+big endian format
+: 00000000 00000000 00000001 00101100
+little endian format: 00101100 00000001 00000000 00000000
+- "pentium family processor" use/follow little endian format.
+16 bit compiler: sizeof(int): 2 bytes: 00000001 00101100
+32 bit compiler: sizeof(int): 4 bytes: 00000000 00000000 00000001 00101100
+300: 16 bit
+- components of a computer hardware system are connected and does communications via a 
+conducting wires referred as buses.
+- 3 types of buses are there:
+1. data bus/lines: carries data
+2. addr bus/lines: addresses
+3. control bus/lines: control signals
+- control signals sent by the CPU to all devices are referred as a commands:
+1. TEST: this command is used to check status of the device
+2. READ: 
+3. WRITE:
+4. CONTROL: to control operations on that device
+- bus is a "shared communication pathway" i.e. data which is sent by one device can be recieved by 
+any other device which is connected to the bus.
+- bus which connects core components of a computer system is referred as a system bus.
+- components of a computer system which are onto the motherboard are referred as core compeuter 
+system.
+e.g. processor, main memory, cache memory, ROM etc...
+- devices which are connected to the motherboard externally through ports are referred as peripheral
+devices/peripherals.
+e.g. io devices, hard disk drive --> external devices
+
+=====PAGE=====
+
+# DAY-02:
+- Computer Memory Heirarchy:
+1. "CPU Registers": it contains currently executing data & instructions by the CPU temporarily.
+- MBR: Memory Buffer Register: main memory contents (data/instructions)
+- MAR: Memory Address Register: main memory addresses of the contents which are in
+MBR
+- IOBR: InputOutput Buffer Register
+- IOAR: InputOutput Address Register
+- PC: Program Counter: addr of next instruction to be executed
+etc....
+2. One or more levels of cache memory i.e. L1 cache & L2 cache
+3. Cache Memory
+4. RAM Memory/Main Memory
+5. Magnetic Disk Memory
+6. Optical Disk Memory
+Q. What do you mean by Internal & External memory?
+- "Internal Memory": memory which is internal to the motherboard
+e.g. cpu registers, L1 cache & L2 cache, Cache Memory, RAM etc...
+- "External Memory": memory which is external to the motherboard
+e.g. hard disk drive (magnetic disk memory), optical memory etc...
+Q. What do you mean by Primary memory & Secondary memory?
+- "Primary Memory": memory which can be accessible directly by the CPU
+e.g. cpu registers, L1 cache & L2 cache, Cache Memory, RAM etc...
+- "Secondary Memory": memory which cannot be accessible directly by the CPU
+e.g. hard disk drive (magnetic disk memory), optical disk memory etc...
+Q. Why RAM Memory is also called Main Memory?
+- for an execution of any program RAM memory is must, and hence RAM memory is also
+called as main memory.
+- RAM: Random Access Memory - volatile -> i.e. contents of this memory remains sustains
+only till power supply is there, when we switchedoff power supply main memory contents gets 
+lossed.
+- there are four methods by which data can be accessed from computer memory:
+1. sequential access: e.g. magnetic tape - data used to stored in record
+2. direct access: e.g. magnetic disk - hdd
+3. random access: e.g. RAM Memory
+4. associative access: e.g. cache memory
+
+=====PAGE=====
+
+Book of  => 1000 pages
+access page no.: 755 -> sequential access
+direct access:
+Book of  => 1000 pages => 5 blocks having same size
+Block1: 1-200
+Block2: 201-400
+Block3: 401-600
+Block4: 601-800
+Block5: 801-1000
+circular platter - book of 1000 pages
+hundreds of concetric rings: 200 = tracks --> 5 blocks
+each track is divided into thousands equal size of blocks : 1000 sectors -> each block 200 pages
+usually the size of sector = 512 bytes
+- if we want to access (sector no.: 455 + track no.: 125)
+- this request will be sent to the "disk controller", and disk controller controls movement the "head"
+- "head" is a conducting coil exists in hdd which can be used to access data from one sector at a 
+time i.e. head has the capacity to write/to read data into/from the sector at a time.
+- head can access 512 bytes of data at once - block by block
+- data access can be done block by block - hdd is also called as a "block device".
+- seek time: time required for the disk controller to move head from its current position to the 
+desired track is referred "seek time".
+- time required for rotation of a platter till desired sector will not gets aligned with the head is 
+referrred as "rotational latency".
+- access time = seek time + rotational latency.
+--------------------------------------------------------------------------------------
++ IO Devices/External Device/Peripheral Devices:
+Core Computer System: CPU, RAM, Cache Memory etc...
+Peripheral Devices
+: HDD, IO devices
+Input Devices: KBD, joystick, bar code reader, scanner, webcam, mic, etc...
+Output Devices: Monitor, Printer, Plotter, Projector etc...
+- whenever there is a transfer of data either from core computer system to an external devices or 
+vice-versa it is referred as an "IO", and this io can be done via "io modules" i.e. through "io ports", 
+as core computer system cannot directly interacts with any external device.
+- io modules/io ports acts as an interface between core computer system and an external devices.
+- structure of external device (input device/output device/memory device):
+e.g. keyboard
+
+=====PAGE=====
+
+- each external device has got three important blocks:
+1. "control logic block": "controller" -> this block controls all the operations of that device.
+2. "buffer": each device has got its own memory in which data can be stored temporarily
+3. "transducer": this block is used to do communication with the outside world.
+- this block converts one form energy into another form of energy.
+- in i/p devices transducer convert any other form of energy an electrical energy,
+whereas in an o/p device transducer converts an electrical energy into any other form of energy.
+ 
+- "QWERTY" keyboard -> keyboard layout 
+- there are three io techniques:
+1. "Program driven io":
+- in this type of io all the steps/logic which is required for an io is there inside one program, and by 
+means of executing that program by the CPU io can be done.
+- in this method the CPU fully remains involved in an io, there is a less utilization of the CPU, 
+because by the time an io modules does communication with io devices, CPU has to remain idle.
+   
+ 
+2. "Interrupt io":
+Q. What is an interrupt?
+- an interrupt is a "signal" which is sent by any io device to the CPU, due to which it stops an 
+execution of one job/process and starts executing another job/process.
+in other words:
+- an interrupt is a signal received by the CPU from any io device, due to which it stops an execution 
+of one job/process and starts executing another job/process.
+- control signals sent by the CPU to an io devices are called as "commands"
+e.g. TEST, READ, WRITE, CONTROL
+- by the time an io modules does communication with an io devices, the CPU can complete part of 
+another job/process, instead of remaining idle, and it can takes part again in an io by means of 
+sending an interrupt, and hence due to an interrupt involvement of the CPU in an io has beed 
+reduced and its utilzation gets maximized.
+3. DMA (Direct Memory Access): this is an io technique in which DMA controller can be added 
+onto the system bus which takes cares about an io between main memory and hard disk drive.
+
+=====PAGE=====
+
+---------------------------------------------------
+Q. Why there is a need of cache memory?
+- due to the speed mismatch between the CPU and main memory overall system performance
+gets decreased, and hence to reduce this speed mismatch cache memory can be added between the 
+CPU & Main Memory.
+Q. What is Cache Memory?
+- cache memory is "faster" memory, which is type of RAM memory, in which most rencently 
+accessed main memory contents can be kept in an "associative" manner i.e. in a key-value pairs.
+- there are two types of RAM:
+SRAM: Static RAM - memory cells are made up of capacitors --> e.g. main memory
+DRAM: Dynamic RAM - memory cells are made up of flip-flop gates -> e.g. cache memory
+
+=====PAGE=====
+
+- "word": it is a unit of memory from system point view.
+- word length = 8 bits/16 bits/32 bits/64 bits
+- on few processor, word lenght may vary or on few process it is fixed.
+- "cache hit"
+- "cache miss"
+- one or more levels of cache memory i.e. L1 cache & L2 cache can be added between the CPU and 
+Cache Memory, to reduce speed mismatch between them.
+res = n1 + n2;
+n1=10
+n2=20
+registers:
+accumulator: 
+- the rate at which the CPU can execute instructions is much faster than the rate at which data can 
+be fetched from the HDD, so there is a huge speed mismatch, and hence to reduce this speed 
+mismatch disk chacke can be used.
+- "disk cache": it is purely a software technique in which portion of the main memory
+can used as a cache memory in which most recently accessed disk contents can be kept in an 
+associative manner.
+
+=====PAGE=====
+

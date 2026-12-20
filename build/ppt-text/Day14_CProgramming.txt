@@ -1,0 +1,75 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+String 
+• Character array  and String
+• Character Array : It is collection of characters
+• String:It is collection of characters where always last element is NULL.
+• Example :
+char arr[5] = “abcde”;
+int j;
+for(j=0; j<5; j++)
+printf(“%c”,arr[ j ]);
+• Accepting String as a input
+char str[20];
+scanf(“%s”,str);
+/*Input*/
+printf(“%s”,str);
+/*Output*/
+char str[20];
+gets(str);
+/*Input*/
+puts(str);
+/*Output*/
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+String Scan Sets
+• %s
+• %[^\n]s  
+//scan upto \n (single line)
+• %[^.]s 
+// scan upto . (multiple line)
+• %[0-9]s
+// scan upto digits
+• %[^0-9]s
+// scan upto aplhabets
+• %[A-Z]s
+// scan upto capital
+• %[^a-z]s
+// scan upto capital
+• %[^A-Z]s
+// scan upto small letter
+• %[a-z]s
+// scan upto small letter
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+String Functions
+• String operations are done by library functions.
+• The functions are declared in “string.h”
+• The functions are –
+o strlen
+o strcpy
+o strcat
+o strcmp
+o Strrev
+o Strstr
+o strchr
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

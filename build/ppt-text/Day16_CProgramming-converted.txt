@@ -1,0 +1,210 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Command Line Argument
+• The C language provides a method to pass parameters to the main() function.
+•
+This is typically accomplished by specifying arguments on the operating system command line.
+• The prototype for main() looks like:
+•
+int main(int argc, char *argv[]) { … } 
+• The first parameter is the number of items on the command line (int argc). 
+• argc always retains the count of arguments passed to main
+• Each argument on the command line is separated by one or more spaces, and the operating system places 
+each argument directly into its own null-terminated string. 
+• Note: The name of the program is counted and is the first value.
+• Note: Values are defined by lists of characters separated by whitespace.
+• The second parameter passed to main() is an array of pointers to the character strings containing each 
+argument (char *argv[]). 
+• Argv catches actual arguments passed at command prompt to main function
+• Note: The array has a length defined by the number_of_args parameter.
+• If we add char **env an argument to main it will display list of environment variables.
+• Environment variables are used for information about your home directory, terminal type, and so on; 
+you can define additional variables for other purposes. The set of all environment variables that have 
+values is collectively known as the environment.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Standard main() prototypes
+• int main();
+• int main(int argc, char *argv[]);
+• int main(int argc,char*argv[],char*env[]);
+• argc represents number of arguments passed to program when it is executed from command line.
+• argv represents argument vector or argument values.
+• envp represents system information.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Command line arguments – Diagram 
+argv[0]
+100
+10
+
+d
+e
+m
+O
+.
+e
+x
+e
+\0
+10
+11
+12
+13
+14
+15
+16
+17
+18
+argv[1]
+102
+40
+
+A
+B
+C
+D
+\0
+40
+41
+42
+43
+44
+argv[2]
+104
+50
+
+H
+e
+l
+L
+0
+\0
+50
+51
+52
+53
+54
+55
+argv[3]
+106
+60
+
+1
+2
+4
+\0
+60
+61
+62
+63
+argv[4]
+108
+0
+argv
+100
+500
+Demo.exe  ABCD  Hello  1234
+If Demo.exe is executed like -
+argc
+4
+1000
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Pre-processor Directives
+• Preprocessor is small application helps to generate intermediate code.
+• It process all c statements starting with # which is called as preprocessor directives.
+• Preprocessor directives are the commands given preprocessor about processing source code before 
+compilation.
+• These are categorized as 
+o Macro substitution ( #define )
+o File inclusion ( #include )
+o Conditional compilation ( #if, #else, … )
+o Others ( #pragma, #, ## )
+• Examples: #define
+• can be used for defining symbolic constant or macro
+• #define <symbol> <replacable text>
+• #undef
+#if
+#else
+#endif
+#pragma
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Macro substitution
+• #define PI 3.14 
+• #define SQR(x) (x)*(x)
+• #define SWAP(x,y,type) {type temp; temp = x ;x=y; y=temp;}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+File inclusion
+• #include <stdio.h>
+• #include “myheader_file.h”
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Conditional compilation
+• #if
+• #else
+• #elif
+• #endif
+• #ifdef
+• #ifndef
+• Example:
+#define PI 3.14 , 
+#if defined (PI)
+printf("DEFINED");
+#else
+printf("NOT DEFINED");
+#endif
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Other Directives
+• #error
+• #line
+• #pragma
+• Stringizing operator #
+• Token pasting operator ##
+• Example:
+• #define STRDISP(x) {printf("\n %s ",#x);}
+• #define STR_GET_DATA(x) {printf("\n %s ",#x+4);}
+Predefined constants
+• __LINE__
+• __FILE__
+• __TIME__
+• __DATE__
+• INT_MAX
+• CHAR_MAX
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank you

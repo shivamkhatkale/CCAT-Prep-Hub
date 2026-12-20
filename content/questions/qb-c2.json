@@ -1,0 +1,1948 @@
+[
+ {
+  "id": "B-c2-001",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int x = 10, *p = &x;\n*p = *p + 5;\nprintf(\"%d %d\", x, *p);",
+  "expect": "15 15",
+  "options": [
+   "10 15",
+   "15 10",
+   "10 10",
+   "15 15"
+  ],
+  "answer": 3,
+  "why": "`p` holds the address of `x`, so `*p = *p + 5` writes 15 into `x` itself; both `x` and `*p` read the same memory. A careless reader thinks `x` keeps its old value 10 because it was not assigned directly.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-002",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "void swapv(int a, int b){ int t=a; a=b; b=t; }\nvoid swapp(int *a, int *b){ int t=*a; *a=*b; *b=t; }\nint main(){\n  int x=3, y=7;\n  swapv(x, y);\n  printf(\"%d %d \", x, y);\n  swapp(&x, &y);\n  printf(\"%d %d\", x, y);\n  return 0;\n}",
+  "expect": "3 7 7 3",
+  "options": [
+   "7 3 7 3",
+   "3 7 7 3",
+   "3 7 3 7",
+   "7 3 3 7"
+  ],
+  "answer": 1,
+  "why": "C passes by value, so `swapv` swaps only its private copies and `x,y` stay 3 7. `swapp` receives addresses and really swaps them giving 7 3. The tempting wrong answer 7 3 7 3 assumes the first call also swapped.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-003",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {10, 20, 30};\nint *p = a;\nprintf(\"%d \", *p++);\nprintf(\"%d \", *p);\nprintf(\"%d \", (*p)++);\nprintf(\"%d \", *p);\nprintf(\"%d\", a[1]);",
+  "expect": "10 20 20 21 21",
+  "options": [
+   "10 20 20 21 21",
+   "10 20 21 21 21",
+   "10 20 20 20 20",
+   "11 20 20 21 21"
+  ],
+  "answer": 0,
+  "why": "`*p++` yields 10 and then moves p to a[1]. `*p` is 20. `(*p)++` yields the old 20 and bumps the VALUE to 21 (post-increment returns the old value). Mixing up `*p++` (moves pointer) with `(*p)++` (changes value) is the classic trap.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-004",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {5, 8, 7};\nint *p = a;\nprintf(\"%d \", ++*p);\nprintf(\"%d \", *++p);\nprintf(\"%d \", *p++);\nprintf(\"%d\", *p);",
+  "expect": "6 8 8 7",
+  "options": [
+   "6 8 8 7",
+   "6 8 7 7",
+   "5 8 8 7",
+   "6 6 8 7"
+  ],
+  "answer": 0,
+  "why": "`++*p` increments the value a[0] to 6. `*++p` moves first and then reads a[1]=8. `*p++` reads a[1]=8 and then moves to a[2], so the last `*p` is 7. Reading `*p++` as \"move, then read\" would give 7 as the third value.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-005",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {1, 2, 4, 8, 16};\nint *p = a + 1, *q = a + 4;\nprintf(\"%d %d\", (int)(q - p), *q - *p);",
+  "expect": "3 14",
+  "options": [
+   "3 14",
+   "12 14",
+   "3 3",
+   "14 3"
+  ],
+  "answer": 0,
+  "why": "Pointer subtraction counts ELEMENTS, not bytes: (a+4)-(a+1) = 3. `*q - *p` subtracts the values 16 - 2 = 14. Answering 12 treats the difference as bytes (3 x 4); 3 3 mixes up address and value subtraction.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-006",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a = 1;\nint *p = &a;\nint *q = p;\n*p = *p + *q;\nprintf(\"%d%d%d\", *p, a, *q);",
+  "expect": "222",
+  "options": [
+   "111",
+   "211",
+   "221",
+   "222"
+  ],
+  "answer": 3,
+  "why": "`p` and `q` both hold the address of `a`, so `*p = *p + *q` computes 1+1 and stores 2 into `a`. All three expressions now read the same location and print 2,2,2. Careless readers think only `*p` changes.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-007",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "void callbyAddress1(int *x){ x = x + 10; }\nvoid callbyAddress2(int *x){ *x = *x + 10; }\nint main(){\n  int a = 10;\n  printf(\" %d \", a);\n  callbyAddress1(&a); printf(\" %d \", a);\n  callbyAddress2(&a); printf(\" %d \", a);\n  callbyAddress1(&a); printf(\" %d \", a);\n  callbyAddress2(&a); printf(\" %d \", a);\n  return 0;\n}",
+  "expect": "10 10 20 20 30",
+  "options": [
+   "10 20 30 40 50",
+   "10 10 10 10 10",
+   "10 20 20 30 30",
+   "10 10 20 20 30"
+  ],
+  "answer": 3,
+  "why": "`x = x + 10` only moves the function's local copy of the pointer, so `a` is unchanged. `*x = *x + 10` writes through the pointer and adds 10 to `a`. Hence 10 10 20 20 30. The wrong answer 10 20 30 40 50 assumes both functions modify `a`.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-008",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {2, 4, 6, 8};\nint *p = a;\nint s = 0;\ns += *p++;\ns += *p++ * 2;\ns += *++p;\nprintf(\"%d %d\", s, *p);",
+  "expect": "18 8",
+  "options": [
+   "16 8",
+   "18 8",
+   "18 6",
+   "12 8"
+  ],
+  "answer": 1,
+  "why": "Step 1: s=2, p at a[1]. Step 2: `*p++ * 2` = 4*2 = 8, s=10, p at a[2]. Step 3: `*++p` moves to a[3] first and reads 8, so s=18 and `*p` is 8. Treating `*++p` like `*p++` would read 6 instead of 8.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-009",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a[5] = {5, 4, 3, 2, 1};\nint *ptr = (int*)(&a + 3 - 2);\nprintf(\"%d %d\", *(a + 1), *(ptr - 1));",
+  "expect": "4 1",
+  "options": [
+   "4 1",
+   "2 1",
+   "5 4",
+   "1 1"
+  ],
+  "answer": 0,
+  "why": "`&a` has type pointer-to-array-of-5-ints, so `&a+3-2` = `&a+1`, which is the address one whole array (20 bytes) after the start, i.e. just past the array. Casting to `int*` and stepping back one int gives a[4]=1, and `*(a+1)` is 4. The institute key (4 1) is correct.",
+  "level": 3,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-010",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int a = 4, b = 9;\nint *p = &a, *q = &b;\np = q;\n*p = 1;\nprintf(\"%d %d %d\", a, b, *p);",
+  "expect": "4 1 1",
+  "options": [
+   "1 9 1",
+   "1 1 1",
+   "4 9 1",
+   "4 1 1"
+  ],
+  "answer": 3,
+  "why": "`p = q` makes p point to b (it does not copy the value into a). `*p = 1` therefore changes b. So a stays 4, b becomes 1 and `*p` is 1. Confusing `p = q` with `*p = *q` leads to the distractors.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-011",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "char s[] = \"hello\";\nchar *p = s, *q = s + 4;\nwhile (p < q) {\n  char t = *p; *p = *q; *q = t;\n  p++; q--;\n}\nputs(s);",
+  "expect": "olleh",
+  "options": [
+   "hello",
+   "olleh",
+   "oellh",
+   "ohell"
+  ],
+  "answer": 1,
+  "why": "The two pointers swap the end characters and move inwards until they meet, so the string is reversed: hello becomes olleh. Stopping after one swap gives oellh; forgetting that the data changes in place gives hello.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-012",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the output of the program?",
+  "code": "int n = 0;\nint *p = &n;\nif ((*p)++)\n    printf(\"C-DAC\");\nelse if ((*p)--)\n    printf(\"ACTS\");",
+  "expect": "ACTS",
+  "options": [
+   "C-DAC",
+   "C-DAC ACTS",
+   "ACTS",
+   "Error"
+  ],
+  "answer": 2,
+  "why": "Adapted from the official sample. The first test uses the old value 0 (false) and then n becomes 1. The `else if` tests the old value 1 (true) and then decrements, so ACTS is printed. Post-increment tests the value BEFORE the change; answering C-DAC assumes the new value is tested.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "B-c2-013",
+  "section": "B",
+  "topic": "c11",
+  "q": "int x = 5; int *p = &x; Which of the following is NOT the same as the value of x?",
+  "options": [
+   "&*p (the address held in p)",
+   "*p (value at p)",
+   "*&x (value of x)",
+   "p[0] (first element via p)"
+  ],
+  "answer": 0,
+  "why": "`*p`, `*&x` and `p[0]` all read the int stored in x. `&*p` first dereferences and then takes the address again, which cancels out to `p`, i.e. an address and not the value 5.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-014",
+  "section": "B",
+  "topic": "c11",
+  "q": "A local pointer `int *p;` is never initialised and the statement `*p = 10;` is executed. What kind of pointer is p here?",
+  "options": [
+   "A NULL pointer (safe to dereference)",
+   "A dangling pointer to freed heap memory",
+   "A wild pointer (undefined behaviour)",
+   "A pointer that is automatically set to 0"
+  ],
+  "answer": 2,
+  "why": "A local pointer that was never assigned holds an indeterminate (garbage) address - a wild pointer - and writing through it is undefined behaviour. Many learners believe local pointers start as NULL, but only globals/statics are zero-initialised.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-015",
+  "section": "B",
+  "topic": "c11",
+  "q": "On a system with 4-byte int, `int *p` holds the address 2000. What address does `p + 3` hold?",
+  "options": [
+   "2003",
+   "2008",
+   "2024",
+   "2012"
+  ],
+  "answer": 3,
+  "why": "Pointer arithmetic is scaled by the size of the pointed-to type: 2000 + 3 x 4 = 2012. Adding the raw 3 (2003) forgets the scaling.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-016",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "int a = 5, *p = &a, **q = &p;\n**q = 9;\nprintf(\"%d %d\", a, *p);",
+  "expect": "9 9",
+  "options": [
+   "5 9",
+   "9 5",
+   "9 9",
+   "5 5"
+  ],
+  "answer": 2,
+  "why": "`**q` follows two levels: q -> p -> a, so the assignment writes 9 into `a`. Both `a` and `*p` then show 9. Learners who stop at `*q` (which is p, an address) get confused and keep 5.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-017",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "int a = 1, b = 2;\nint *p = &a, **q = &p;\n*q = &b;\n**q += 10;\nprintf(\"%d %d %d\", a, b, *p);",
+  "expect": "1 12 12",
+  "options": [
+   "11 2 11",
+   "1 2 12",
+   "11 12 12",
+   "1 12 12"
+  ],
+  "answer": 3,
+  "why": "`*q = &b` changes what `p` points to (q points to p), so p now points to b. `**q += 10` therefore adds 10 to b: a stays 1, b=12 and `*p` is 12. Thinking the +10 goes to the original target `a` gives 11.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-018",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "void f1(int *pp, int *t){ pp = t; }\nvoid f2(int **pp, int *t){ *pp = t; }\nint main(){\n  int x = 1, y = 2, *p = &x;\n  f1(p, &y);   printf(\"%d \", *p);\n  f2(&p, &y);  printf(\"%d\", *p);\n  return 0;\n}",
+  "expect": "1 2",
+  "options": [
+   "2 2",
+   "1 1",
+   "2 1",
+   "1 2"
+  ],
+  "answer": 3,
+  "why": "`f1` receives a COPY of the pointer so reassigning it has no effect outside. To change the caller's pointer you must pass its address (a double pointer) as `f2` does. So p still points to x after f1 (prints 1) and to y after f2 (prints 2).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-019",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "int x = 3;\nconst int *p = &x;\nx = 8;\nprintf(\"%d\", *p);",
+  "expect": "8",
+  "options": [
+   "3",
+   "8",
+   "Compile-time error",
+   "Undefined behaviour"
+  ],
+  "answer": 1,
+  "why": "`const int *p` only forbids changing the value THROUGH p. The variable x itself is not const, so `x = 8` is legal and p sees the new value 8. Believing the pointee becomes frozen leads to answering 3 or an error.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-020",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "int i = 65;\nchar c = 'B';\nvoid *v = &i;\nprintf(\"%d \", *(int*)v);\nv = &c;\nprintf(\"%c\", *(char*)v);",
+  "expect": "65 B",
+  "options": [
+   "65 66",
+   "A B",
+   "65 65",
+   "65 B"
+  ],
+  "answer": 3,
+  "why": "A `void*` can hold any address but must be cast to the right type before dereferencing. First cast to `int*` gives 65, then re-pointing at c and casting to `char*` gives the character B. Casting back with the wrong type is the usual error.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-021",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "char ch = 'S', *cp = \"sunbeam\";\nint j = 1;\nvoid *vp = NULL;\nvp = &ch; printf(\"%c\", *(char *)vp);\nvp = &j;  printf(\"%d\", *(int *)vp);\nvp = cp;  printf(\"%s\", (char *)vp + 3);",
+  "expect": "S1beam",
+  "options": [
+   "S1beam",
+   "G20beam",
+   "sunbeam",
+   "Sun"
+  ],
+  "answer": 0,
+  "why": "First `*(char*)vp` is S, then `*(int*)vp` is 1, then the string pointer advanced by 3 prints \"beam\" (\"sun\" is skipped). The institute key (S1beam) is correct. The cast binds tighter than `+ 3`, so the offset applies to the char pointer.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-022",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "static char *s[] = {\"PG-DAC\", \"PG-DMC\", \"PG-DBDA\", \"PG-DESD\"};\nchar **ptr[] = {s+3, s+2, s+1, s};\nchar ***p = NULL;\np = ptr;\np++;\n++p;\nprintf(\"%s\", **p + 3);",
+  "expect": "DMC",
+  "options": [
+   "PG-DMC",
+   "PG-DBDA",
+   "PG-DESD",
+   "DMC"
+  ],
+  "answer": 3,
+  "why": "`p` starts at ptr[0] and is advanced twice to ptr[2] = s+1. Then `*p` is s+1, `**p` is s[1] = \"PG-DMC\", and adding 3 skips \"PG-\" so DMC is printed. Forgetting the final +3 gives PG-DMC. The institute key (D = DMC) is correct.",
+  "level": 3,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-023",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "char *names[] = {\"ab\", \"cd\", \"ef\"};\nchar **pp = names;\npp++;\nprintf(\"%s %c\", *pp, **pp);",
+  "expect": "cd c",
+  "options": [
+   "ab a",
+   "cd d",
+   "cd c",
+   "ef e"
+  ],
+  "answer": 2,
+  "why": "`pp` is a pointer to a `char*`. After `pp++` it points to names[1], so `*pp` is the string \"cd\" and `**pp` is its first character c. `cd d` mistakes `**pp` for the last character.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-024",
+  "section": "B",
+  "topic": "c12",
+  "q": "What is the output of the program?",
+  "code": "void swap(int **a, int **b){ int *t = *a; *a = *b; *b = t; }\nint main(){\n  int x = 10, y = 20, *p = &x, *q = &y;\n  swap(&p, &q);\n  printf(\"%d %d %d %d\", *p, *q, x, y);\n  return 0;\n}",
+  "expect": "20 10 10 20",
+  "options": [
+   "10 20 20 10",
+   "20 10 20 10",
+   "20 20 10 10",
+   "20 10 10 20"
+  ],
+  "answer": 3,
+  "why": "`swap` exchanges the POINTERS, not the values: p now points to y and q to x, so `*p`=20 and `*q`=10. The variables x and y themselves are untouched (10 and 20). Mixing up pointer swap and value swap produces 10 20 20 10 or 20 10 20 10.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-025",
+  "section": "B",
+  "topic": "c12",
+  "q": "Which operation on a `void *vp` is NOT allowed in standard C without first casting it?",
+  "options": [
+   "Assigning it to an int * variable",
+   "Comparing it with NULL",
+   "Dereferencing it: *vp",
+   "Passing it to a function that takes void *"
+  ],
+  "answer": 2,
+  "why": "A void pointer has no pointee size, so `*vp` is a constraint violation until it is cast to a concrete type. Assigning void* to int* is allowed implicitly in C (not in C++), and comparing/passing is fine.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-026",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {3, 6, 9, 12};\nprintf(\"%d %d %d\", (int)sizeof(a), (int)(sizeof(a)/sizeof(a[0])), (int)sizeof(a[0]));",
+  "expect": "16 4 4",
+  "options": [
+   "4 4 4",
+   "16 16 4",
+   "16 4 4",
+   "4 16 4"
+  ],
+  "answer": 2,
+  "why": "`sizeof(a)` is the whole array: 4 elements x 4 bytes = 16. Dividing by `sizeof(a[0])` (4) gives the element count 4. Answering 4 for the first value confuses sizeof with the element count.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-027",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "void f(int a[]) { printf(\"%d \", (int)sizeof(a)); }\nint main(){\n  int a[10];\n  printf(\"%d \", (int)sizeof(a));\n  f(a);\n  return 0;\n}",
+  "expect": "40 8",
+  "options": [
+   "40 40",
+   "40 8",
+   "10 10",
+   "40 4"
+  ],
+  "answer": 1,
+  "why": "In `main`, `a` is a real array: 10 x 4 = 40 bytes. When passed to a function the array decays to a pointer, so `sizeof(a)` inside `f` is the pointer size, 8 bytes on a 64-bit system. Many students expect 40 again.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-028",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {10, 20, 30, 40};\nprintf(\"%d %d %d %d\", a[2], *(a + 2), 2[a], *a + 2);",
+  "expect": "30 30 30 12",
+  "options": [
+   "30 30 30 30",
+   "30 30 40 12",
+   "20 30 30 12",
+   "30 30 30 12"
+  ],
+  "answer": 3,
+  "why": "`a[2]`, `*(a+2)` and `2[a]` are the same element (30) because `a[i]` is defined as `*(a+i)`. `*a + 2` adds 2 to the VALUE of the first element: 10+2 = 12. Missing the precedence of `*` over `+` gives 30.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-029",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[5] = {5, 1, 15, 20, 25};\nint i, j, m;\ni = ++a[1];\nj = a[1]++;\nm = a[i++];\nprintf(\"%d, %d, %d\", i, j, m);",
+  "expect": "3, 2, 15",
+  "options": [
+   "2, 3, 20",
+   "2, 1, 15",
+   "3, 3, 20",
+   "3, 2, 15"
+  ],
+  "answer": 3,
+  "why": "`++a[1]` makes a[1]=2 and i=2. `a[1]++` gives j=2 and a[1] becomes 3. `m = a[i++]` reads a[2]=15 and then i becomes 3. The institute key (3,2,15) is correct.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-030",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {1, 2, 3, 4, 5};\nint *p = a + 4;\nint s = 0;\nwhile (p >= a) { s = s * 10 + *p; p--; }\nprintf(\"%d\", s);",
+  "expect": "54321",
+  "options": [
+   "54321",
+   "12345",
+   "5432",
+   "543210"
+  ],
+  "answer": 0,
+  "why": "The pointer starts at the last element and walks back to a[0], so digits are appended in the order 5,4,3,2,1 giving 54321. Reading the loop as a forward traversal gives 12345.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-031",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[3] = {1, 2, 3};\nprintf(\"%d \", (int)((char*)(a + 1) - (char*)a));\nprintf(\"%d \", (int)((char*)(&a + 1) - (char*)&a));\nprintf(\"%d\", *(int*)((char*)a + 4));",
+  "expect": "4 12 2",
+  "options": [
+   "4 4 2",
+   "12 12 1",
+   "4 12 2",
+   "1 12 2"
+  ],
+  "answer": 2,
+  "why": "`a+1` moves one int (4 bytes). `&a+1` moves one WHOLE array (3 ints = 12 bytes). `(char*)a + 4` is four bytes from the start, i.e. the second int, 2. Treating `&a+1` like `a+1` gives 4 4 2.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-032",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {10, 20, 30, 40, 50};\nint *p = a + 1;\nprintf(\"%d %d %d\", p[-1], p[2], *(p + 3) - *(p - 1));",
+  "expect": "10 40 40",
+  "options": [
+   "20 50 30",
+   "10 30 40",
+   "10 40 30",
+   "10 40 40"
+  ],
+  "answer": 3,
+  "why": "Negative subscripts are legal when the pointer is inside the array: p[-1]=a[0]=10, p[2]=a[3]=40, and *(p+3)=a[4]=50 minus *(p-1)=a[0]=10 gives 40. The wrong options use a as the base instead of p.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-033",
+  "section": "B",
+  "topic": "c13",
+  "q": "What is the output of the program?",
+  "code": "int a[3] = {1, 2, 3};\nint print_size(int a[]){\n  printf(\"%d,%d\", (int)sizeof(a), (int)sizeof(a[3]));\n  return 0;\n}\nint main(){\n  printf(\"%d,%d,\", (int)sizeof(a), (int)sizeof(a[-1]));\n  print_size(a);\n  return 0;\n}",
+  "expect": "12,4,8,4",
+  "options": [
+   "12,4,8,4",
+   "12,4,12,4",
+   "12,4,4,4",
+   "12,2,12,8"
+  ],
+  "answer": 0,
+  "why": "The institute key says 4 for the pointer size (32-bit assumption). On the 64-bit system assumed in this course the decayed parameter `a` is a pointer of 8 bytes. `sizeof` does not evaluate its operand so `a[-1]` and `a[3]` are both just int (4).",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-034",
+  "section": "B",
+  "topic": "c13",
+  "q": "Which declaration creates an array of 10 ints whose elements are all 0 when declared inside a function?",
+  "options": [
+   "int a[10] = {0};",
+   "int a[10];",
+   "int a[10] = {1};",
+   "int a[10] = {1, 2};"
+  ],
+  "answer": 0,
+  "why": "`int a[10] = {0};` sets the first element explicitly and the rest implicitly to 0. A plain local `int a[10];` holds garbage. `int a[] = 10;` is invalid. Remember that only static/global arrays are zeroed automatically.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-035",
+  "section": "B",
+  "topic": "c13",
+  "q": "In C, what does the expression `a[i]` mean for an array or pointer `a` and integer `i`?",
+  "options": [
+   "Dereference a, then add i: *a + i",
+   "Add i to a, then dereference: *(a + i)",
+   "Address of a plus i: &a + i",
+   "a plus the value at i: a + *i"
+  ],
+  "answer": 1,
+  "why": "The subscript operator is defined as `*(a + i)`: move i elements from the base address, then dereference. That is why `i[a]` also works. `*a + i` is the first element plus i - a precedence slip.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-036",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[] = \"CDAC\";\nprintf(\"%d %d\", (int)strlen(s), (int)sizeof(s));",
+  "expect": "4 5",
+  "options": [
+   "4 4",
+   "5 5",
+   "4 5",
+   "5 4"
+  ],
+  "answer": 2,
+  "why": "`strlen` counts characters before the null terminator: 4. `sizeof` counts the bytes of the array including the hidden `\\0`: 5. Forgetting the terminator is the classic trap.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-037",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[10] = \"Hi\";\nprintf(\"%d %d\", (int)strlen(s), (int)sizeof(s));",
+  "expect": "2 10",
+  "options": [
+   "2 3",
+   "2 10",
+   "10 10",
+   "2 2"
+  ],
+  "answer": 1,
+  "why": "`strlen` stops at the first `\\0` so it returns 2, while `sizeof` reports the declared size of the buffer, 10. Students who think sizeof tells the string length answer 2 3 or 2 2.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-038",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[] = \"abc\\0def\";\nprintf(\"%d %d \", (int)strlen(s), (int)sizeof(s));\nprintf(\"%s\", s + 4);",
+  "expect": "3 8 def",
+  "options": [
+   "7 8 abcdef",
+   "3 7 def",
+   "3 8 def",
+   "3 8 abc"
+  ],
+  "answer": 2,
+  "why": "`strlen` stops at the embedded `\\0` giving 3, but the array holds a-b-c-\\0-d-e-f-\\0 = 8 bytes. `s+4` skips past the first terminator and prints \"def\". Counting up to the real end for strlen gives 7.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-039",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[] = {'a','b','c','\\0','d'};\nprintf(\"%s %d\", s, (int)sizeof(s));",
+  "expect": "abc 5",
+  "options": [
+   "abcd 5",
+   "abc 4",
+   "abc 3",
+   "abc 5"
+  ],
+  "answer": 3,
+  "why": "`%s` prints until the first null character, so only \"abc\". The array has 5 elements (a,b,c,\\0,d), so sizeof is 5. Students often print all characters including d.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-040",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char a[] = \"hello\";\nchar *p = a;\nprintf(\"%d %d\", (int)strlen(p + 2), (int)sizeof(p));",
+  "expect": "3 8",
+  "options": [
+   "5 5",
+   "3 6",
+   "3 5",
+   "3 8"
+  ],
+  "answer": 3,
+  "why": "`p+2` points to \"llo\" which has length 3. `sizeof(p)` is the size of the POINTER (8 bytes on 64-bit), not of the string it points to. A common error is answering the array size 6.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-041",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[20] = \"abc\";\nstrcat(s, \"de\");\nstrcpy(s + 1, \"XY\");\nprintf(\"%s %d\", s, (int)strlen(s));",
+  "expect": "aXY 3",
+  "options": [
+   "abcde 5",
+   "aXY 3",
+   "aXYde 5",
+   "XY 2"
+  ],
+  "answer": 1,
+  "why": "After `strcat` the string is \"abcde\". `strcpy(s+1,\"XY\")` copies XY and its null terminator over the position starting at index 1, so the string becomes \"aXY\" with the old tail cut off. The length is 3. Expecting \"aXYde\" forgets that strcpy copies the terminator.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-042",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char a[] = \"abc\", b[] = \"abd\";\nprintf(\"%d %d %d\", strcmp(a, b) < 0, strcmp(a, a), a == b);",
+  "expect": "1 0 0",
+  "options": [
+   "0 1 0",
+   "1 0 1",
+   "1 0 0",
+   "1 1 0"
+  ],
+  "answer": 2,
+  "why": "`strcmp(a,b)` is negative because 'c' < 'd', so the comparison is 1. `strcmp(a,a)` is 0 for equal strings. `a == b` compares ADDRESSES of two different arrays, so it is 0. Comparing strings with `==` is the usual bug.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-043",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char *s = \"PrecatQuiz\";\nprintf(\"%s %c %c\", s + 5, *(s + 6), 6[s]);",
+  "expect": "tQuiz Q Q",
+  "options": [
+   "Quiz Q Q",
+   "tQuiz Q Q",
+   "tQuiz t Q",
+   "PrecatQuiz Q Q"
+  ],
+  "answer": 1,
+  "why": "`s+5` starts at index 5 which is 't' (P-r-e-c-a-t), so \"tQuiz\" prints. `*(s+6)` and `6[s]` are both s[6] = 'Q'. The institute twister had this idea; the key tQuiz is right.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-044",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[] = \"a,b\";\nfor (int i = 0; s[i]; i++)\n    if (s[i] == ',') s[i] = 'x';\nprintf(\"[%s]\", s);",
+  "expect": "[axb]",
+  "options": [
+   "[axb]",
+   "[a,b]",
+   "[a]",
+   "[ab]"
+  ],
+  "answer": 0,
+  "why": "The loop runs until the null character (value 0 ends the loop). Each comma is replaced by x in place, so the string is \"axb\". Strings declared as arrays are modifiable; the same loop on a string literal pointer would be undefined.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-045",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[] = \"ab12cd\";\nint d = 0, a = 0;\nfor (char *p = s; *p; p++) {\n    if (*p >= '0' && *p <= '9') d += *p - '0';\n    else a++;\n}\nprintf(\"%d %d\", d, a);",
+  "expect": "3 4",
+  "options": [
+   "12 4",
+   "3 4",
+   "3 6",
+   "48 4"
+  ],
+  "answer": 1,
+  "why": "Digit characters are converted to numbers with `*p - '0'`, so '1'+'2' contributes 1+2 = 3 (not the ASCII codes 49+50). The four letters a,b,c,d are counted in `a`. Forgetting the `- '0'` gives 99 or 12.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-046",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char s[] = \"abc\";\nchar t[] = \"abc\";\nchar *p = \"abc\";\nprintf(\"%d %d %d\", s == t, strcmp(s, t) == 0, (int)sizeof(*p));",
+  "expect": "0 1 1",
+  "options": [
+   "1 1 1",
+   "0 0 1",
+   "0 1 1",
+   "0 1 4"
+  ],
+  "answer": 2,
+  "why": "`s == t` compares two different array addresses (0), `strcmp == 0` compares contents (1), and `*p` is a single `char` whose size is 1. Treating `*p` as the whole string gives 4.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-047",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the program?",
+  "code": "char buf[6];\nstrncpy(buf, \"ABCDEFGH\", 5);\nbuf[5] = '\\0';\nprintf(\"%s %d\", buf, (int)strlen(buf));",
+  "expect": "ABCDE 5",
+  "options": [
+   "ABCDE 5",
+   "ABCDEFGH 8",
+   "ABCDE 6",
+   "ABCDEF 6"
+  ],
+  "answer": 0,
+  "why": "`strncpy` copies at most 5 characters and does NOT add a terminator when the source is longer, so the explicit `buf[5] = 0` is what makes it a valid string. Result ABCDE of length 5. Without that line the output would be undefined.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-048",
+  "section": "B",
+  "topic": "c14",
+  "q": "A program must store the string \"INDIA\" in a char array. What is the minimum array size?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "why": "\"INDIA\" has 5 visible characters plus the terminating null character, so the array needs at least 6 bytes. Choosing 5 leaves no room for `\\0`, causing the typical buffer-overflow bug.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-049",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[2][3] = {{1,2,3},{4,5,6}};\nprintf(\"%d %d %d\", a[0][2], a[1][0], a[1][2]);",
+  "expect": "3 4 6",
+  "options": [
+   "2 3 5",
+   "3 4 5",
+   "3 4 6",
+   "3 3 6"
+  ],
+  "answer": 2,
+  "why": "Indices start from 0: a[0][2] is the last item of row 0 (3), a[1][0] is the first of row 1 (4) and a[1][2] is 6. Using 1-based indices gives the shifted values.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-050",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[3][4];\nprintf(\"%d %d %d\", (int)sizeof(a), (int)sizeof(a[0]), (int)sizeof(a[0][0]));",
+  "expect": "48 16 4",
+  "options": [
+   "48 16 4",
+   "12 4 1",
+   "48 4 4",
+   "48 12 4"
+  ],
+  "answer": 0,
+  "why": "The whole array has 12 ints = 48 bytes, one row has 4 ints = 16 bytes and one element is 4 bytes. Mixing up rows and columns gives 12 for a row.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-051",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[2][3] = {1,2,3,4,5,6};\nint *p = &a[0][0];\nprintf(\"%d %d %d\", *(p + 3), a[1][0], *(*(a + 1) + 1));",
+  "expect": "4 4 5",
+  "options": [
+   "3 4 5",
+   "4 4 5",
+   "4 3 5",
+   "4 4 6"
+  ],
+  "answer": 1,
+  "why": "The 2-D array is a flat row-major block {1,2,3,4,5,6}. `*(p+3)` is the fourth element = 4, equal to a[1][0]. `*(*(a+1)+1)` is a[1][1] = 5. Mistaking rows for columns gives 3.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-052",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[3][3] = {{1,2,3},{4,5,6},{7,8,9}};\nint s = 0;\nfor (int i = 0; i < 3; i++) s += a[i][i] + a[i][2 - i];\nprintf(\"%d\", s);",
+  "expect": "30",
+  "options": [
+   "15",
+   "30",
+   "25",
+   "45"
+  ],
+  "answer": 1,
+  "why": "The main diagonal (1+5+9 = 15) and the anti-diagonal (3+5+7 = 15) are both added, and the centre 5 is counted twice: total 30. Using only one diagonal gives 15.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-053",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[2][2] = {{1,2},{3,4}};\nint t[2][2];\nfor (int i = 0; i < 2; i++)\n  for (int j = 0; j < 2; j++)\n    t[j][i] = a[i][j];\nprintf(\"%d%d%d%d\", t[0][0], t[0][1], t[1][0], t[1][1]);",
+  "expect": "1324",
+  "options": [
+   "1234",
+   "1243",
+   "1324",
+   "4321"
+  ],
+  "answer": 2,
+  "why": "The loop copies a[i][j] into t[j][i], i.e. transposes the matrix: t = {{1,3},{2,4}}, printed row by row as 1324. Printing 1234 means the transpose was not noticed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-054",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[2][3] = {{1,2,3},{4,5,6}};\nint (*p)[3] = a;\np++;\nprintf(\"%d %d %d\", (*p)[0], p[0][2], (int)sizeof(*p));",
+  "expect": "4 6 12",
+  "options": [
+   "2 3 12",
+   "4 6 4",
+   "4 5 12",
+   "4 6 12"
+  ],
+  "answer": 3,
+  "why": "`int (*p)[3]` is a pointer to a ROW of 3 ints, so `p++` jumps a whole row to {4,5,6}. `(*p)[0]` is 4, `p[0][2]` is 6 and `sizeof(*p)` is the row size, 12 bytes. Treating p as an int pointer would move only one element.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-055",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[3][3] = {{1,2,3},{4,5,6},{7,8,9}};\nprintf(\"%d %d %d\", *(a[1] + 2), *(*a + 4), **(a + 2));",
+  "expect": "6 5 7",
+  "options": [
+   "5 6 8",
+   "6 5 9",
+   "6 5 7",
+   "6 6 7"
+  ],
+  "answer": 2,
+  "why": "`a[1]+2` points to a[1][2] = 6. `*a + 4` is the 5th element of the flat block (a[1][1]) = 5. `**(a+2)` is the first element of row 2 = 7. Row-major layout is the key.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-056",
+  "section": "B",
+  "topic": "c15",
+  "q": "What is the output of the program?",
+  "code": "int a[2][2] = {{1,2},{3,4}};\nint *p = (int*)a;\nint s = 0;\nfor (int i = 0; i < 4; i++) s += *p++ * (i + 1);\nprintf(\"%d\", s);",
+  "expect": "30",
+  "options": [
+   "10",
+   "30",
+   "24",
+   "20"
+  ],
+  "answer": 1,
+  "why": "Weights 1..4 multiply the elements in memory order 1,2,3,4: 1x1 + 2x2 + 3x3 + 4x4 = 30. Adding the elements without the weights gives 10.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-057",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "char *c[] = {\"PG-DAC\", \"PG-DESD\", \"PG-DMC\", \"PreCAT\", \"PG-DBDA\"};\nchar *t = c[3];\nc[3] = c[4];\nc[4] = t;\nfor (int i = 3; i < 5; i++) printf(\"%s,\", c[i]);",
+  "expect": "PG-DBDA,PreCAT,",
+  "options": [
+   "PreCAT,PG-DBDA,",
+   "PG-DMC,PG-DBDA,",
+   "PG-DBDA,PreCAT,",
+   "PG-DBDA,PG-DBDA,"
+  ],
+  "answer": 2,
+  "why": "Swapping array-of-pointer elements swaps only the pointers, so positions 3 and 4 hold PG-DBDA and PreCAT. Printing before the swap would give PreCAT,PG-DBDA. The institute question printed all five and its key (C) is also correct.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-058",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {1, 2, 3};\nint (*p)[3] = &a;\nint *q = a;\nprintf(\"%d %d %d %d\", (*p)[1], p[0][2], *(q + 1), (int)sizeof(*p));",
+  "expect": "2 3 2 12",
+  "options": [
+   "2 3 2 12",
+   "2 3 2 4",
+   "1 3 2 12",
+   "2 3 3 12"
+  ],
+  "answer": 0,
+  "why": "`p` points to the whole array, so `(*p)[1]` = a[1] = 2 and `p[0][2]` = 3. `*(q+1)` is also 2. `sizeof(*p)` is the array size 12, not the size of an int. Mixing pointer-to-array and pointer-to-element is the trap.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-059",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {10, 20, 30};\nint *p[3] = {a, a + 1, a + 2};\nprintf(\"%d %d %d\", *p[0], *p[1] + 1, **(p + 2));",
+  "expect": "10 21 30",
+  "options": [
+   "10 20 30",
+   "10 21 31",
+   "11 21 30",
+   "10 21 30"
+  ],
+  "answer": 3,
+  "why": "`p` is an array of three int pointers. `*p[1] + 1` dereferences first (20) and then adds 1 = 21. `**(p+2)` first selects p[2], then dereferences it = 30. Reading `*p[1] + 1` as `*(p[1]+1)` would give 30.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-060",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int x = 1, y = 2, z = 3;\nint *p[3] = {&x, &y, &z};\nfor (int i = 0; i < 3; i++) *p[i] *= 10;\nprintf(\"%d %d %d\", x, y, z);",
+  "expect": "10 20 30",
+  "options": [
+   "10 20 30",
+   "1 2 3",
+   "10 2 3",
+   "11 12 13"
+  ],
+  "answer": 0,
+  "why": "Each `p[i]` holds the address of a variable and `*p[i] *= 10` writes through it, so the original variables change. Only copying the pointers (not the values) is wrongly assumed in the distractor 1 2 3.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-061",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "char *s[] = {\"red\", \"green\", \"blue\"};\nprintf(\"%c %c %s\", s[1][0], *(s[2] + 2), *(s + 2) + 1);",
+  "expect": "g u lue",
+  "options": [
+   "g e lue",
+   "g u lue",
+   "r u lue",
+   "g n blue"
+  ],
+  "answer": 1,
+  "why": "`s[1][0]` is the first letter of \"green\" = g. `*(s[2]+2)` is index 2 of \"blue\" = u. `*(s+2)+1` is \"blue\" from index 1 = \"lue\".",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-062",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "char *s[] = {\"AB\", \"CD\", \"EF\"};\nchar **p = s;\nprintf(\"%c\", *p[1]);\nprintf(\"%c\", (*p)[1]);\nprintf(\"%c\", *(*(p + 2) + 1));\nprintf(\"%c\", **p++);\nprintf(\"%c\", **p);",
+  "expect": "CBFAC",
+  "options": [
+   "CBFAC",
+   "CBFAB",
+   "ACFAC",
+   "CBEAC"
+  ],
+  "answer": 0,
+  "why": "`*p[1]` is s[1][0] = C; `(*p)[1]` is s[0][1] = B; `*(*(p+2)+1)` is s[2][1] = F. `**p++` reads A and then moves p to s[1], so the last `**p` is C. The precedence of `[]` over `*` matters for the first one.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-063",
+  "section": "B",
+  "topic": "c16",
+  "q": "The loop below mimics the institute twister that was run as \"./cmdline.out PG-DBDA PG-DESD PG-DMC PG-DAC\". What is the output?",
+  "code": "int main(){\n  char *argv[] = {\"./cmdline.out\", \"PG-DBDA\", \"PG-DESD\", \"PG-DMC\", \"PG-DAC\", NULL};\n  int argc = 5, i = 0, len = argc;\n  while (argv[i]) {\n    printf(\"%c\", argv[i++][argc - len]);\n  }\n  return 0;\n}",
+  "expect": ".PPPP",
+  "options": [
+   "DSCC",
+   "PPPPP",
+   ".PPPP",
+   ".DDDD"
+  ],
+  "answer": 2,
+  "why": "`argc - len` is 0, so the loop prints the FIRST character of every argument: \".\" from \"./cmdline.out\" and P from each PG-... name. The institute key (.PPPP) is correct; the options with D, S, C would come from a column index of 1, 2, 3 instead of 0.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-064",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int main(int argc, char *argv[]) {\n  printf(\"%d \", argc);\n  printf(\"%d\", argv[argc] == NULL);\n  return 0;\n}",
+  "expect": "1 1",
+  "options": [
+   "1 1",
+   "0 1",
+   "1 0",
+   "2 1"
+  ],
+  "answer": 0,
+  "why": "With no command-line arguments `argc` is 1 (the program name counts), and the C standard guarantees `argv[argc]` is a NULL pointer, so the comparison prints 1. Many learners think argc starts at 0.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-065",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int main(int argc, char *argv[]) {\n  printf(\"%s %c\", argv[0] ? \"has-name\" : \"none\", argc > 1 ? 'Y' : 'N');\n  return 0;\n}",
+  "expect": "has-name N",
+  "options": [
+   "none N",
+   "has-name Y",
+   "none Y",
+   "has-name N"
+  ],
+  "answer": 3,
+  "why": "`argv[0]` holds the program name on hosted systems, so it is non-null (\"has-name\"). No extra arguments are given, so `argc > 1` is false and N prints.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-066",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int a[2][3] = {{1,2,3},{4,5,6}};\nint (*p)[3] = a;\nint *q = a[0];\nprintf(\"%d %d %d\", (int)sizeof(p), (int)sizeof(*p), (int)(sizeof(a) / sizeof(*a)));\nprintf(\" %d\", *(q + 4));",
+  "expect": "8 12 2 5",
+  "options": [
+   "12 12 2 5",
+   "8 4 6 5",
+   "8 12 3 4",
+   "8 12 2 5"
+  ],
+  "answer": 3,
+  "why": "`p` is a pointer (8 bytes); `*p` is a row of 3 ints (12 bytes); the array has `sizeof(a)/sizeof(*a)` = 24/12 = 2 rows. `*(q+4)` walks the flat memory to the 5th element = 5.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-067",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the output of the program?",
+  "code": "int a[] = {1, 2, 3, 4};\nint *p[] = {a, a + 1, a + 2, a + 3};\nint **pp = p;\npp++;\n*pp += 1;\nprintf(\"%d %d %d\", **pp, *p[1], a[1]);",
+  "expect": "3 3 2",
+  "options": [
+   "3 3 2",
+   "2 2 3",
+   "3 3 3",
+   "2 3 2"
+  ],
+  "answer": 0,
+  "why": "`pp` moves to p[1]. `*pp += 1` advances the POINTER p[1] from a+1 to a+2 (it does not change any array value), so `**pp` and `*p[1]` read a[2] = 3 and a[1] remains 2. Thinking the array value was incremented gives 3 3 3.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-068",
+  "section": "B",
+  "topic": "c16",
+  "q": "What is the difference between `int *p[5]` and `int (*p)[5]`?",
+  "options": [
+   "Both are the same",
+   "First is a pointer to an array; second is an array of pointers",
+   "First is a pointer to 5 ints stored on the heap; second is invalid",
+   "First is an array of 5 int pointers; second is a pointer to an array of 5 ints"
+  ],
+  "answer": 3,
+  "why": "`[]` binds tighter than `*`, so `int *p[5]` is an array of five `int*`. The parentheses in `int (*p)[5]` force p to be a single pointer, pointing to an array of five ints. This is a favourite CCAT definition.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-069",
+  "section": "B",
+  "topic": "c16",
+  "q": "In `int main(int argc, char *argv[])`, what is `argv[1]` when the program is run as `./a.out hello`?",
+  "options": [
+   "The string \"hello\"",
+   "The string \"./a.out\"",
+   "The character h",
+   "NULL"
+  ],
+  "answer": 0,
+  "why": "`argv[0]` is the program name and `argv[1]` is the first user argument, \"hello\". Choosing the program name is the usual off-by-one.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-070",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *p = (int*)malloc(3 * sizeof(int));\nfor (int i = 0; i < 3; i++) p[i] = (i + 1) * 5;\nprintf(\"%d %d\", p[0] + p[2], *(p + 1));\nfree(p);",
+  "expect": "20 10",
+  "options": [
+   "15 10",
+   "20 5",
+   "20 10",
+   "10 10"
+  ],
+  "answer": 2,
+  "why": "`p[0] + p[2]` is 5+15 = 20 and `*(p+1)` is p[1] = 10. Heap memory is used like an array through the pointer. Taking `p[2]` as 10 (one-based thinking) gives 15.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-071",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *a = (int*)calloc(4, sizeof(int));\nint *b = (int*)malloc(2 * sizeof(int));\nb[0] = 3; b[1] = 4;\nprintf(\"%d %d %d\", a[0] + a[3], b[0] * b[1], (int)(4 * sizeof(int)));\nfree(a); free(b);",
+  "expect": "0 12 16",
+  "options": [
+   "4 12 16",
+   "0 7 16",
+   "garbage 12 4",
+   "0 12 16"
+  ],
+  "answer": 3,
+  "why": "`calloc` zero-fills its memory, so a[0]+a[3] is a guaranteed 0 (malloc memory would be indeterminate). b[0]*b[1] = 12 and 4 ints are 16 bytes. Believing calloc leaves garbage is the typical mistake.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-072",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *p = (int*)malloc(2 * sizeof(int));\np[0] = 7; p[1] = 9;\np = (int*)realloc(p, 4 * sizeof(int));\np[2] = 11; p[3] = 13;\nprintf(\"%d %d %d\", p[0], p[1], p[2] + p[3]);\nfree(p);",
+  "expect": "7 9 24",
+  "options": [
+   "0 0 24",
+   "7 9 11",
+   "7 9 24",
+   "7 9 13"
+  ],
+  "answer": 2,
+  "why": "`realloc` preserves the old contents when growing, so p[0], p[1] are still 7 and 9; the new elements are assigned afterwards, giving 11+13 = 24. Thinking realloc clears the block is wrong.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-073",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *p = (int*)malloc(sizeof(int));\n*p = 4;\nint *q = p;\n*q = *q + 1;\nprintf(\"%d %d\", *p, *q);\nfree(p);",
+  "expect": "5 5",
+  "options": [
+   "4 5",
+   "5 4",
+   "4 4",
+   "5 5"
+  ],
+  "answer": 3,
+  "why": "`q = p` copies the ADDRESS, so both pointers refer to the same heap int. Changing it through q also changes what p sees. This is aliasing, not copying.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-074",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int main(){\n  int *a = (int*)malloc(sizeof(int));\n  int *b = a;\n  *a = 3;\n  free(b);\n  a = NULL;\n  printf(\"%d\", a == NULL);\n  return 0;\n}",
+  "expect": "1",
+  "options": [
+   "0",
+   "3",
+   "1",
+   "Undefined behaviour"
+  ],
+  "answer": 2,
+  "why": "`b` and `a` shared one block, which is freed once through `b` (no double free). Setting `a = NULL` afterwards is the safe practice, so the comparison is 1. The danger would only appear if either pointer were dereferenced after the free.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-075",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "char *p = (char*)malloc(6);\nstrcpy(p, \"abc\");\nchar *q = (char*)malloc(strlen(p) + 1);\nstrcpy(q, p);\nq[0] = 'X';\nprintf(\"%s %s %d\", p, q, (int)strlen(q));\nfree(p); free(q);",
+  "expect": "abc Xbc 3",
+  "options": [
+   "Xbc Xbc 3",
+   "abc Xbc 3",
+   "abc Xbc 4",
+   "abc abc 3"
+  ],
+  "answer": 1,
+  "why": "`q` is a separate allocation with a copy of the text (strlen+1 leaves room for the terminator), so modifying q does not change p. The length is 3. Answering 4 counts the null terminator in the length.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-076",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *make(int n){\n  int *a = (int*)malloc(n * sizeof(int));\n  for (int i = 0; i < n; i++) a[i] = i * i;\n  return a;\n}\nint main(){\n  int *p = make(5);\n  int s = 0;\n  for (int i = 0; i < 5; i++) s += p[i];\n  printf(\"%d\", s);\n  free(p);\n  return 0;\n}",
+  "expect": "30",
+  "options": [
+   "30",
+   "10",
+   "55",
+   "16"
+  ],
+  "answer": 0,
+  "why": "Heap memory survives after the function returns (unlike a local array), so the pointer is valid in main. The squares 0,1,4,9,16 sum to 30. 55 is the sum of 1..10 and 10 is the sum of the indices.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-077",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "void grow(int *p){ p = (int*)malloc(sizeof(int)); *p = 99; }\nvoid grow2(int **p){ *p = (int*)malloc(sizeof(int)); **p = 99; }\nint main(){\n  int x = 5;\n  int *a = &x;\n  grow(a);\n  printf(\"%d \", *a);\n  grow2(&a);\n  printf(\"%d\", *a);\n  return 0;\n}",
+  "expect": "5 99",
+  "options": [
+   "99 99",
+   "5 99",
+   "5 5",
+   "99 5"
+  ],
+  "answer": 1,
+  "why": "`grow` changes only its local copy of the pointer (and leaks the block), so `*a` is still x = 5. `grow2` receives the address of the pointer and really makes `a` point at the new block holding 99. (The two blocks are deliberately not freed in this tiny demo.)",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-078",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *p = (int*)malloc(3 * sizeof(int));\nint *q = p;\np[0] = 1; p[1] = 2; p[2] = 3;\nq++;\nprintf(\"%d %d\", *q, q[1]);\nfree(p);",
+  "expect": "2 3",
+  "options": [
+   "2 3",
+   "1 2",
+   "2 2",
+   "3 3"
+  ],
+  "answer": 0,
+  "why": "`q` is advanced by one int so it now points at p[1]: `*q` = 2 and `q[1]` = p[2] = 3. The block must be freed through the ORIGINAL pointer p (free(q) would be invalid).",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-079",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the output of the program?",
+  "code": "int *p = (int*)malloc(sizeof(int) * 3);\nprintf(\"%d %d\", p != NULL, (int)(sizeof(int) * 3));\nfree(p);",
+  "expect": "1 12",
+  "options": [
+   "0 12",
+   "1 12",
+   "1 3",
+   "1 8"
+  ],
+  "answer": 1,
+  "why": "On a normal system a 12-byte allocation succeeds so `p != NULL` is 1; 3 x 4 bytes = 12. Printing sizeof(p) (8) or the element count 3 would be careless.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-080",
+  "section": "B",
+  "topic": "c17",
+  "q": "Which function allocates memory AND initialises every byte to zero?",
+  "options": [
+   "malloc()",
+   "calloc()",
+   "realloc()",
+   "alloca()"
+  ],
+  "answer": 1,
+  "why": "`calloc(n, size)` allocates n*size bytes and zero-fills them. `malloc` leaves the contents indeterminate and `realloc` only preserves old data.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-081",
+  "section": "B",
+  "topic": "c17",
+  "q": "A pointer still holds the address of a heap block after `free()` was called on it. What is such a pointer called?",
+  "options": [
+   "A wild pointer",
+   "A dangling pointer",
+   "A NULL pointer",
+   "A void pointer"
+  ],
+  "answer": 1,
+  "why": "After `free`, the pointer value is unchanged but the memory is no longer valid, so it is a dangling pointer; dereferencing it is undefined behaviour. A wild pointer was never initialised. Setting it to NULL after free is the safe habit.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-082",
+  "section": "B",
+  "topic": "c17",
+  "q": "Which situation causes a memory leak?",
+  "options": [
+   "free(p); p = NULL;",
+   "int *p = malloc(10); free(p);",
+   "p = malloc(10); p = malloc(20); with no free() on the first block",
+   "Calling free(NULL)"
+  ],
+  "answer": 2,
+  "why": "Overwriting the only pointer to a heap block loses the last reference, so the first 10 bytes can never be freed - a leak. Freeing and then NULLing is the cure; `free(NULL)` is guaranteed to do nothing.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-083",
+  "section": "B",
+  "topic": "c17",
+  "q": "What happens when `free(p)` is called twice on the same non-NULL pointer `p`?",
+  "options": [
+   "The second call is silently ignored",
+   "Undefined behaviour (double free)",
+   "The program prints a compile-time error",
+   "The memory is freed only once, safely"
+  ],
+  "answer": 1,
+  "why": "A double free corrupts the allocator's bookkeeping and is undefined behaviour. Only `free(NULL)` is safe to repeat, which is why `p = NULL;` after `free(p);` is recommended.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-084",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct S { char c; int i; };\nprintf(\"%d\", (int)sizeof(struct S));",
+  "expect": "8",
+  "options": [
+   "5",
+   "8",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "why": "`char` is followed by 3 padding bytes so that the `int` starts at an address divisible by 4: 1+3+4 = 8. Adding the member sizes (5) ignores padding.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-085",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct A { char a; char b; int c; };\nstruct B { char a; int c; char b; };\nprintf(\"%d %d\", (int)sizeof(struct A), (int)sizeof(struct B));",
+  "expect": "8 12",
+  "options": [
+   "6 6",
+   "8 8",
+   "8 12",
+   "6 12"
+  ],
+  "answer": 2,
+  "why": "In A the two chars share the first 4-byte slot (a,b + 2 padding) followed by c: 8 bytes. In B a char, 3 padding bytes, an int and then a char padded to a multiple of 4 gives 12. The ORDER of members changes the total size.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-086",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct P { int x; int y; };\nstruct P a = {1, 2};\nstruct P b = a;\nb.x = 10;\nprintf(\"%d %d %d\", a.x, b.x, b.y);",
+  "expect": "1 10 2",
+  "options": [
+   "1 10 2",
+   "10 10 2",
+   "1 1 2",
+   "10 2 2"
+  ],
+  "answer": 0,
+  "why": "Structure assignment copies every member, so `b` is an independent copy. Changing `b.x` leaves `a.x` alone. Assuming struct assignment copies a reference (like in Java) gives 10 10 2.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-087",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct emp { int age; struct emp *ptr; };\nstruct emp var = {20, NULL};\nstruct emp *p = &var;\np->ptr = p;\nprintf(\"%d %d\", p->ptr->age, (*p).ptr->age);",
+  "expect": "20 20",
+  "options": [
+   "20 0",
+   "0 0",
+   "20 NULL",
+   "20 20"
+  ],
+  "answer": 3,
+  "why": "The structure points to itself, so `p->ptr->age` and `(*p).ptr->age` both follow the same link back to `var` and read age = 20. Self reference is how linked lists are built.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-088",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct S { int a[3]; char c; };\nprintf(\"%d\", (int)sizeof(struct S));",
+  "expect": "16",
+  "options": [
+   "16",
+   "13",
+   "15",
+   "12"
+  ],
+  "answer": 0,
+  "why": "The int array takes 12 bytes, the char 1, and then padding of 3 bytes rounds the structure up to a multiple of its strictest alignment (4): 16. Without padding it would be 13.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-089",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct T { char c; double d; };\nprintf(\"%d\", (int)sizeof(struct T));",
+  "expect": "16",
+  "options": [
+   "9",
+   "16",
+   "12",
+   "10"
+  ],
+  "answer": 1,
+  "why": "The double needs 8-byte alignment so 7 bytes of padding follow the char: 1+7+8 = 16. The sum of members (9) ignores padding.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-090",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is sizeof(struct Demo) under `#pragma pack(1)`? (the institute twister keys it as 1)",
+  "code": "#pragma pack(1)\nstruct Demo { int bit1:1; int bit2:4; int bit3:3; };\nprintf(\"%d\", (int)sizeof(struct Demo));",
+  "noRun": true,
+  "options": [
+   "Always 8",
+   "Always 2",
+   "Compiler-dependent (1 with GCC packing, 4 with MSVC-style layout)",
+   "Always 4 on every compiler"
+  ],
+  "answer": 2,
+  "why": "The three fields total only 8 bits, but how int bit-fields are packed is implementation-defined: GCC with pack(1) squeezes them into 1 byte (the institute key), whereas MSVC-style layout keeps the declared `int` unit (4). The compiler used to check this bank gives 4, so the key is not portable.",
+  "level": 3,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-091",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct F { unsigned a:3; unsigned b:5; };\nstruct F f = {0, 0};\nf.a = 9;\nf.b = 33;\nprintf(\"%d %d %d\", f.a, f.b, (int)sizeof(f));",
+  "expect": "1 1 4",
+  "options": [
+   "1 1 4",
+   "9 33 4",
+   "1 1 1",
+   "9 1 4"
+  ],
+  "answer": 0,
+  "why": "A 3-bit field keeps only the low 3 bits: 9 (1001) becomes 001 = 1. A 5-bit field keeps 33 (100001) as 00001 = 1. The two fields fit in one 4-byte unsigned. Printing 9 33 ignores overflow of the field width.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-092",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct node { int v; struct node *next; };\nstruct node c = {3, NULL}, b = {2, &c}, a = {1, &b};\nstruct node *p = &a;\nint s = 0;\nwhile (p) { s = s * 10 + p->v; p = p->next; }\nprintf(\"%d\", s);",
+  "expect": "123",
+  "options": [
+   "123",
+   "321",
+   "6",
+   "12"
+  ],
+  "answer": 0,
+  "why": "The list a -> b -> c is walked from the head, so values are appended in order 1,2,3 to give 123. The loop stops when `next` is NULL. 6 would be a plain sum.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-093",
+  "section": "B",
+  "topic": "c18",
+  "q": "What is the output of the program?",
+  "code": "struct Q { short s; char c; };\nstruct R { struct Q q; int i; };\nprintf(\"%d %d\", (int)sizeof(struct Q), (int)sizeof(struct R));",
+  "expect": "4 8",
+  "options": [
+   "3 7",
+   "4 12",
+   "3 8",
+   "4 8"
+  ],
+  "answer": 3,
+  "why": "`struct Q` holds 2+1 bytes = 3, padded to 4 so that arrays of Q stay aligned (alignment 2 -> size 4). `struct R` = 4 (Q) + 4 (int) = 8 with no extra padding. Counting raw sizes (3, 7) skips the padding.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-094",
+  "section": "B",
+  "topic": "c18",
+  "q": "Which operator is used to access a member through a pointer to a structure?",
+  "options": [
+   "Dot operator .",
+   "Scope operator ::",
+   "Ampersand &",
+   "Arrow operator ->"
+  ],
+  "answer": 3,
+  "why": "`p->m` is shorthand for `(*p).m`. The dot works on a structure variable, `::` belongs to C++ scope resolution and `&` takes an address.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-095",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "union U { int i; char c; };\nunion U u;\nu.i = 65;\nprintf(\"%c %d\", u.c, (int)sizeof(u));",
+  "expect": "A 4",
+  "options": [
+   "A 5",
+   "65 4",
+   "A 4",
+   "A 1"
+  ],
+  "answer": 2,
+  "why": "All union members share the same memory, so writing the int 65 makes the first byte 65 = 'A' on a little-endian machine. The union is as large as its biggest member (4). The sum of member sizes (5) is the trap.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-096",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "union U { int i; double d; char s[5]; };\nprintf(\"%d\", (int)sizeof(union U));",
+  "expect": "8",
+  "options": [
+   "17",
+   "13",
+   "5",
+   "8"
+  ],
+  "answer": 3,
+  "why": "The union is as big as its largest member (the double, 8 bytes) and is a multiple of the strictest alignment; 8 satisfies both. Adding the members (4+8+5 = 17) forgets that they overlap.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-097",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "#pragma pack(1)\nstruct T {\n  int s[5];\n  union { char a; float b; } u1;\n} t;\nprintf(\"%d\", (int)(sizeof(t) + sizeof(t.u1)));",
+  "expect": "28",
+  "options": [
+   "24",
+   "25",
+   "28",
+   "20"
+  ],
+  "answer": 2,
+  "why": "`int s[5]` is 20 bytes; the union is as large as float, 4, so the struct is 24 and `sizeof(t.u1)` adds another 4: 28. The institute key (28) is correct. Forgetting to add the second term gives 24.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-098",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "enum color { RED, GREEN = 5, BLUE, BLACK = 2, WHITE };\nprintf(\"%d %d %d %d\", RED, GREEN, BLUE, WHITE);",
+  "expect": "0 5 6 3",
+  "options": [
+   "0 1 2 3",
+   "0 5 6 3",
+   "0 5 5 3",
+   "0 5 6 6"
+  ],
+  "answer": 1,
+  "why": "Without an explicit value an enumerator is the previous one plus 1: RED=0, GREEN=5, BLUE=6 and, after BLACK=2, WHITE=3. Printing 0 1 2 3 assumes sequential numbering.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-099",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "enum colors { RED = 0, BLUE, GREEN, YELLOW };\nenum location { MARKETYARD = -1, HINJAWADI, KARAD, SATARA };\nenum colors clr = RED;\nenum location lct = HINJAWADI;\nif (clr == lct) printf(\"True\"); else printf(\"False\");",
+  "expect": "True",
+  "options": [
+   "True",
+   "False",
+   "Compile error",
+   "No output"
+  ],
+  "answer": 0,
+  "why": "HINJAWADI follows MARKETYARD = -1, so it is 0 and equals RED = 0. Enumerators are just ints in C. The institute key (B = True) is correct.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "B-c2-100",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "FILE *fp = fopen(\"t.txt\", \"w\");\nfprintf(fp, \"ab\\ncd\\n\");\nfclose(fp);\nfp = fopen(\"t.txt\", \"r\");\nint c, n = 0;\nwhile ((c = fgetc(fp)) != EOF) if (c == '\\n') n++;\nfclose(fp);\nprintf(\"%d\", n);",
+  "expect": "2",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "why": "The file contains four visible characters and two newline characters; the loop counts only the newlines, so it prints 2. Counting lines needs the newline test and the file is closed before it is reopened.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-101",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "FILE *fp = fopen(\"t.txt\", \"w\");\nfputs(\"PUNE KARAD\", fp);\nfclose(fp);\nfp = fopen(\"t.txt\", \"r\");\nfseek(fp, 5, SEEK_SET);\nprintf(\"%c\", fgetc(fp));\nfseek(fp, -2, SEEK_END);\nprintf(\"%c\", fgetc(fp));\nfclose(fp);",
+  "expect": "KA",
+  "options": [
+   "PD",
+   "KD",
+   "AD",
+   "KA"
+  ],
+  "answer": 3,
+  "why": "The text is \"PUNE KARAD\": index 5 is 'K'. `SEEK_END -2` points two bytes before the end (file size 10), i.e. index 8 which is 'A'. So K then A is printed. Wrong answers assume the last character D is read or forget that the file has no terminator.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-102",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "FILE *fp = fopen(\"t.txt\", \"w\");\nfor (int i = 1; i <= 5; i++) fprintf(fp, \"%d \", i * i);\nfclose(fp);\nfp = fopen(\"t.txt\", \"r\");\nint x, s = 0;\nwhile (fscanf(fp, \"%d\", &x) == 1) s += x;\nfclose(fp);\nprintf(\"%d\", s);",
+  "expect": "55",
+  "options": [
+   "15",
+   "55",
+   "25",
+   "45"
+  ],
+  "answer": 1,
+  "why": "The file holds 1 4 9 16 25 and `fscanf` returns 1 for every successful integer, so the loop sums them: 55. Summing 1..5 gives 15.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-103",
+  "section": "B",
+  "topic": "c19",
+  "q": "What is the output of the program?",
+  "code": "FILE *fp = fopen(\"t.txt\", \"w\");\nfprintf(fp, \"x\");\nfclose(fp);\nfp = fopen(\"t.txt\", \"a\");\nfprintf(fp, \"yz\");\nfclose(fp);\nfp = fopen(\"t.txt\", \"r\");\nchar buf[10];\nfgets(buf, 10, fp);\nfclose(fp);\nprintf(\"%s %d\", buf, (int)strlen(buf));",
+  "expect": "xyz 3",
+  "options": [
+   "yz 2",
+   "x 1",
+   "xyz 3",
+   "xyz 4"
+  ],
+  "answer": 2,
+  "why": "Mode \"a\" appends instead of truncating, so the file keeps x and gets yz added: \"xyz\". `fgets` reads it and `strlen` is 3. Using \"w\" for the second open would give yz.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-104",
+  "section": "B",
+  "topic": "c19",
+  "q": "Which fopen() mode truncates an existing file to zero length before writing?",
+  "options": [
+   "Mode \"r\" (read)",
+   "Mode \"w\" (write)",
+   "Mode \"a\" (append)",
+   "Mode \"r+\" (read and update)"
+  ],
+  "answer": 1,
+  "why": "Mode \"w\" creates the file or empties it. \"a\" appends to the end, \"r\" only reads and \"r+\" reads and writes without truncating.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-105",
+  "section": "B",
+  "topic": "c19",
+  "q": "Why is `while (!feof(fp)) { ch = fgetc(fp); putchar(ch); }` a bad loop?",
+  "options": [
+   "feof reads the next character and loses it",
+   "fgetc cannot be used in a loop",
+   "feof becomes true only AFTER a read has failed, so one extra EOF value is processed",
+   "feof is true before the first read"
+  ],
+  "answer": 2,
+  "why": "`feof` reports the end-of-file indicator that is set only after an attempted read hits the end, so the loop body runs once more with EOF. The recommended form is `while ((c = fgetc(fp)) != EOF)`.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-106",
+  "section": "B",
+  "topic": "c19",
+  "q": "If `fopen(\"data.txt\", \"r\")` is called for a file that does not exist, what does it return?",
+  "options": [
+   "0 stored in the file",
+   "NULL",
+   "A pointer to an empty file",
+   "It creates the file and returns a valid pointer"
+  ],
+  "answer": 1,
+  "why": "Mode \"r\" never creates a file; on failure `fopen` returns NULL, so the pointer must always be tested before use. Mode \"w\" or \"a\" would create the file.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-107",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the result of the program?",
+  "code": "char *p = \"hello\";\np[0] = 'H';\nprintf(\"%s\", p);",
+  "noRun": true,
+  "options": [
+   "Prints Hello (the string changed)",
+   "Prints hello (the change is ignored)",
+   "Undefined behaviour (string literal is read-only)",
+   "Compile-time error"
+  ],
+  "answer": 2,
+  "why": "A string literal may be placed in read-only memory, so modifying it through a `char*` is undefined behaviour (typically a crash). The same assignment would be fine if p were declared as `char p[] = \"hello\";`.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-108",
+  "section": "B",
+  "topic": "c17",
+  "q": "What is the result of the program?",
+  "code": "int *p = (int*)malloc(sizeof(int));\n*p = 5;\nfree(p);\nprintf(\"%d\", *p);",
+  "noRun": true,
+  "options": [
+   "Undefined behaviour (use after free)",
+   "0",
+   "5 always",
+   "Compile-time error"
+  ],
+  "answer": 0,
+  "why": "After `free` the memory no longer belongs to the program, so reading `*p` is a dangling-pointer dereference and undefined behaviour. The old value 5 may or may not still be there; students often assume it is.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-109",
+  "section": "B",
+  "topic": "c13",
+  "q": "What does the following program print?",
+  "code": "int a[3] = {1, 2, 3};\nprintf(\"%d\", a[3]);",
+  "noRun": true,
+  "options": [
+   "0",
+   "Undefined behaviour (index out of bounds)",
+   "3",
+   "Compile-time error"
+  ],
+  "answer": 1,
+  "why": "Valid subscripts are 0..2. `a[3]` reads past the end of the array, which is undefined behaviour; C does not check bounds. Many students expect a 0 or an error message.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "B-c2-110",
+  "section": "B",
+  "topic": "c11",
+  "q": "What is the status of this code?",
+  "code": "int *p;\nprintf(\"%d\", *p);",
+  "noRun": true,
+  "options": [
+   "Undefined behaviour (uninitialised pointer)",
+   "Prints 0",
+   "Prints NULL",
+   "Compile-time error"
+  ],
+  "answer": 0,
+  "why": "`p` holds an indeterminate address, so dereferencing it is undefined behaviour. Local pointers are not zero-initialised, so the answer is not 0.",
+  "level": 3,
+  "src": "original"
+ }
+]

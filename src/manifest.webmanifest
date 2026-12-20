@@ -1,0 +1,17 @@
+{
+  "name": "CCAT Prep Hub",
+  "short_name": "CCAT Hub",
+  "description": "Study plan, detailed notes, mock tests and analysis for the C-DAC CCAT.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1124",
+  "theme_color": "#6a39d6",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

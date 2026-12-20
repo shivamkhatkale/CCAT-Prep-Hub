@@ -1,0 +1,148 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+for statement
+• Syntax :
+for (initialization;condition;modification)
+{
+stmt1;
+stmt2;
+}
+/*example*/
+for(cnt=1 ; cnt<=10 ; cnt++)
+{
+printf(“%d\n”,cnt);
+}
+1. Evaluates initialization expression, if present
+2. Evaluates condition expression, if present
+3. If condition is true (not zero) or omitted, executes stmt once and proceed to 
+next step; otherwise exits from loop
+4. Evaluates modification;
+5. Jump to step 2
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Program Demo  (Nested For Loop)
+1 
+1 2 
+1 2 3
+1 2 3 4 
+1 2 3 4 5
+for (i=1; i<=rows; ++i)
+{ 
+for (j=1; j<=i; ++j)
+{ 
+printf("%d ",j);
+} 
+printf("\n");
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+do...while statement
+• Used to repeat a statement (or block) while an expression is true (not zero) 
+• do {
+stmt..
+initialization / modification;
+} while ( condition ); 
+• Similar to while except stmt always executes at least once - test for repeating done after 
+each time stmt is executed 
+Infinite loop
+• while(1){
+…
+}
+• for(j=0; ;j++) {
+…
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+break statement
+• It is a jump statement which can be used in switch / loop.
+• break statements helps to move execution control forcefully out of switch / loop
+• In for, while, and do...while loops, break exits from the lowest-level loop in which it occurs 
+• Used for early exit from loop, or for exiting a infinite loop 
+• Jump statements :
+• break
+- can be used inside switch or loop which helps to move execution control forcefully out of 
+loop/switch
+• return - can be used   inside function helps to move execution control forcefully back to calling function
+• continue: can be used only inside loop. Helps to move execution control forcefully to next iteration. 
+Whenever continue is encountered all c statements below continue are skipped from evaluation in current 
+iteration from.
+• goto: can be used to mark statements as label and jump to specific label definition with goto we can jump to 
+label definition which is in scope of current function.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+continue statement
+• The continue statement cause immediate loop iteration, skipping the rest of the loop statements 
+• Jumps to the loop test when used with while or do
+• Jumps to loop increment, then test when used with for
+• Does not exit the loop (unless next loop test is false)
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+typedef
+• Helps to give alias/another name to existing data type.
+Syntax:
+typedef <existing data type> <alias/another name> ;
+Example:
+typedef   int whole_number;
+typedef int number;
+// typedef <existing data type> <alias/another name> ;
+number n1,n2;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+enum
+• enumerated data type.
+• enum helps to define user type data.
+• It can include members of integer type only.
+• Enum is a collection of enumarated fields,s where every field represents integer constant
+• In Collection if we do not assign any enumarated field by default first member of collection receives 
+default value as zero
+• Every member in enum receives step 1 value ahead of previous one.
+• Enum is used to improve readability of source code.
+Syntax:
+enum <tag> {[<fields>] } ;
+enum colors{RED,BLUE=5,GREEN};
+enum colors clr;
+• To find size of enum, we use sizeof(enum_name)
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Creating enum
+Variation 1 : enum created with nick name
+e.g. typedef enum depts{TCT=10,ADMIN,PL=40} NickDEPT; 
+-creating enum variable (enum depts dept;)
+Variation 2 :  normal enum creation
+e.g.  enum colors{RED=1,BLUE,GREEN=30}; 
+Variation 3 : Anonymous Enum
+E.g : typedef enum {JAN=1,FEB,MAR,APR,MAY} MONTH;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

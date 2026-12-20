@@ -1,0 +1,1706 @@
+[
+ {
+  "id": "INS-001",
+  "section": "A",
+  "topic": "apt1",
+  "q": "How many digits are required to number a book containing 200 pages?",
+  "options": [
+   "400",
+   "450",
+   "492",
+   "200"
+  ],
+  "answer": 2,
+  "why": "Pages 1–9 use 9 digits, 10–99 use 180, and 100–200 use 303. The total is 492.",
+  "level": 2,
+  "src": "institute",
+  "inst": 1
+ },
+ {
+  "id": "INS-002",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In the following question, arrange the given words in the sequence in which they occur in the dictionary and then choose the correct sequence. SYNOMENT, COMPASSION, ANTONIMES, MOURNFUL, MIGHTY",
+  "options": [
+   "24351",
+   "32541",
+   "12534",
+   "54312"
+  ],
+  "answer": 1,
+  "why": "Corrected option. The order is ANTONIMES (3), COMPASSION (2), MIGHTY (5), MOURNFUL (4), SYNOMENT (1). The original choices omitted 32541.",
+  "level": 2,
+  "src": "institute",
+  "inst": 2
+ },
+ {
+  "id": "INS-003",
+  "section": "A",
+  "topic": "apt1",
+  "q": "If a clock strikes 8 in 14 seconds, it will strike 11 in how many seconds?",
+  "options": [
+   "28",
+   "20",
+   "33",
+   "25"
+  ],
+  "answer": 1,
+  "why": "Eight strikes have seven gaps, so each gap lasts 14 ÷ 7 = 2 seconds. Eleven strikes have ten gaps, taking 20 seconds.",
+  "level": 2,
+  "src": "institute",
+  "inst": 3
+ },
+ {
+  "id": "INS-004",
+  "section": "A",
+  "topic": "apt5",
+  "q": "Which year will have the same calendar as 2019?",
+  "options": [
+   "2021",
+   "2031",
+   "2030",
+   "2022"
+  ],
+  "answer": 2,
+  "why": "Corrected option. Both 2019 and 2030 are common years beginning on a Tuesday. The intervening 11 years include three leap days, advancing the weekday by 14 days. None of the original choices matched.",
+  "level": 2,
+  "src": "institute",
+  "inst": 4
+ },
+ {
+  "id": "INS-005",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a certain code, MADRAS is written as OWNHEQ. How is SUNDAY written in that code?",
+  "options": [
+   "ZRYWWU",
+   "UWZRYW",
+   "WUZRYW",
+   "UWZYRW"
+  ],
+  "answer": 1,
+  "why": "Reverse MADRAS to SARDAM. Shift its first three letters back four places and the last three forward four, wrapping at Z, to get OWNHEQ. Apply the same rule to YADNUS to get UWZRYW.",
+  "level": 2,
+  "src": "institute",
+  "inst": 5
+ },
+ {
+  "id": "INS-006",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A woman introduces a man who is not her son. She says, “His mother’s brother is the only son of my father.” Assuming full siblings, how is the woman related to the man?",
+  "options": [
+   "Cousin",
+   "Sister",
+   "Aunt",
+   "Niece"
+  ],
+  "answer": 2,
+  "why": "Clarified relationship. The only son of her father is her brother. The woman and the man’s mother are distinct sisters of that brother, so she is the man’s aunt. The original wording also allowed mother, and the key’s “sister” does not follow.",
+  "level": 2,
+  "src": "institute",
+  "inst": 6
+ },
+ {
+  "id": "INS-007",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Alice and Bob like tennis, but Charlie and Dave like football. Alice and Charlie both like basketball. Who likes tennis and basketball?",
+  "options": [
+   "Bob",
+   "Dave",
+   "Charlie",
+   "Alice"
+  ],
+  "answer": 3,
+  "why": "Tennis includes Alice and Bob. Basketball includes Alice and Charlie. Alice is the stated member of both groups.",
+  "level": 2,
+  "src": "institute",
+  "inst": 7
+ },
+ {
+  "id": "INS-008",
+  "section": "A",
+  "topic": "eng",
+  "q": "\"A bird in the hand is worth two in the bush\" means:",
+  "options": [
+   "It's better to have something certain than risk it for more.",
+   "Bushes are dangerous.",
+   "Birds live in bushes.",
+   "Birds are valuable."
+  ],
+  "answer": 0,
+  "why": "The saying favours a smaller certain benefit over a larger but uncertain one.",
+  "level": 2,
+  "src": "institute",
+  "inst": 8
+ },
+ {
+  "id": "INS-009",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Mark walked 35 metres west and took a left turn and walked 45 metres. He then took a left turn and walked 50 metres. Towards which direction is he from his starting point?",
+  "options": [
+   "North-East",
+   "South-West",
+   "South-East",
+   "North-West"
+  ],
+  "answer": 2,
+  "why": "Corrected key. Two left turns from west take Mark south and then east. His net movement is 15 m east and 45 m south, so he ends southeast of the start.",
+  "level": 2,
+  "src": "institute",
+  "inst": 9
+ },
+ {
+  "id": "INS-010",
+  "section": "A",
+  "topic": "eng",
+  "q": "Complete the analogy using a synonym or equivalent phrase. Blossom : Flower :: Sapling : ?",
+  "options": [
+   "Trunk",
+   "Young tree",
+   "Branch",
+   "Bark"
+  ],
+  "answer": 1,
+  "why": "Revised analogy. A blossom is a flower, and a sapling is a young tree. The original analogy gave parts of a tree rather than a matching synonym.",
+  "level": 2,
+  "src": "institute",
+  "inst": 10
+ },
+ {
+  "id": "INS-011",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word which is most nearly the SAME in meaning as the word printed in Bold. BEHEMOTH",
+  "options": [
+   "Giant",
+   "Insect",
+   "Tiny",
+   "Mystery"
+  ],
+  "answer": 0,
+  "why": "A behemoth is an exceptionally large or powerful thing. A giant is the closest match.",
+  "level": 2,
+  "src": "institute",
+  "inst": 11
+ },
+ {
+  "id": "INS-012",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word which is most nearly the SAME in meaning as the word printed in Bold. PLACATE",
+  "options": [
+   "Ignore",
+   "Soothe",
+   "Challenge",
+   "Agitate"
+  ],
+  "answer": 1,
+  "why": "To placate someone is to calm their anger, so soothe is the closest verb.",
+  "level": 2,
+  "src": "institute",
+  "inst": 12
+ },
+ {
+  "id": "INS-013",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to OPTIMISTIC.",
+  "options": [
+   "Sad",
+   "Hopeful",
+   "Angry",
+   "Worried"
+  ],
+  "answer": 1,
+  "why": "Clarified word form. Optimistic and hopeful are adjectives expressing an expectation of a good outcome. The source used the noun optimism with adjective choices.",
+  "level": 2,
+  "src": "institute",
+  "inst": 13
+ },
+ {
+  "id": "INS-014",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word which is most nearly the SAME in meaning as the word printed in Bold. OBSTINATE",
+  "options": [
+   "Obscure",
+   "Agreeable",
+   "Flexible",
+   "Stubborn"
+  ],
+  "answer": 3,
+  "why": "An obstinate person refuses to change their mind. Stubborn expresses the same idea.",
+  "level": 2,
+  "src": "institute",
+  "inst": 14
+ },
+ {
+  "id": "INS-015",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word, which is the antonym of the word printed in bold. APPROVE",
+  "options": [
+   "Reject",
+   "Accept",
+   "Sanction",
+   "Praise"
+  ],
+  "answer": 0,
+  "why": "To approve a proposal is to accept it. The opposite action is to reject it.",
+  "level": 2,
+  "src": "institute",
+  "inst": 15
+ },
+ {
+  "id": "INS-016",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word, which is the antonym of the word printed in bold. DETAIN",
+  "options": [
+   "Hold",
+   "Confine",
+   "Capture",
+   "Release"
+  ],
+  "answer": 3,
+  "why": "To detain someone is to keep them in custody. To release them is to let them go.",
+  "level": 2,
+  "src": "institute",
+  "inst": 16
+ },
+ {
+  "id": "INS-017",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word, which is the antonym of the word printed in bold. INSIPID",
+  "options": [
+   "Bland",
+   "Dull",
+   "Tasteless",
+   "Flavored"
+  ],
+  "answer": 3,
+  "why": "Insipid food lacks flavour. Flavored is the closest opposite among the choices.",
+  "level": 2,
+  "src": "institute",
+  "inst": 17
+ },
+ {
+  "id": "INS-018",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word, which is the antonym of the word printed in bold. MALIGN",
+  "options": [
+   "Praise",
+   "Injure",
+   "Slander",
+   "Criticize"
+  ],
+  "answer": 0,
+  "why": "As a verb, malign means to speak harmfully about someone. Praise expresses a favourable opinion.",
+  "level": 2,
+  "src": "institute",
+  "inst": 18
+ },
+ {
+  "id": "INS-019",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A shopkeeper adds free water to milk and sells the mixture at the original cost per litre of pure milk, earning a 20% profit. What is the ratio of water to milk in the mixture?",
+  "options": [
+   "1:7",
+   "1:6",
+   "1:4",
+   "1:5"
+  ],
+  "answer": 3,
+  "why": "Clarified pricing. Start with 5 L of milk and add 1 L of free water. Selling 6 L at the pure milk cost per litre gives (6 − 5) ÷ 5 = 20% profit.",
+  "level": 2,
+  "src": "institute",
+  "inst": 19
+ },
+ {
+  "id": "INS-020",
+  "section": "A",
+  "topic": "apt2",
+  "q": "A started a business with Rs. 30000 and is joined afterwards by B with Rs. 60000. After how many months did B join if the profit at the end of the year are divided equally?",
+  "options": [
+   "5 months",
+   "4 months",
+   "6 months",
+   "3 months"
+  ],
+  "answer": 2,
+  "why": "Equal profit shares require equal capital × time. Rs. 30,000 × 12 = Rs. 60,000 × 6. B invested for six months and therefore joined after six months.",
+  "level": 2,
+  "src": "institute",
+  "inst": 20
+ },
+ {
+  "id": "INS-021",
+  "section": "A",
+  "topic": "apt2",
+  "q": "If 2X = 3Y and 3Y = 4Z, then X : Z is equal to -",
+  "options": [
+   "3:4",
+   "2:1",
+   "2:3",
+   "1:2"
+  ],
+  "answer": 1,
+  "why": "Eliminate Y. Since 2X = 4Z, X = 2Z and the ratio X to Z is 2 to 1.",
+  "level": 2,
+  "src": "institute",
+  "inst": 21
+ },
+ {
+  "id": "INS-022",
+  "section": "A",
+  "topic": "apt1",
+  "q": "The HCF and LCM of two numbers are 12 and 360 respectively. If one number is 60, find the other number.",
+  "options": [
+   "120",
+   "24",
+   "72",
+   "18"
+  ],
+  "answer": 2,
+  "why": "The product of two positive integers equals their HCF times their LCM. The other number is 12 × 360 ÷ 60 = 72.",
+  "level": 2,
+  "src": "institute",
+  "inst": 22
+ },
+ {
+  "id": "INS-023",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A and B together can complete a piece of work in 15 days, which B and C together can complete in 20 days. If A works on the job for 8 days and B for 6 days, C finishes the work in 18 days. How many days will C alone take to complete the work?",
+  "options": [
+   "40 days",
+   "60 days",
+   "600/17 days",
+   "70 days"
+  ],
+  "answer": 2,
+  "why": "Corrected option. Let c be C’s daily rate. Then B’s rate is 1/20 − c and A’s is 1/60 + c. The total work is 8(1/60 + c) + 6(1/20 − c) + 18c = 1. Thus 20c = 17/30, giving 600/17 days. This was absent from the choices.",
+  "level": 2,
+  "src": "institute",
+  "inst": 23
+ },
+ {
+  "id": "INS-024",
+  "section": "A",
+  "topic": "apt2",
+  "q": "I paid Rs. 48 as sales tax on a laptop worth Rs. 800. Find the rate of sales tax.",
+  "options": [
+   "8%",
+   "10%",
+   "5%",
+   "6%"
+  ],
+  "answer": 3,
+  "why": "Corrected key. Tax rate = 48 ÷ 800 × 100 = 6%. The source identified the value correctly but paired it with the wrong option letter.",
+  "level": 2,
+  "src": "institute",
+  "inst": 24
+ },
+ {
+  "id": "INS-025",
+  "section": "A",
+  "topic": "apt2",
+  "q": "If the average of 5 consecutive numbers is 12, then the largest number among them is:",
+  "options": [
+   "14",
+   "21",
+   "17",
+   "19"
+  ],
+  "answer": 0,
+  "why": "Corrected option. The middle of five consecutive integers equals the mean. The numbers are 10, 11, 12, 13 and 14. The original options omitted 14.",
+  "level": 2,
+  "src": "institute",
+  "inst": 25
+ },
+ {
+  "id": "INS-026",
+  "section": "A",
+  "topic": "apt2",
+  "q": "What is the average of all prime numbers between 40 and 60?",
+  "options": [
+   "48.6",
+   "49",
+   "50",
+   "47"
+  ],
+  "answer": 0,
+  "why": "Corrected option. The primes are 41, 43, 47, 53 and 59. Their mean is 243 ÷ 5 = 48.6, which was absent from the original options.",
+  "level": 2,
+  "src": "institute",
+  "inst": 26
+ },
+ {
+  "id": "INS-027",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A trader sells 200 identical phones for a total of Rs. 1,20,000 and earns a 10% profit. At the same cost per phone, how many phones should the trader sell for a total of Rs. 1,38,000 to earn a 15% profit?",
+  "options": [
+   "150",
+   "160",
+   "220",
+   "170"
+  ],
+  "answer": 2,
+  "why": "Revised total and option. Cost per phone is 600 ÷ 1.10. Dividing 138,000 by the new selling price, (600 ÷ 1.10) × 1.15, gives 220 phones. The original total required a fractional phone.",
+  "level": 2,
+  "src": "institute",
+  "inst": 27
+ },
+ {
+  "id": "INS-028",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A leak in the bottom of a tank can empty it in 4 hours. A pipe can fill the tank at the rate of 3 liters per minute. When the tank is full and the inlet is opened, it takes 6 hours for the tank to empty. What is the capacity of the tank?",
+  "options": [
+   "720 liters",
+   "960 liters",
+   "2160 liters",
+   "1080 liters"
+  ],
+  "answer": 2,
+  "why": "Corrected option. Inflow replaces 1/4 − 1/6 = 1/12 of the tank per hour. At 3 × 60 = 180 L per hour, capacity is 12 × 180 = 2,160 L. The original options omitted this value.",
+  "level": 2,
+  "src": "institute",
+  "inst": 28
+ },
+ {
+  "id": "INS-029",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Two trains are moving towards each other with speeds of 72 km/hr and 90 km/hr, cross each other in 10 seconds. If the difference between their lengths is 30 meters, find the length of the shorter train.",
+  "options": [
+   "210 m",
+   "90 m",
+   "130 m",
+   "110 m"
+  ],
+  "answer": 0,
+  "why": "Corrected option. Combined speed is (72 + 90) ÷ 3.6 = 45 m/s. In 10 s the trains cover their total length of 450 m. The shorter train measures (450 − 30) ÷ 2 = 210 m, absent from the original choices.",
+  "level": 2,
+  "src": "institute",
+  "inst": 29
+ },
+ {
+  "id": "INS-030",
+  "section": "A",
+  "topic": "apt4",
+  "q": "Ravi and Ajay start simultaneously from a place A towards B, 40 km apart. Ravi's speed is 4 km/h less than that of Ajay. Ajay, after reaching B, turns back and meets Ravi at a place 10 km away from B. Ravi's speed is?",
+  "options": [
+   "6 km/h",
+   "5 km/h",
+   "7 km/h",
+   "8 km/h"
+  ],
+  "answer": 0,
+  "why": "Ravi covers 30 km while Ajay covers 50 km. The speed ratio is 3 to 5. Two parts correspond to 4 km/h, so Ravi travels at 6 km/h.",
+  "level": 2,
+  "src": "institute",
+  "inst": 30
+ },
+ {
+  "id": "INS-031",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Aman's rank is 8th from the top and 15th from the bottom in a row of people. How many people are there in the row?",
+  "options": [
+   "22",
+   "25",
+   "23",
+   "24"
+  ],
+  "answer": 0,
+  "why": "Corrected key. Count the seven people above Aman, the fourteen below him and Aman himself. The total is 8 + 15 − 1 = 22.",
+  "level": 2,
+  "src": "institute",
+  "inst": 31
+ },
+ {
+  "id": "INS-032",
+  "section": "A",
+  "topic": "apt3",
+  "q": "A can do a piece of work in 8 days and B can do it in 12 days. In how many days will A and B together do the same work?",
+  "options": [
+   "7 days",
+   "4 days",
+   "6 days",
+   "4.8 days"
+  ],
+  "answer": 3,
+  "why": "Corrected option. The combined daily rate is 1/8 + 1/12 = 5/24. The time is 24/5 = 4.8 days, which was missing from the choices.",
+  "level": 2,
+  "src": "institute",
+  "inst": 32
+ },
+ {
+  "id": "INS-033",
+  "section": "A",
+  "topic": "apt4",
+  "q": "A boat travels 15 km upstream and 25 km downstream in 5 hours, spending equal time upstream and downstream. Its speed in still water stays constant. What is the speed of the stream?",
+  "options": [
+   "2 km/h",
+   "5 km/h",
+   "3 km/h",
+   "4 km/h"
+  ],
+  "answer": 0,
+  "why": "Added equal travel times because the original total alone cannot determine the current. Each leg takes 2.5 hours, giving speeds of 6 and 10 km/h. The current is (10 − 6) ÷ 2 = 2 km/h.",
+  "level": 2,
+  "src": "institute",
+  "inst": 33
+ },
+ {
+  "id": "INS-034",
+  "section": "A",
+  "topic": "apt1",
+  "q": "The product of two distinct positive prime numbers is 437. What is the smaller prime?",
+  "options": [
+   "21",
+   "25",
+   "23",
+   "19"
+  ],
+  "answer": 3,
+  "why": "Corrected premise. The factors are 19 and 23, so 19 is smaller. They are consecutive primes but not consecutive odd integers, as the original question stated.",
+  "level": 2,
+  "src": "institute",
+  "inst": 34
+ },
+ {
+  "id": "INS-035",
+  "section": "A",
+  "topic": "eng",
+  "q": "What does the environment provide us with that is essential for our survival?",
+  "options": [
+   "Fresh air, water, and food",
+   "Buildings and industries",
+   "Computers and smartphones",
+   "Roads and bridges"
+  ],
+  "answer": 0,
+  "why": "The passage lists the air we breathe, the water we drink and the food we eat as resources essential for survival.",
+  "level": 2,
+  "src": "institute",
+  "inst": 35,
+  "passage": "Environment is the nature and surroundings in which all plants, animals, humans and other living beings live and operate. Every living and non-living thing is related to environment. Environment plays a major role in giving birth to a new life, in the growth of a life, survival of the life and the over-all well-being of any life. It provides us with fresh air that we breathe, water that we drink, food that we eat and almost all the resources for our survival. Environment also provides us with several other natural resources that are very important. Natural resources are the resources that environment gives us naturally without we creating it. It includes sunlight, atmosphere, land, water, plants, animals, sea life, minerals, different species and everything that occurs naturally on earth. It provides us with the resources such as fuels, metals, and most forms of energy to use. Yet we are exploiting environment with the activities that harm environment and are overusing the resources. Human activities transform the natural environment in to human environment by constructing buildings, industries, firms and using the landscapes for the purpose of development. It is vital to use the natural resources carefully and avoid harming the nature for the healthy and naturally wealthy life."
+ },
+ {
+  "id": "INS-036",
+  "section": "A",
+  "topic": "eng",
+  "q": "Which of the following is considered a natural resource provided by the environment?",
+  "options": [
+   "Sunlight",
+   "Computers",
+   "Smartphones",
+   "Buildings"
+  ],
+  "answer": 0,
+  "why": "The passage names sunlight as a naturally occurring resource. The other choices are manufactured.",
+  "level": 2,
+  "src": "institute",
+  "inst": 36,
+  "passage": "Environment is the nature and surroundings in which all plants, animals, humans and other living beings live and operate. Every living and non-living thing is related to environment. Environment plays a major role in giving birth to a new life, in the growth of a life, survival of the life and the over-all well-being of any life. It provides us with fresh air that we breathe, water that we drink, food that we eat and almost all the resources for our survival. Environment also provides us with several other natural resources that are very important. Natural resources are the resources that environment gives us naturally without we creating it. It includes sunlight, atmosphere, land, water, plants, animals, sea life, minerals, different species and everything that occurs naturally on earth. It provides us with the resources such as fuels, metals, and most forms of energy to use. Yet we are exploiting environment with the activities that harm environment and are overusing the resources. Human activities transform the natural environment in to human environment by constructing buildings, industries, firms and using the landscapes for the purpose of development. It is vital to use the natural resources carefully and avoid harming the nature for the healthy and naturally wealthy life."
+ },
+ {
+  "id": "INS-037",
+  "section": "A",
+  "topic": "eng",
+  "q": "What are the human activities that transform the natural environment into a human environment?",
+  "options": [
+   "Constructing buildings and industries",
+   "Planting trees and conserving water",
+   "Protecting wildlife and natural habitats",
+   "Recycling and composting"
+  ],
+  "answer": 0,
+  "why": "The passage describes construction of buildings and industries as a way people transform the natural environment.",
+  "level": 2,
+  "src": "institute",
+  "inst": 37,
+  "passage": "Environment is the nature and surroundings in which all plants, animals, humans and other living beings live and operate. Every living and non-living thing is related to environment. Environment plays a major role in giving birth to a new life, in the growth of a life, survival of the life and the over-all well-being of any life. It provides us with fresh air that we breathe, water that we drink, food that we eat and almost all the resources for our survival. Environment also provides us with several other natural resources that are very important. Natural resources are the resources that environment gives us naturally without we creating it. It includes sunlight, atmosphere, land, water, plants, animals, sea life, minerals, different species and everything that occurs naturally on earth. It provides us with the resources such as fuels, metals, and most forms of energy to use. Yet we are exploiting environment with the activities that harm environment and are overusing the resources. Human activities transform the natural environment in to human environment by constructing buildings, industries, firms and using the landscapes for the purpose of development. It is vital to use the natural resources carefully and avoid harming the nature for the healthy and naturally wealthy life."
+ },
+ {
+  "id": "INS-038",
+  "section": "A",
+  "topic": "eng",
+  "q": "Why is it important to use natural resources carefully?",
+  "options": [
+   "To develop more industries",
+   "To ensure a healthy and naturally wealthy life",
+   "To create more jobs",
+   "To increase urbanization"
+  ],
+  "answer": 1,
+  "why": "The final sentence connects careful use of resources with a healthy life rich in natural resources.",
+  "level": 2,
+  "src": "institute",
+  "inst": 38,
+  "passage": "Environment is the nature and surroundings in which all plants, animals, humans and other living beings live and operate. Every living and non-living thing is related to environment. Environment plays a major role in giving birth to a new life, in the growth of a life, survival of the life and the over-all well-being of any life. It provides us with fresh air that we breathe, water that we drink, food that we eat and almost all the resources for our survival. Environment also provides us with several other natural resources that are very important. Natural resources are the resources that environment gives us naturally without we creating it. It includes sunlight, atmosphere, land, water, plants, animals, sea life, minerals, different species and everything that occurs naturally on earth. It provides us with the resources such as fuels, metals, and most forms of energy to use. Yet we are exploiting environment with the activities that harm environment and are overusing the resources. Human activities transform the natural environment in to human environment by constructing buildings, industries, firms and using the landscapes for the purpose of development. It is vital to use the natural resources carefully and avoid harming the nature for the healthy and naturally wealthy life."
+ },
+ {
+  "id": "INS-039",
+  "section": "A",
+  "topic": "eng",
+  "q": "He didn’t come to the party ______ he was not feeling well.",
+  "options": [
+   "But",
+   "And",
+   "Because",
+   "Thus"
+  ],
+  "answer": 2,
+  "why": "The second clause gives the reason for missing the party. Because introduces that cause.",
+  "level": 2,
+  "src": "institute",
+  "inst": 39
+ },
+ {
+  "id": "INS-040",
+  "section": "A",
+  "topic": "eng",
+  "q": "She studied hard ______ she could pass the exam.",
+  "options": [
+   "So that",
+   "However",
+   "And",
+   "But"
+  ],
+  "answer": 0,
+  "why": "Passing the exam is the purpose of studying. So that introduces a purpose clause.",
+  "level": 2,
+  "src": "institute",
+  "inst": 40
+ },
+ {
+  "id": "INS-041",
+  "section": "A",
+  "topic": "c1",
+  "q": "What is a \"runtime error\" in programming?",
+  "options": [
+   "An error that occurs during the execution of a program",
+   "A mistake in the algorithm design",
+   "Violation of programming language rules",
+   "Incorrect use of data types"
+  ],
+  "answer": 0,
+  "why": "A runtime error occurs while the program runs. A syntax violation can prevent the program from compiling at all.",
+  "level": 2,
+  "src": "institute",
+  "inst": 41
+ },
+ {
+  "id": "INS-042",
+  "section": "A",
+  "topic": "c8",
+  "q": "What does the \"while\" loop do in programming?",
+  "options": [
+   "To define a class",
+   "To repeat a block of code while a condition is true",
+   "To declare a constant",
+   "To make a decision based on a condition"
+  ],
+  "answer": 1,
+  "why": "A while loop tests its condition before each iteration. A false initial condition means zero iterations.",
+  "level": 2,
+  "src": "institute",
+  "inst": 42
+ },
+ {
+  "id": "INS-043",
+  "section": "A",
+  "topic": "c9",
+  "q": "What is the purpose of the \"return\" statement in programming?",
+  "options": [
+   "To exit a function and optionally return a value",
+   "To import a library",
+   "To repeat a block of code",
+   "To declare a variable"
+  ],
+  "answer": 0,
+  "why": "The return statement transfers control to the caller and can supply the result of a non-void function.",
+  "level": 2,
+  "src": "institute",
+  "inst": 43
+ },
+ {
+  "id": "INS-044",
+  "section": "A",
+  "topic": "net1",
+  "q": "In data communications, what is the process of varying an analog carrier signal to encode digital data?",
+  "options": [
+   "Sampling",
+   "Demodulation",
+   "Multiplexing",
+   "Modulation"
+  ],
+  "answer": 3,
+  "why": "Clarified the communication context. Modulation changes a carrier property to represent data. Demodulation recovers the data at the receiver.",
+  "level": 2,
+  "src": "institute",
+  "inst": 44
+ },
+ {
+  "id": "INS-045",
+  "section": "A",
+  "topic": "net3",
+  "q": "What is the purpose of a DNS server in a network?",
+  "options": [
+   "To provide security protocols",
+   "To route data packets to their destinations",
+   "To convert domain names to IP addresses",
+   "To control access to a network"
+  ],
+  "answer": 2,
+  "why": "A DNS resolver can look up the address records for a domain name, including A for IPv4 and AAAA for IPv6.",
+  "level": 2,
+  "src": "institute",
+  "inst": 45
+ },
+ {
+  "id": "INS-046",
+  "section": "A",
+  "topic": "net3",
+  "q": "How many layers are there in the OSI model?",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "why": "Count physical, data link, network, transport, session, presentation and application. There are seven OSI layers.",
+  "level": 2,
+  "src": "institute",
+  "inst": 46
+ },
+ {
+  "id": "INS-047",
+  "section": "A",
+  "topic": "net1",
+  "q": "What is the main function of a router in a network?",
+  "options": [
+   "To act as a firewall",
+   "To convert analog signals to digital signals",
+   "To connect multiple networks and direct data packets",
+   "To connect multiple devices within the same network"
+  ],
+  "answer": 2,
+  "why": "A router forwards packets between networks using destination IP addresses and routing information.",
+  "level": 2,
+  "src": "institute",
+  "inst": 47
+ },
+ {
+  "id": "INS-048",
+  "section": "A",
+  "topic": "net3",
+  "q": "Which protocol is used to retrieve email from a mail server?",
+  "options": [
+   "FTP",
+   "SMTP",
+   "IMAP",
+   "HTTP"
+  ],
+  "answer": 2,
+  "why": "IMAP lets a client access messages stored on a mail server. SMTP handles submission and transfer of outgoing mail.",
+  "level": 2,
+  "src": "institute",
+  "inst": 48
+ },
+ {
+  "id": "INS-049",
+  "section": "A",
+  "topic": "net1",
+  "q": "What does the term \"bandwidth\" refer to in the context of computer networks?",
+  "options": [
+   "The amount of data that can be transmitted in a fixed amount of time",
+   "The delay between data transmission and reception",
+   "The type of media used for communication",
+   "The physical distance a signal can travel"
+  ],
+  "answer": 0,
+  "why": "In this context, bandwidth means data capacity per unit time, usually expressed in bits per second. Latency measures delay.",
+  "level": 2,
+  "src": "institute",
+  "inst": 49
+ },
+ {
+  "id": "INS-050",
+  "section": "A",
+  "topic": "net3",
+  "q": "Which of the following is a common protocol used for secure internet transactions?",
+  "options": [
+   "SMTP",
+   "HTTP",
+   "FTP",
+   "HTTPS"
+  ],
+  "answer": 3,
+  "why": "HTTPS carries HTTP over TLS to protect information in transit between a browser and a server.",
+  "level": 2,
+  "src": "institute",
+  "inst": 50
+ },
+ {
+  "id": "INS-051",
+  "section": "B",
+  "topic": "c5",
+  "q": "What is the output of the following C snippet?\n\n#include <stdio.h>\nint main() {\n    int a = 5, b = 2;\n    float c = (float)(a / b);\n    printf(\"%.1f\", c);\n    return 0;\n}",
+  "options": [
+   "2.5",
+   "Compilation Error",
+   "2.000000",
+   "2.0"
+  ],
+  "answer": 3,
+  "why": "Both operands are integers. Division first produces 2, then the cast converts it to 2.0. The format prints one decimal place.",
+  "level": 2,
+  "src": "institute",
+  "inst": 51
+ },
+ {
+  "id": "INS-052",
+  "section": "B",
+  "topic": "c10",
+  "q": "Which keyword is used to extend the visibility of a variable or function to other source files in C/C++?",
+  "options": [
+   "auto",
+   "extern",
+   "register",
+   "static"
+  ],
+  "answer": 1,
+  "why": "An extern declaration refers to a name with linkage that can be defined in a different translation unit.",
+  "level": 2,
+  "src": "institute",
+  "inst": 52
+ },
+ {
+  "id": "INS-053",
+  "section": "B",
+  "topic": "c11",
+  "q": "Assume a C platform with 8-bit bytes on which data pointers occupy 64 bits. If ptr points to an integer, what is sizeof(ptr)?",
+  "options": [
+   "2 bytes",
+   "8 bytes",
+   "4 bytes",
+   "Depends on the compiler word size"
+  ],
+  "answer": 1,
+  "why": "Clarified the platform because C does not prescribe one pointer size. A 64-bit pointer occupies 64 ÷ 8 = 8 bytes, regardless of the size of its target.",
+  "level": 2,
+  "src": "institute",
+  "inst": 53
+ },
+ {
+  "id": "INS-054",
+  "section": "B",
+  "topic": "ds8",
+  "q": "What is the time complexity of searching an element in a balanced Binary Search Tree (BST) containing n nodes in the worst case?",
+  "options": [
+   "O(n log n)",
+   "O(log n)",
+   "O(1)",
+   "O(n)"
+  ],
+  "answer": 1,
+  "why": "A balanced search tree has logarithmic height. Each comparison sends the search down one branch.",
+  "level": 2,
+  "src": "institute",
+  "inst": 54
+ },
+ {
+  "id": "INS-055",
+  "section": "B",
+  "topic": "cpp9",
+  "q": "Which feature in C++ object-oriented programming allows code reusability and establishes a hierarchical relationship between classes?",
+  "options": [
+   "Polymorphism",
+   "Inheritance",
+   "Encapsulation",
+   "Abstraction"
+  ],
+  "answer": 1,
+  "why": "Inheritance builds a hierarchy in which a derived class can reuse and extend behaviour from its base.",
+  "level": 2,
+  "src": "institute",
+  "inst": 55
+ },
+ {
+  "id": "INS-056",
+  "section": "B",
+  "topic": "ds3",
+  "q": "What is the worst-case time complexity of Quick Sort algorithm?",
+  "options": [
+   "O(log n)",
+   "O(n²)",
+   "O(n log n)",
+   "O(n)"
+  ],
+  "answer": 1,
+  "why": "Repeatedly picking an extreme pivot produces subproblems of sizes n − 1, n − 2 and so on. Their total partition cost is quadratic.",
+  "level": 2,
+  "src": "institute",
+  "inst": 56
+ },
+ {
+  "id": "INS-057",
+  "section": "B",
+  "topic": "os4",
+  "q": "Which CPU scheduling algorithm may cause starvation for processes with high burst times?",
+  "options": [
+   "Shortest Job First (SJF / Preemptive)",
+   "Round Robin",
+   "Multilevel Queue with aging",
+   "First-Come, First-Served (FCFS)"
+  ],
+  "answer": 0,
+  "why": "A continuing stream of shorter jobs can keep delaying a long job under shortest-job-first scheduling.",
+  "level": 2,
+  "src": "institute",
+  "inst": 57
+ },
+ {
+  "id": "INS-058",
+  "section": "B",
+  "topic": "net3",
+  "q": "In the OSI reference model, which layer is responsible for end-to-end reliable data delivery, flow control, and error correction?",
+  "options": [
+   "Transport Layer",
+   "Data Link Layer",
+   "Network Layer",
+   "Session Layer"
+  ],
+  "answer": 0,
+  "why": "The transport layer provides end-to-end services. A reliable transport protocol can manage flow, detect loss and retransmit data.",
+  "level": 2,
+  "src": "institute",
+  "inst": 58
+ },
+ {
+  "id": "INS-059",
+  "section": "B",
+  "topic": "big",
+  "q": "What is the primary function of the Hadoop Distributed File System (HDFS) NameNode?",
+  "options": [
+   "Compressing raw data streams",
+   "Managing file system namespace and metadata",
+   "Storing actual data blocks",
+   "Executing MapReduce jobs"
+  ],
+  "answer": 1,
+  "why": "The NameNode manages file names, permissions and block locations. DataNodes store the blocks themselves.",
+  "level": 2,
+  "src": "institute",
+  "inst": 59
+ },
+ {
+  "id": "INS-060",
+  "section": "B",
+  "topic": "ai",
+  "q": "Which type of Machine Learning algorithm trains a model using labeled input data to predict continuous numerical values?",
+  "options": [
+   "Regression",
+   "Classification",
+   "Clustering",
+   "Dimensionality Reduction"
+  ],
+  "answer": 0,
+  "why": "Supervised regression learns from labelled examples to predict a numerical target such as a price.",
+  "level": 2,
+  "src": "institute",
+  "inst": 60
+ },
+ {
+  "id": "INS-061",
+  "section": "B",
+  "topic": "c11",
+  "q": "What will be the output of the following C code snippet?\n\n#include <stdio.h>\nint main() {\n    int x = 10;\n    int *p = &x;\n    *p = 20;\n    printf(\"%d %d\", x, *p);\n    return 0;\n}",
+  "options": [
+   "10 20",
+   "10 10",
+   "20 20",
+   "20 10"
+  ],
+  "answer": 2,
+  "why": "The pointer p holds the address of x. Writing 20 through *p changes x itself, so both expressions read 20.",
+  "level": 2,
+  "src": "institute",
+  "inst": 61
+ },
+ {
+  "id": "INS-062",
+  "section": "B",
+  "topic": "ds7",
+  "q": "Which data structure is best suited for implementing a breadth-first search (BFS) traversal on a graph?",
+  "options": [
+   "Queue",
+   "Binary Tree",
+   "Stack",
+   "Priority Queue"
+  ],
+  "answer": 0,
+  "why": "A FIFO queue removes the earliest discovered vertex first, letting BFS explore a graph one level at a time.",
+  "level": 2,
+  "src": "institute",
+  "inst": 62
+ },
+ {
+  "id": "INS-063",
+  "section": "B",
+  "topic": "cpp10",
+  "q": "In C++, what is a virtual function primarily used for?",
+  "options": [
+   "To restrict access to private members",
+   "To achieve runtime polymorphism",
+   "To allocate memory on heap",
+   "To overload operators"
+  ],
+  "answer": 1,
+  "why": "A virtual call through a base pointer or reference can dispatch to the override of the actual derived object.",
+  "level": 2,
+  "src": "institute",
+  "inst": 63
+ },
+ {
+  "id": "INS-064",
+  "section": "B",
+  "topic": "os3",
+  "q": "What is a semaphore in operating systems?",
+  "options": [
+   "A network routing protocol",
+   "A virtual memory page replacement policy",
+   "A hardware interrupt handler",
+   "A synchronization variable used to solve process synchronization problems"
+  ],
+  "answer": 3,
+  "why": "A semaphore maintains a count updated through synchronisation operations such as wait and signal to coordinate access to resources.",
+  "level": 2,
+  "src": "institute",
+  "inst": 64
+ },
+ {
+  "id": "INS-065",
+  "section": "B",
+  "topic": "net2",
+  "q": "Which IP address class provides the maximum number of host addresses per network in IPv4 classful addressing?",
+  "options": [
+   "Class B",
+   "Class D",
+   "Class A",
+   "Class C"
+  ],
+  "answer": 2,
+  "why": "A historical Class A network used an 8-bit prefix, leaving 24 host bits. Classes B and C left 16 and 8 host bits respectively.",
+  "level": 2,
+  "src": "institute",
+  "inst": 65
+ },
+ {
+  "id": "INS-066",
+  "section": "B",
+  "topic": "c14",
+  "q": "What is the output of the following C code?\n\n#include <stdio.h>\nint main() {\n    char arr[] = \"CDAC\";\n    char *p = arr;\n    printf(\"%c\", *(p + 2));\n    return 0;\n}",
+  "options": [
+   "C",
+   "D",
+   "Null character",
+   "A"
+  ],
+  "answer": 3,
+  "why": "The pointer starts at index 0. Index 2 in CDAC holds A, the third character.",
+  "level": 2,
+  "src": "institute",
+  "inst": 66
+ },
+ {
+  "id": "INS-067",
+  "section": "B",
+  "topic": "ds3",
+  "q": "Which of the following sorting algorithms is stable by nature?",
+  "options": [
+   "Selection Sort",
+   "Merge Sort",
+   "Heap Sort",
+   "Quick Sort"
+  ],
+  "answer": 1,
+  "why": "Standard stable merge sort takes equal keys from the left half first. This preserves their original relative order.",
+  "level": 2,
+  "src": "institute",
+  "inst": 67
+ },
+ {
+  "id": "INS-068",
+  "section": "B",
+  "topic": "cpp1",
+  "q": "What does the term \"Encapsulation\" mean in C++?",
+  "options": [
+   "Wrapping data and member functions into a single unit",
+   "Hiding implementation details and showing only functionality",
+   "Inheriting properties from multiple base classes",
+   "Creating multiple functions with identical names"
+  ],
+  "answer": 0,
+  "why": "Encapsulation groups data with methods that operate on it inside a class. Access controls can limit direct changes.",
+  "level": 2,
+  "src": "institute",
+  "inst": 68
+ },
+ {
+  "id": "INS-069",
+  "section": "B",
+  "topic": "os5",
+  "q": "What is Belady's Anomaly associated with?",
+  "options": [
+   "Deadlock prevention techniques",
+   "Disk arm scheduling latency",
+   "Page replacement algorithms where increasing page frames causes more page faults",
+   "CPU scheduling waiting times"
+  ],
+  "answer": 2,
+  "why": "With some page replacement policies, notably FIFO, increasing the number of available frames can increase page faults for the same reference string.",
+  "level": 2,
+  "src": "institute",
+  "inst": 69
+ },
+ {
+  "id": "INS-070",
+  "section": "B",
+  "topic": "net3",
+  "q": "Which protocol is used by email clients to retrieve messages from a mail server while usually downloading and deleting them?",
+  "options": [
+   "IMAP",
+   "FTP",
+   "SMTP",
+   "POP3"
+  ],
+  "answer": 3,
+  "why": "POP3 supports downloading mail and marking it for deletion from the server. Clients can also be configured to leave copies.",
+  "level": 2,
+  "src": "institute",
+  "inst": 70
+ },
+ {
+  "id": "INS-071",
+  "section": "B",
+  "topic": "c6",
+  "q": "What will be the output of the following C snippet?\n\n#include <stdio.h>\nint main() {\n    int i = 2;\n    int j = i++ + ++i;\n    printf(\"%d %d\", i, j);\n    return 0;\n}",
+  "options": [
+   "4 5",
+   "4 6",
+   "Undefined behavior in C",
+   "3 5"
+  ],
+  "answer": 2,
+  "why": "Clarified the option. The two increments modify i without sequencing between them. C gives this expression undefined behaviour, so no fixed output is guaranteed.",
+  "level": 2,
+  "src": "institute",
+  "inst": 71
+ },
+ {
+  "id": "INS-072",
+  "section": "B",
+  "topic": "ds8",
+  "q": "What is the maximum number of children a node can have in a Binary Tree?",
+  "options": [
+   "3",
+   "Unbounded",
+   "1",
+   "2"
+  ],
+  "answer": 3,
+  "why": "A binary tree node has at most two children, called the left and right children.",
+  "level": 2,
+  "src": "institute",
+  "inst": 72
+ },
+ {
+  "id": "INS-073",
+  "section": "B",
+  "topic": "cpp3",
+  "q": "Which access specifier in C++ allows class members to be accessed freely from outside the class as well as inside?",
+  "options": [
+   "protected",
+   "private",
+   "friend",
+   "public"
+  ],
+  "answer": 3,
+  "why": "A public member is accessible to outside callers. Private and protected members restrict access.",
+  "level": 2,
+  "src": "institute",
+  "inst": 73
+ },
+ {
+  "id": "INS-074",
+  "section": "B",
+  "topic": "os3",
+  "q": "What is a critical section in an operating system?",
+  "options": [
+   "An unallocated memory segment",
+   "The boot sector of the hard drive",
+   "A code segment that accesses shared variables and can lead to race conditions",
+   "A high-priority process"
+  ],
+  "answer": 2,
+  "why": "Concurrent access to shared mutable state can cause races. A critical section is the part of the program that needs coordinated access.",
+  "level": 2,
+  "src": "institute",
+  "inst": 74
+ },
+ {
+  "id": "INS-075",
+  "section": "B",
+  "topic": "net1",
+  "q": "Which device operates at the Data Link Layer (Layer 2) of the OSI model and forwards frames based on MAC addresses?",
+  "options": [
+   "Repeater",
+   "Router",
+   "Switch",
+   "Hub"
+  ],
+  "answer": 2,
+  "why": "An Ethernet switch learns source MAC addresses and uses its forwarding table to send frames towards the destination MAC address.",
+  "level": 2,
+  "src": "institute",
+  "inst": 75
+ },
+ {
+  "id": "INS-076",
+  "section": "B",
+  "topic": "big",
+  "q": "What does MapReduce framework consist of in Hadoop ecosystem?",
+  "options": [
+   "Query phase and Storage phase",
+   "Map phase and Reduce phase",
+   "Filter phase and Sort phase",
+   "Index phase and Parse phase"
+  ],
+  "answer": 1,
+  "why": "Map functions emit intermediate key-value pairs. After grouping by key, reduce functions combine the corresponding values.",
+  "level": 2,
+  "src": "institute",
+  "inst": 76
+ },
+ {
+  "id": "INS-077",
+  "section": "B",
+  "topic": "ai",
+  "q": "In Artificial Intelligence, what does the term \"Overfitting\" signify?",
+  "options": [
+   "The training time is excessively long",
+   "The model is too simple to capture underlying patterns",
+   "The model performs poorly on training data but well on test data",
+   "The model learns training data noise and details too well, resulting in poor generalization"
+  ],
+  "answer": 3,
+  "why": "An overfit model captures noise or accidental patterns in its training set. Its strong training results then fail to carry over to new data.",
+  "level": 2,
+  "src": "institute",
+  "inst": 77
+ },
+ {
+  "id": "INS-078",
+  "section": "B",
+  "topic": "c11",
+  "q": "What will be the output of the following C code?\n\n#include <stdio.h>\nint main() {\n    int arr[] = {10, 20, 30, 40, 50};\n    int *p = arr;\n    printf(\"%d\", *(++p));\n    return 0;\n}",
+  "options": [
+   "10",
+   "30",
+   "Compilation Error",
+   "20"
+  ],
+  "answer": 3,
+  "why": "Prefix ++ moves p from arr[0] to arr[1] before dereferencing, so the printed value is 20.",
+  "level": 2,
+  "src": "institute",
+  "inst": 78
+ },
+ {
+  "id": "INS-079",
+  "section": "B",
+  "topic": "ds8",
+  "q": "Which tree traversal technique visits the root node first, followed by the left subtree, and then the right subtree?",
+  "options": [
+   "Post-order",
+   "In-order",
+   "Level-order",
+   "Pre-order"
+  ],
+  "answer": 3,
+  "why": "Preorder follows root, left subtree, right subtree. Inorder visits the root between the two subtrees.",
+  "level": 2,
+  "src": "institute",
+  "inst": 79
+ },
+ {
+  "id": "INS-080",
+  "section": "B",
+  "topic": "cpp7",
+  "q": "What is a copy constructor in C++?",
+  "options": [
+   "A constructor with no arguments",
+   "A static member function",
+   "A constructor that destroys an object",
+   "A constructor that initializes an object using another object of the same class"
+  ],
+  "answer": 3,
+  "why": "A copy constructor creates a new object from an existing object of the same class. A typical signature is Box(const Box& other).",
+  "level": 2,
+  "src": "institute",
+  "inst": 80
+ },
+ {
+  "id": "INS-081",
+  "section": "B",
+  "topic": "os3",
+  "q": "Which of the following is NOT a necessary condition for a deadlock to occur according to Coffman conditions?",
+  "options": [
+   "Hold and Wait",
+   "Preemption",
+   "Mutual Exclusion",
+   "Circular Wait"
+  ],
+  "answer": 1,
+  "why": "Coffman’s four conditions are mutual exclusion, hold and wait, no preemption and circular wait. The option says preemption, reversing the required condition.",
+  "level": 2,
+  "src": "institute",
+  "inst": 81
+ },
+ {
+  "id": "INS-082",
+  "section": "B",
+  "topic": "net2",
+  "q": "Which CIDR prefix length corresponds to the default mask of a historical Class C IPv4 network?",
+  "options": [
+   "/8",
+   "/16",
+   "/32",
+   "/24"
+  ],
+  "answer": 3,
+  "why": "Clarified the historical default. Class C used 255.255.255.0, whose 24 leading one bits give /24. Modern CIDR networks need not use class boundaries.",
+  "level": 2,
+  "src": "institute",
+  "inst": 82
+ },
+ {
+  "id": "INS-083",
+  "section": "B",
+  "topic": "c6",
+  "q": "What will be the output of the following C snippet?\n\n#include <stdio.h>\nint main() {\n    int x = 5;\n    printf(\"%d %d %d\", x, x++, ++x);\n    return 0;\n}",
+  "options": [
+   "Undefined behavior due to multiple unsequenced modifications",
+   "5 5 7",
+   "7 6 7",
+   "5 6 7"
+  ],
+  "answer": 0,
+  "why": "In C, the modifications of x in the argument list are unsequenced relative to one another. The program therefore has undefined behaviour.",
+  "level": 2,
+  "src": "institute",
+  "inst": 83
+ },
+ {
+  "id": "INS-084",
+  "section": "B",
+  "topic": "ds4",
+  "q": "What is the time complexity of inserting an element at the front of a Singly Linked List of size n ?",
+  "options": [
+   "O(n log n)",
+   "O(1)",
+   "O(log n)",
+   "O(n)"
+  ],
+  "answer": 1,
+  "why": "Link the new node to the current head and update the head pointer. The number of operations does not depend on list length.",
+  "level": 2,
+  "src": "institute",
+  "inst": 84
+ },
+ {
+  "id": "INS-085",
+  "section": "B",
+  "topic": "cpp10",
+  "q": "Which of the following concepts refers to binding function calls during runtime in C++?",
+  "options": [
+   "Static Binding",
+   "Dynamic Binding",
+   "Early Binding",
+   "Inline Binding"
+  ],
+  "answer": 1,
+  "why": "Dynamic binding selects the target of a virtual call at runtime according to the object’s dynamic type.",
+  "level": 2,
+  "src": "institute",
+  "inst": 85
+ },
+ {
+  "id": "INS-086",
+  "section": "B",
+  "topic": "os5",
+  "q": "What is virtual memory in an operating system?",
+  "options": [
+   "Read-only memory used for system boot",
+   "Unallocated RAM pool",
+   "Cache memory integrated inside the CPU",
+   "A memory management scheme that maps virtual addresses to physical memory and can use secondary storage for inactive pages"
+  ],
+  "answer": 3,
+  "why": "Clarified the definition. Virtual memory translates virtual addresses to physical memory. Disk backing may be used, but it is not required for address translation.",
+  "level": 2,
+  "src": "institute",
+  "inst": 86
+ },
+ {
+  "id": "INS-087",
+  "section": "B",
+  "topic": "net3",
+  "q": "Which protocol provides connectionless, unreliable datagram service in the transport layer?",
+  "options": [
+   "HTTP",
+   "TCP",
+   "UDP",
+   "FTP"
+  ],
+  "answer": 2,
+  "why": "UDP sends datagrams without connection setup. It does not guarantee delivery, order or retransmission.",
+  "level": 2,
+  "src": "institute",
+  "inst": 87
+ },
+ {
+  "id": "INS-088",
+  "section": "B",
+  "topic": "big",
+  "q": "What is the primary role of Apache Spark compared to traditional MapReduce?",
+  "options": [
+   "Permanent disk storage management",
+   "Network packet filtering",
+   "Relational database management",
+   "In-memory data processing for faster execution"
+  ],
+  "answer": 3,
+  "why": "Spark can cache intermediate datasets in memory, reducing repeated disk access during iterative computations.",
+  "level": 2,
+  "src": "institute",
+  "inst": 88
+ },
+ {
+  "id": "INS-089",
+  "section": "B",
+  "topic": "ai",
+  "q": "What is an activation function in artificial neural networks?",
+  "options": [
+   "A loss calculation algorithm",
+   "A function that determines weight initialization",
+   "A mathematical function applied to a neuron's weighted sum to introduce non-linearity",
+   "A learning rate scheduler"
+  ],
+  "answer": 2,
+  "why": "A nonlinear activation transforms a neuron’s weighted input, allowing a network to represent nonlinear relationships.",
+  "level": 2,
+  "src": "institute",
+  "inst": 89
+ },
+ {
+  "id": "INS-090",
+  "section": "B",
+  "topic": "c6",
+  "q": "What will be the output of the following C program?\n\n#include <stdio.h>\nint main() {\n    int c = 5;\n    printf(\"%d \", c++);\n    printf(\"%d\", ++c);\n    return 0;\n}",
+  "options": [
+   "6 7",
+   "5 7",
+   "6 6",
+   "5 6"
+  ],
+  "answer": 1,
+  "why": "The first call prints 5 and then c becomes 6. The second increments c before printing, giving 7. These are separate statements.",
+  "level": 2,
+  "src": "institute",
+  "inst": 90
+ },
+ {
+  "id": "INS-091",
+  "section": "B",
+  "topic": "ds6",
+  "q": "Which data structure operates on the Last In, First Out (LIFO) principle?",
+  "options": [
+   "Deque",
+   "Queue",
+   "Stack",
+   "Priority Queue"
+  ],
+  "answer": 2,
+  "why": "In a stack, the most recently pushed item is the next one popped. This is last in, first out.",
+  "level": 2,
+  "src": "institute",
+  "inst": 91
+ },
+ {
+  "id": "INS-092",
+  "section": "B",
+  "topic": "cpp10",
+  "q": "In C++, what is a pure virtual function?",
+  "options": [
+   "A function with an empty body",
+   "A static inline function",
+   "A virtual function whose declaration in the class uses the pure-specifier = 0",
+   "A function returning void"
+  ],
+  "answer": 2,
+  "why": "Clarified the declaration. A virtual function is pure when declared with = 0. It may still have a separate out-of-class definition.",
+  "level": 2,
+  "src": "institute",
+  "inst": 92
+ },
+ {
+  "id": "INS-093",
+  "section": "B",
+  "topic": "os3",
+  "q": "What is a thread in an operating system?",
+  "options": [
+   "An independent program in execution with its own address space",
+   "A lightweight process and the smallest unit of CPU execution within a process",
+   "A file pointer",
+   "A hardware interrupt signal"
+  ],
+  "answer": 1,
+  "why": "A thread is an execution path within a process. It has its own stack and registers while sharing process resources with other threads.",
+  "level": 2,
+  "src": "institute",
+  "inst": 93
+ },
+ {
+  "id": "INS-094",
+  "section": "B",
+  "topic": "net3",
+  "q": "What does DNS stand for in computer networking?",
+  "options": [
+   "Data Node Selector",
+   "Domain Name System",
+   "Dynamic Network Service",
+   "Digital Network Standard"
+  ],
+  "answer": 1,
+  "why": "DNS stands for Domain Name System. It maps names to resource records, including IP addresses.",
+  "level": 2,
+  "src": "institute",
+  "inst": 94
+ },
+ {
+  "id": "INS-095",
+  "section": "B",
+  "topic": "big",
+  "q": "What is the role of the reducer in Hadoop MapReduce?",
+  "options": [
+   "Scheduling jobs across data nodes",
+   "Compressing cluster logs",
+   "Processing intermediate key-value pairs generated by mappers to produce aggregated results",
+   "Splitting files into smaller chunks"
+  ],
+  "answer": 2,
+  "why": "A reducer receives a key with its grouped intermediate values and can combine them, for example by summing word counts.",
+  "level": 2,
+  "src": "institute",
+  "inst": 95
+ },
+ {
+  "id": "INS-096",
+  "section": "B",
+  "topic": "ai",
+  "q": "Which of the following is an unsupervised learning technique used to group unlabeled data points into clusters?",
+  "options": [
+   "Decision Trees",
+   "Logistic Regression",
+   "Linear Regression",
+   "K-Means Clustering"
+  ],
+  "answer": 3,
+  "why": "K-means assigns unlabelled observations to nearby centroids and repeatedly updates those centroids to form clusters.",
+  "level": 2,
+  "src": "institute",
+  "inst": 96
+ },
+ {
+  "id": "INS-097",
+  "section": "B",
+  "topic": "c7",
+  "q": "What will be the output of the following C code?\n\n#include <stdio.h>\nint main() {\n    int a = 10, b = 20;\n    int max = (a > b) ? a : b;\n    printf(\"%d\", max);\n    return 0;\n}",
+  "options": [
+   "20",
+   "10",
+   "0",
+   "Compilation Error"
+  ],
+  "answer": 0,
+  "why": "The condition 10 > 20 is false. The conditional operator selects the expression after the colon, so max becomes 20.",
+  "level": 2,
+  "src": "institute",
+  "inst": 97
+ },
+ {
+  "id": "INS-098",
+  "section": "B",
+  "topic": "ds1",
+  "q": "What is the worst-case time complexity of linear search on an unsorted array of size n ?",
+  "options": [
+   "O(log n)",
+   "O(n log n)",
+   "O(1)",
+   "O(n)"
+  ],
+  "answer": 3,
+  "why": "An absent target or one found only at the last position requires checking all n entries, giving linear worst-case time.",
+  "level": 2,
+  "src": "institute",
+  "inst": 98
+ },
+ {
+  "id": "INS-099",
+  "section": "B",
+  "topic": "cpp1",
+  "q": "Which of the following is NOT a pillar of Object-Oriented Programming?",
+  "options": [
+   "Encapsulation",
+   "Polymorphism",
+   "Compilation",
+   "Inheritance"
+  ],
+  "answer": 2,
+  "why": "Compilation translates source code. The usual four OOP pillars are abstraction, encapsulation, inheritance and polymorphism.",
+  "level": 2,
+  "src": "institute",
+  "inst": 99
+ },
+ {
+  "id": "INS-100",
+  "section": "B",
+  "topic": "net2",
+  "q": "What is the purpose of the ARP (Address Resolution Protocol) in networking?",
+  "options": [
+   "To find the MAC address corresponding to a given IPv4 address",
+   "To resolve domain names to IP addresses",
+   "To assign dynamic IP addresses to hosts",
+   "To route packets across different subnets"
+  ],
+  "answer": 0,
+  "why": "ARP resolves an IPv4 address on a local link to the corresponding hardware address used for frame delivery.",
+  "level": 2,
+  "src": "institute",
+  "inst": 100
+ }
+]

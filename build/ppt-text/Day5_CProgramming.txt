@@ -1,0 +1,142 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Types of Error
+• Compile Time
+• Run Time
+• Logical
+•
+Linker
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Operators
+• Arithmetic Operators ( + , - , * , / , % )
+• Assignment & shorthand Operators ( = , += ,  -= ,  *= ,  /= ,  %= , &= ,  |= ,   ^= ,  ~= ,  <<= ,  >>=
+• Relational Operators ( < ,  <= , > , >= , != )
+• Logical Operators (&&, ||, ! ) 
+• Conditional Operator (? : )
+• Bitwise Operators (& , | , ^ , ~ , << , >> )
+• Unary Operators ( + , - , ++, -- , * , & , -> )
+• Special Operator ( , comma operator  , sizeof() , [ ] )
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Operators precedence chart
+Symbol 
+Meaning 
+Associativity 
+( )
+function call 
+left to right
+[ ]
+array element
+->
+pointer to structure member
+.
+structure or union member
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Operators precedence chart
+Symbol
+Meaning
+Associativity
++ -
+unary plus or minus 
+right to left 
+++ --
+pre increment / decrement 
+! ~ 
+logical & bitwise NOT
+* 
+indirection 
+&
+address of
+Sizeof 
+sizeof 
+(type)
+typecast
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Operators precedence chart
+Symbol
+Meaning
+Associativity
+* / % 
+multiplication, division, modulus 
+left to right 
++ -
+addition, subtraction 
+>> <<
+right shift, left shift 
+< >  <= 
+>=
+relational inequalities 
+== !=
+relational equal, not equal
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Operators precedence chart
+Symbol
+Meaning
+Associativity
+&
+bitwise AND 
+left to right
+^ 
+bitwise exclusive OR
+|
+bitwise OR 
+&&
+logical AND 
+||
+logical OR 
+? :
+conditional 
+right to left
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Operators precedence chart
+Sunbeam Infotech
+Symbol
+Meaning
+Associativity
+= 
++= -= *= /=  %= 
+<<= >>= 
+&= ^= |= 
+Assignment & 
+shorthand
+right to left
+,
+comma 
+left to right
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

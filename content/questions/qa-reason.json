@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "A-rs-001",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Pointing to a man, Riya said, \"He is the son of my mother's only son.\" How is the man related to Riya?",
+  "options": [
+   "Cousin",
+   "Son",
+   "Brother",
+   "Nephew"
+  ],
+  "answer": 3,
+  "why": "Riya's mother's only son is Riya's brother (Riya is a woman, so she is not that son). The man is that brother's son, which makes him Riya's nephew. 'Son' is the tempting slip.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-002",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the next number:  4, 9, 25, 49, 121, 169, ?",
+  "options": [
+   "361",
+   "225",
+   "289",
+   "256"
+  ],
+  "answer": 2,
+  "why": "These are squares of consecutive primes: 2^2, 3^2, 5^2, 7^2, 11^2, 13^2. The next prime is 17, so the term is 17^2 = 289. Squaring 15 (225) is the slip of using the next odd number instead of the next prime.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-003",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What is the value of x? Statement I: 2x = 12. Statement II: x squared is 36 and x is positive.",
+  "options": [
+   "Both statements together are needed",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 3,
+  "why": "I gives x = 6. II gives x^2 = 36 with x positive, so also x = 6. Either alone is enough. Without 'positive' II would allow -6, which is why the condition matters.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-004",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a group of 60 students, 35 play cricket, 28 play football and 8 play neither game. How many play both?",
+  "options": [
+   "20",
+   "3",
+   "19",
+   "11"
+  ],
+  "answer": 3,
+  "why": "Students playing at least one game = 60 - 8 = 52. Both = 35 + 28 - 52 = 11. Using 60 instead of 52 (forgetting the 'neither' group) gives 3, a common wrong overlap.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-005",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What comes next?  120, 99, 80, 63, 48, ?",
+  "options": [
+   "34",
+   "36",
+   "35",
+   "33"
+  ],
+  "answer": 2,
+  "why": "Each term is a square minus 1: 11^2-1=120, 10^2-1=99, 9^2-1=80, 8^2-1=63, 7^2-1=48, so next is 6^2-1 = 35. The gaps 21,19,17,15 shrink by 2, so the next gap is 13 and 48-13 = 35.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-006",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Pointing to a woman, a man said, \"Her father is the only son of my father.\" How is the woman related to the man?",
+  "options": [
+   "Daughter",
+   "Niece",
+   "Mother",
+   "Sister"
+  ],
+  "answer": 0,
+  "why": "The only son of the man's father is the man himself. So the woman's father is the man, and she is his daughter. Taking it as 'sister' counts the father-son link as a brother link.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-007",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A, B and C are Boolean values with A = 1, B = 1 and C = 0. What is the value of (A XOR B) AND (B OR C)?",
+  "options": [
+   "1",
+   "0",
+   "Undefined",
+   "2"
+  ],
+  "answer": 1,
+  "why": "A XOR B = 1 XOR 1 = 0 (XOR is 1 only when the inputs differ), and B OR C = 1, so 0 AND 1 = 0. Treating XOR as OR gives 1, which is the usual slip.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-008",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If '+' means '×', '−' means '÷', '×' means '−' and '÷' means '+', what is the value of 12 + 3 − 4 × 2 ÷ 5 ?",
+  "options": [
+   "8",
+   "17",
+   "12",
+   "14"
+  ],
+  "answer": 2,
+  "why": "Translate the signs first: 12 x 3 / 4 - 2 + 5. Then 12x3 = 36, 36/4 = 9, 9-2 = 7, 7+5 = 12. Solving the original signs in written order gives different, wrong values.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-009",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the next pair:  AZ, BY, CX, DW, ?",
+  "options": [
+   "EU",
+   "FV",
+   "EW",
+   "EV"
+  ],
+  "answer": 3,
+  "why": "The first letter moves forward A,B,C,D,E while the second moves backward Z,Y,X,W,V. So the pair is EV.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-010",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Neha ranks 7th from the top and 18th from the bottom in a class. How many students are in the class?",
+  "options": [
+   "25",
+   "23",
+   "24",
+   "26"
+  ],
+  "answer": 2,
+  "why": "Total = rank from top + rank from bottom - 1 = 7 + 18 - 1 = 24, because Neha is counted in both ranks. Adding without subtracting 1 gives 25.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-011",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Given: 'If it rains, the match will be cancelled.' The match was not cancelled. Which statement is certainly true?",
+  "options": [
+   "It rained but the match went on",
+   "It rained heavily",
+   "It did not rain",
+   "It may or may not have rained"
+  ],
+  "answer": 2,
+  "why": "If rain always leads to cancellation, a match that was not cancelled means rain did not happen (contrapositive). Choosing 'may or may not' wrongly treats the if-then as two-way.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-012",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What is the sum of A and B? Statement I: A is twice B. Statement II: A minus B equals 7.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both statements together are needed",
+   "Neither statement helps even together",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 1,
+  "why": "I alone gives many pairs (2,1), (4,2)... and II alone also gives many pairs (8,1), (9,2)... Together B = 7, A = 14, so A + B = 21. Both are needed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-013",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a code, PAINT is written as RDMSZ. Using the same rule, how is SHAPE written?",
+  "options": [
+   "VLFVL",
+   "UJEUK",
+   "UKEUK",
+   "UKEUL"
+  ],
+  "answer": 2,
+  "why": "PAINT -> RDMSZ means the shifts are +2, +3, +4, +5, +6 on the 1st to 5th letters. SHAPE: S+2 = U, H+3 = K, A+4 = E, P+5 = U, E+6 = K, giving UKEUK.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-014",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a certain code language, KHOOR is the coded form of a word where every letter has been moved 3 places forward. What is the original word?",
+  "options": [
+   "HELLO",
+   "HDKKN",
+   "IFMMP",
+   "LIPPS"
+  ],
+  "answer": 0,
+  "why": "Decoding means moving each letter 3 places back: K->H, H->E, O->L, O->L, R->O, giving HELLO. IFMMP and LIPPS come from shifting by the wrong amount or direction.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-015",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If P is True, Q is True and R is False, what is the value of (P AND NOT Q) OR R?",
+  "options": [
+   "False",
+   "Cannot be determined",
+   "Error",
+   "True"
+  ],
+  "answer": 0,
+  "why": "NOT Q is False, so P AND NOT Q = False; then False OR R(False) = False. The common slip is to ignore the NOT and get True.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-016",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If BANK is coded as CBOL, then GROVE is coded as",
+  "options": [
+   "FQNUD",
+   "HSPWF",
+   "GSPWE",
+   "HSPXF"
+  ],
+  "answer": 1,
+  "why": "Each letter moves one step forward: B->C, A->B, N->O, K->L. So G->H, R->S, O->P, V->W, E->F, giving HSPWF. FQNUD moves backwards instead.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-rs-017",
+  "section": "A",
+  "topic": "apt6",
+  "q": "One morning, just after sunrise, Ravi stands facing his own shadow. Towards which direction is he facing?",
+  "options": [
+   "South",
+   "East",
+   "North",
+   "West"
+  ],
+  "answer": 3,
+  "why": "After sunrise the sun is in the east, so shadows fall towards the west. Ravi faces his shadow, so he faces west. Many students answer east because they think of where the sun is.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-018",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A word is written on a card and a vertical mirror is placed to the right of it, touching the card. In the mirror image of the word STAND, which letter is nearest the mirror (and so appears first from the left in the image)?",
+  "options": [
+   "T",
+   "S",
+   "D",
+   "N"
+  ],
+  "answer": 2,
+  "why": "Lateral inversion reverses the order of letters: the last letter D is nearest the mirror, so it appears first from the left of the image. S is the first letter of the original, not the image.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-019",
+  "section": "A",
+  "topic": "apt6",
+  "q": "On an island people either always tell the truth or always lie. A says, \"B is a liar.\" B says, \"C is a liar.\" C says, \"A and B are both liars.\" Who is telling the truth?",
+  "options": [
+   "Only A",
+   "Only B",
+   "Only C",
+   "A and C"
+  ],
+  "answer": 1,
+  "why": "Test A as truthful: then B is a liar, so C is truthful, but C says A is a liar, a contradiction. Test C as truthful: then A and B are liars, but A (a liar) says B is a liar, which would be true, a contradiction. So A and C both lie, and B, whose claim that C is a liar is true, is the only truth-teller.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-020",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A is 5 m east of B. C is 3 m north of A. D is 5 m west of C. In which direction is D from B, and how far?",
+  "options": [
+   "3 m north",
+   "5 m north",
+   "8 m north-west",
+   "3 m south"
+  ],
+  "answer": 0,
+  "why": "Place B at the origin: A is at (5,0), C is at (5,3), and D, 5 m west of C, is at (0,3). So D is straight above B, 3 m to the north.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-021",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the missing term:  2, 5, 10, 17, 26, 37, ?",
+  "options": [
+   "50",
+   "48",
+   "49",
+   "51"
+  ],
+  "answer": 0,
+  "why": "Terms are n^2 + 1: 2, 5, 10, 17, 26, 37 and then 7^2+1 = 50. Writing 49 forgets the +1; the gaps 3,5,7,9,11 grow by 2, giving 37+13 = 50.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-022",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Meena faces north. She turns 90 degrees clockwise, then 180 degrees anticlockwise, then 90 degrees anticlockwise. Which direction does she face now?",
+  "options": [
+   "East",
+   "North",
+   "West",
+   "South"
+  ],
+  "answer": 3,
+  "why": "Clockwise 90 from north gives east. Turning 180 gives west. Anticlockwise 90 from west gives south. Turning anticlockwise from west towards east instead of south is the common slip.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-023",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statement: 'Roads in the city are blocked because of heavy rain, so offices will remain closed tomorrow.' Which course of action follows logically?",
+  "options": [
+   "Offices should work double shifts later",
+   "All employees should be given a holiday for a week",
+   "Employees should be informed about the closure at the earliest",
+   "The rain should be stopped by the authorities"
+  ],
+  "answer": 2,
+  "why": "The statement says offices are closed tomorrow, so the natural step is to inform employees. The other options go beyond the statement (a week-long holiday) or are impossible or unrelated.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-024",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the next number:  3, 5, 6, 10, 12, 20, 24, ?",
+  "options": [
+   "48",
+   "30",
+   "40",
+   "36"
+  ],
+  "answer": 2,
+  "why": "Two series are interleaved. Odd places 3, 6, 12, 24 double each time; even places 5, 10, 20 double each time, so the next even-place term is 40. Continuing 24 -> 48 mixes up the two series.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-025",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Thermometer : Temperature :: Odometer : ?",
+  "options": [
+   "Fuel level",
+   "Time",
+   "Speed",
+   "Distance travelled"
+  ],
+  "answer": 3,
+  "why": "A thermometer measures temperature, and an odometer measures the distance a vehicle has travelled. Speed is measured by a speedometer, which is the tempting wrong choice.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-026",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A is the sister of B. C is the mother of B. D is the father of C. E is the mother of D. How is A related to D?",
+  "options": [
+   "Great-granddaughter",
+   "Granddaughter",
+   "Daughter",
+   "Niece"
+  ],
+  "answer": 1,
+  "why": "A and B are children of C, and C is D's child, so A is D's grandchild. A is a girl (sister), so she is D's granddaughter. E is D's mother, which only adds a generation above D.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-027",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five friends A, B, C, D and E sit around a circular table facing the centre. A is not next to C. C sits immediately to the left of D. E sits immediately to the left of B. Who sits to the immediate left of A?",
+  "options": [
+   "D",
+   "C",
+   "E",
+   "B"
+  ],
+  "answer": 0,
+  "why": "Going clockwise (viewed from above) the unique seating is A, D, C, B, E. Facing the centre, the left neighbour of A is the next person clockwise, which is D. Mixing up left and right is the usual slip.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-028",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A solid cube painted red on all six faces is cut into 27 equal small cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "8",
+   "24",
+   "12",
+   "6"
+  ],
+  "answer": 2,
+  "why": "A 3x3x3 cut gives corner cubes (3 faces: 8), edge cubes (2 faces: one per edge, 12), face-centre cubes (1 face: 6) and one unpainted centre. So 12 cubes have exactly two faces painted; 8 counts corners.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-029",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five students K, L, M, N and O sit in a row facing north. M sits somewhere to the left of K. Exactly one person sits between M and N. K and N sit next to each other. L sits at the extreme right end. N sits somewhere to the left of K. Who sits at the extreme right?",
+  "options": [
+   "K",
+   "L",
+   "N",
+   "M"
+  ],
+  "answer": 1,
+  "why": "Using the clues, the unique left-to-right order is M, O, N, K, L. The last person on the right is L.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-030",
+  "section": "A",
+  "topic": "apt6",
+  "q": "From a crossing, Ram walks 4 km east and then 3 km north. Shyam walks 8 km west and then 4 km north. What is the straight-line distance between them (to 2 decimals)?",
+  "options": [
+   "13.00 km",
+   "7.07 km",
+   "5.00 km",
+   "12.04 km"
+  ],
+  "answer": 3,
+  "why": "Ram is at (4,3) and Shyam is at (-8,4). The gaps are 12 km east-west and 1 km north-south, so the distance is sqrt(144+1) = 12.04 km. Adding 4+8 only (12) ignores the 1 km offset, and 13 km is a sum of the wrong legs.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-031",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. A sits immediately to the right of B. C and F are neighbours. B sits opposite E. C and E are neighbours. Who sits opposite C?",
+  "options": [
+   "E",
+   "B",
+   "D",
+   "A"
+  ],
+  "answer": 3,
+  "why": "Going clockwise (viewed from above) the unique seating is A, B, F, C, E, D. Opposite C is three seats away in the list, which is A.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-032",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If PRINCE is coded as INCEPR, how is MONITOR coded?",
+  "options": [
+   "NITORMO",
+   "ONITORM",
+   "TORMONI",
+   "NITOMOR"
+  ],
+  "answer": 0,
+  "why": "The first two letters PR move to the end: PRINCE -> INCE+PR = INCEPR. Do the same to MONITOR: NITOR+MO = NITORMO.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-rs-033",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five doctors P, Q, R, S and T each have their off-day on a different weekday from Monday to Friday. P's off-day is neither Monday nor Friday. Q's off-day is the day right after P's. R's off-day is Friday. S's off-day is earlier in the week than Q's, but not Monday. Which day is T's off-day?",
+  "options": [
+   "Mon",
+   "Tue",
+   "Thu",
+   "Wed"
+  ],
+  "answer": 0,
+  "why": "R has Friday. S is after Monday and before Q, so Q is at least Wednesday; Q = Wed would force S = P = Tue, so Q = Thu, P = Wed and S = Tue. The assignment is P-Wed, Q-Thu, R-Fri, S-Tue, T-Mon, so T has Mon.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-034",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a certain code, SHOWER is written as RHWOES. How is FATHER written in that code?",
+  "options": [
+   "RHAEFT",
+   "THAREF",
+   "RAHTEF",
+   "RTHAEF"
+  ],
+  "answer": 2,
+  "why": "SHOWER -> RHWOES: 1st and 6th letters swap (S,R) and 3rd and 4th swap (O,W), while 2nd and 5th stay. FATHER: swap F,R and T,H gives RAHTEF.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-rs-035",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: No metals are plastics. Some plastics are toys. Conclusions: I. Some toys are plastics. II. Some toys are metals.",
+  "options": [
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows",
+   "Only conclusion I follows"
+  ],
+  "answer": 3,
+  "why": "'Some plastics are toys' converts to 'some toys are plastics', so I follows. Nothing links toys to metals; the toys that are not plastics are unknown, so II does not follow. Only I.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-036",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A solid cube is painted on all faces and cut into 125 equal small cubes. How many small cubes have no face painted?",
+  "options": [
+   "8",
+   "27",
+   "98",
+   "64"
+  ],
+  "answer": 1,
+  "why": "A 125-cube block is 5 x 5 x 5. Removing the outer layer leaves an inner (5-2)^3 = 3 x 3 x 3 = 27 cubes with no paint. Taking 125 - 27 = 98 gives the painted count instead, and 64 is 4^3, from removing only one layer.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-037",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statement: 'A company announced a 20 percent discount on all laptops this month.' Which conclusion definitely follows?\nI. The company wants to increase laptop sales.\nII. Laptops will be cheaper next month too.",
+  "options": [
+   "Both I and II definitely follow",
+   "Only II definitely follows",
+   "Only I definitely follows",
+   "Neither I nor II definitely follows"
+  ],
+  "answer": 3,
+  "why": "A discount may have other aims (clearing stock), so I is only a guess. The statement is silent about next month, so II is not supported either. Neither is certain.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-038",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statement: 'Use the stairs, not the lift, during a fire alarm.' Which assumption is implicit?\nI. Lifts may stop working or trap people during a fire.\nII. Everyone prefers using the stairs.",
+  "options": [
+   "Only II is implicit",
+   "Only I is implicit",
+   "Both I and II are implicit",
+   "Neither I nor II is implicit"
+  ],
+  "answer": 1,
+  "why": "The advice is given because lifts are unsafe in a fire, so I is assumed. Nothing in the statement says people prefer stairs; it is an instruction, not a preference, so II is not assumed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-039",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Priya starts from a point and walks 10 m north, turns right and walks 6 m, turns right and walks 4 m, then turns right and walks 6 m. How far is she from the start and in which direction?",
+  "options": [
+   "6 m north",
+   "10 m north",
+   "6 m south",
+   "4 m north"
+  ],
+  "answer": 0,
+  "why": "North 10, east 6, south 4, west 6: the east and west legs cancel, and the net northward distance is 10-4 = 6 m. Forgetting to subtract the 4 m southward leg gives 10 m.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-040",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What comes next?  A, C, F, J, O, ?",
+  "options": [
+   "U",
+   "T",
+   "V",
+   "S"
+  ],
+  "answer": 0,
+  "why": "Letter positions are 1, 3, 6, 10, 15: the gaps are 2,3,4,5, so the next gap is 6 and 15+6 = 21, which is U. T would repeat gap 5.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-041",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: All dogs are animals. No animals are stones. Conclusions: I. No dogs are stones. II. Some stones are dogs.",
+  "options": [
+   "Both I and II follow",
+   "Neither I nor II follows",
+   "Only conclusion I follows",
+   "Only conclusion II follows"
+  ],
+  "answer": 2,
+  "why": "Dogs are animals and no animal is a stone, so no dog is a stone (I follows). II contradicts I, so it cannot follow. Only I.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-042",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Is A taller than B? Statement I: A is taller than C. Statement II: C is taller than B.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both statements together are needed",
+   "Neither statement helps even together",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 1,
+  "why": "I alone gives A > C but says nothing of B; II alone gives C > B but nothing about A. Together A > C > B, so A is taller than B. Both statements are needed.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-043",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: Some m are n. Some n are o. Conclusions: I. Some m are o. II. Some o are m.",
+  "options": [
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows",
+   "Only conclusion I follows"
+  ],
+  "answer": 2,
+  "why": "Two 'some' premises never give a definite link between m and o, so neither I nor II follows. Choosing 'Both' wrongly assumes the overlaps coincide.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-044",
+  "section": "A",
+  "topic": "apt6",
+  "q": "CAT : XZG :: DOG : ?",
+  "options": [
+   "ELT",
+   "XLT",
+   "WLH",
+   "WLT"
+  ],
+  "answer": 3,
+  "why": "Each letter is replaced by its mirror letter (position p becomes 27-p): C->X, A->Z, T->G. So D->W, O->L, G->T, giving WLT.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-045",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What comes next?  2, 12, 36, 80, 150, ?",
+  "options": [
+   "252",
+   "240",
+   "216",
+   "232"
+  ],
+  "answer": 0,
+  "why": "Each term is n squared times (n+1): 1x2, 4x3, 9x4, 16x5, 25x6, so the next is 36x7 = 252. The gaps 10,24,44,70 have second differences 14,20,26, so the next gap is 102 and 150+102 = 252. Repeating the gap 70 gives 220.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-046",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the odd one out: Compiler, Interpreter, Assembler, Debugger",
+  "options": [
+   "Assembler",
+   "Debugger",
+   "Interpreter",
+   "Compiler"
+  ],
+  "answer": 1,
+  "why": "Compiler, interpreter and assembler all translate source code into another form (machine code or executed actions). A debugger only helps find faults and does not translate.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-047",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Six friends A, B, C, D, E and F sit around a circular table facing the centre. D sits immediately to the left of B. A and B are neighbours. D sits opposite F. B sits opposite C. Who sits opposite A?",
+  "options": [
+   "E",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": 0,
+  "why": "Going clockwise (viewed from above) the unique seating is A, B, D, E, C, F. Opposite A (seat 1 of 6) is seat 4, which is E.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-048",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a queue, Sita is 8th from the front and Gita is 12th from the back. There are 5 people between them (Sita being ahead of Gita). How many people are in the queue?",
+  "options": [
+   "27",
+   "26",
+   "24",
+   "25"
+  ],
+  "answer": 3,
+  "why": "Positions from the front: Sita is 8th, so Gita is 8+5+1 = 14th. Gita is 12th from the back, so total = 14 + 12 - 1 = 25. The 5 people between them do not include Sita or Gita, which is why 1 is added for Gita herself.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-049",
+  "section": "A",
+  "topic": "apt6",
+  "q": "6 : 35 :: 8 : ?",
+  "options": [
+   "48",
+   "63",
+   "56",
+   "64"
+  ],
+  "answer": 1,
+  "why": "35 = 6^2 - 1 (also 5x7), so for 8 the term is 8^2 - 1 = 63 (also 7x9). 64 forgets the minus 1 and 56 is 7x8.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-050",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statement: 'Only students who score at least 60 percent in the entrance test are called for the interview.' Ravi was called for the interview. Which conclusion must be true?",
+  "options": [
+   "Ravi scored above 80 percent",
+   "Ravi scored at least 60 percent",
+   "Ravi will be selected",
+   "Ravi scored exactly 60 percent"
+  ],
+  "answer": 1,
+  "why": "Being called requires a score of at least 60 percent, so Ravi's score is at least 60. It does not say exactly 60, nor anything about selection. The converse trap (all who score 60 get called) is not needed here.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-051",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If DOG is coded as EMH, how is MARKET coded?",
+  "options": [
+   "RFISYN",
+   "NYSIFR",
+   "NBSLFU",
+   "NZSJFS"
+  ],
+  "answer": 1,
+  "why": "The shifts alternate +1, -2, +1: D+1 = E, O-2 = M, G+1 = H. For MARKET the shifts are +1,-2,+1,-2,+1,-2 giving N, Y, S, I, F, R = NYSIFR.",
+  "level": 3,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-rs-052",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a code language, 'sun rises early' is written as 'ka mo ti', 'early bird sings' as 'ti pa re', and 'sun sings loud' as 'ka re lu'. What is the code for 'rises'?",
+  "options": [
+   "pa",
+   "re",
+   "mo",
+   "ti"
+  ],
+  "answer": 2,
+  "why": "'early' is the only word common to the first two sentences, so early = ti. 'sun' is common to the first and third, so sun = ka. Removing ka and ti from 'ka mo ti' leaves mo for 'rises'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-053",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Is the number n divisible by 6? Statement I: n is divisible by 2. Statement II: n is divisible by 3.",
+  "options": [
+   "Both statements together are needed",
+   "Neither statement helps even together",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "why": "A number divisible by 2 and by 3 (co-prime) is divisible by 6. But each alone is not enough (4 is even only; 9 is a multiple of 3 only). Both are needed.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-054",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Six colleagues P, Q, R, S, T and U sit in a row facing north. S sits at the extreme left end. R sits somewhere to the left of T. P sits immediately to the right of T. U sits at the extreme right end. Q and U sit next to each other. Who sits third from the left?",
+  "options": [
+   "Q",
+   "P",
+   "R",
+   "T"
+  ],
+  "answer": 3,
+  "why": "Using the clues, the unique left-to-right order is S, R, T, P, Q, U. Counting from the left, the 3rd person is T.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-055",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a class, Kavi is 14th from the top and 27th from the bottom. After 4 new students with better marks than Kavi join, what is Kavi's new rank from the top, and what is the class strength now?",
+  "options": [
+   "14th from the top and 44 students",
+   "18th from the top and 44 students",
+   "18th from the top and 40 students",
+   "17th from the top and 44 students"
+  ],
+  "answer": 1,
+  "why": "Original strength = 14 + 27 - 1 = 40. Four better students push Kavi to 14+4 = 18th from the top, and the strength becomes 44. The rank from the bottom stays 27.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-056",
+  "section": "A",
+  "topic": "apt6",
+  "q": "P is the father of Q. Q is the brother of R. R is the mother of S. How is P related to S?",
+  "options": [
+   "Father",
+   "Uncle",
+   "Great-grandfather",
+   "Grandfather"
+  ],
+  "answer": 3,
+  "why": "Q and R are P's children (siblings). R is S's mother, so P is the father of S's mother, which makes P S's maternal grandfather. Confusing Q's side with S's gives 'uncle'.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-057",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If CHAIRS is coded as HCIASR, how is BASKET coded?",
+  "options": [
+   "ABKSET",
+   "ABKSTE",
+   "ABSKET",
+   "TEKSAB"
+  ],
+  "answer": 1,
+  "why": "Letters are swapped in adjacent pairs: CH->HC, AI->IA, RS->SR. For BASKET: BA->AB, SK->KS, ET->TE, giving ABKSTE.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-rs-058",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a row of students, Anil is 15th from the left. Bhavna is 10th from the right. After they exchange their places, Anil becomes 20th from the left. How many students are in the row?",
+  "options": [
+   "29",
+   "28",
+   "31",
+   "30"
+  ],
+  "answer": 0,
+  "why": "After the swap Anil is where Bhavna stood, so Bhavna was 20th from the left. She is also 10th from the right, so total = 20 + 10 - 1 = 29. Forgetting the -1 gives 30.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-059",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: All pens are books. All books are bags. Conclusions: I. All pens are bags. II. All bags are pens.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "answer": 0,
+  "why": "Pens lie inside books and books lie inside bags, so all pens are bags: I follows. The reverse (all bags are pens) does not follow because bags can be bigger than pens. Only I.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-060",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Six friends P, Q, R, S, T and U sit around a circular table facing the centre. Q sits immediately to the right of S. U sits immediately to the right of Q. R sits immediately to the left of S. T sits immediately to the right of U. Who sits to the immediate right of P?",
+  "options": [
+   "T",
+   "S",
+   "R",
+   "Q"
+  ],
+  "answer": 2,
+  "why": "Going clockwise (viewed from above) the unique seating is P, T, U, Q, S, R. Facing the centre, the right neighbour of P is the previous person in the clockwise list, i.e. R.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-061",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a code, every letter is moved forward by its position in the word (1st letter by 1, 2nd by 2, 3rd by 3 ...). How is BEAD written?",
+  "options": [
+   "CGEH",
+   "CGDH",
+   "CGDG",
+   "CFBE"
+  ],
+  "answer": 1,
+  "why": "B+1 = C, E+2 = G, A+3 = D, D+4 = H. So BEAD becomes CGDH. A fixed shift of 1 for all letters would give CFBE.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-062",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: Some x are y. No y is z. Conclusions: I. Some x are not z. II. No x is z.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "answer": 0,
+  "why": "The x that are y cannot be z (no y is z), so some x are not z: I follows. Other x outside y may still be z, so 'no x is z' (II) is not certain. Only I.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-063",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: All books are pages. No pages are stamps. Conclusions: I. No books are stamps. II. No stamps are books.",
+  "options": [
+   "Both I and II follow",
+   "Neither I nor II follows",
+   "Only conclusion I follows",
+   "Only conclusion II follows"
+  ],
+  "answer": 0,
+  "why": "Books are inside pages and no page is a stamp, so no book is a stamp (I). 'No book is a stamp' reverses to 'no stamp is a book' (II), so both follow. Many students stop at I and forget that a 'no' statement can be reversed.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-064",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If A=1, B=2, C=3 ... Z=26, what is the sum of the values of the letters in the word LOGIC?",
+  "options": [
+   "47",
+   "46",
+   "45",
+   "48"
+  ],
+  "answer": 1,
+  "why": "L=12, O=15, G=7, I=9, C=3. Adding: 12+15 = 27, +7 = 34, +9 = 43, +3 = 46.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-065",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A woman introduces a man as the son of the daughter of her mother's brother. How is the woman related to the man's mother?",
+  "options": [
+   "Niece",
+   "Aunt",
+   "Cousin",
+   "Sister"
+  ],
+  "answer": 2,
+  "why": "The woman's mother's brother is her maternal uncle, and his daughter is the woman's cousin. That cousin is the man's mother, so the woman and the man's mother are cousins. Calling her 'aunt' confuses the man's side with the woman's.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-066",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What comes next?  C, F, J, O, U, ?",
+  "options": [
+   "Z",
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "why": "Positions are 3, 6, 10, 15, 21 with gaps 3,4,5,6, so the next gap is 7: 21+7 = 28. The alphabet wraps after Z (26), so 28 - 26 = 2, which is B. Stopping at 'A' or 'Z' misses the wrap-around.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-067",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A cube painted blue on all faces is cut into 64 equal small cubes (4 x 4 x 4). How many small cubes have exactly one face painted?",
+  "options": [
+   "8",
+   "12",
+   "24",
+   "16"
+  ],
+  "answer": 2,
+  "why": "For an n x n x n cube, exactly-one-face cubes number 6(n-2)^2 = 6 x 4 = 24 when n = 4. Edge cubes (24, two faces) and corners (8) are different groups, which is where 8, 12, 16 come from.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-068",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Sunil starts from home and walks 5 km east, turns left and walks 3 km, turns left again and walks 5 km. How far and in which direction is he now from home?",
+  "options": [
+   "13 km north",
+   "3 km north",
+   "3 km south",
+   "5 km north"
+  ],
+  "answer": 1,
+  "why": "East 5 km, left turn means north 3 km, another left turn means west 5 km. The east and west legs cancel, leaving 3 km to the north of home. Left turns here are anticlockwise, so south is wrong.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-069",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Arun walks 6 km north, turns right and walks 8 km. How far is he from the starting point?",
+  "options": [
+   "10 km",
+   "14 km",
+   "12 km",
+   "2 km"
+  ],
+  "answer": 0,
+  "why": "North 6 km and east 8 km form the two legs of a right-angled triangle, so the straight distance is sqrt(36+64) = 10 km. Adding the legs (14 km) gives the path length, not the displacement.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-070",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Pointing to a boy, Seema says, \"He is the son of the only daughter of my father's mother.\" How is the boy related to Seema?",
+  "options": [
+   "Son",
+   "Brother",
+   "Cousin",
+   "Nephew"
+  ],
+  "answer": 2,
+  "why": "Seema's father's mother is her paternal grandmother, and her only daughter is Seema's paternal aunt. The aunt's son is Seema's cousin. 'Brother' is the slip of treating the grandmother's daughter as Seema's own mother.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-071",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: Some cats are dogs. Some dogs are birds. Conclusions: I. Some cats are birds. II. Some birds are dogs.",
+  "options": [
+   "Neither I nor II follows",
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow"
+  ],
+  "answer": 2,
+  "why": "Two 'some' statements share no definite overlap: the dogs that are cats may differ from the dogs that are birds, so I fails. 'Some dogs are birds' converts to 'some birds are dogs', so II follows. Only II.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-072",
+  "section": "A",
+  "topic": "apt6",
+  "q": "A girl walks 12 m north and then turns left and walks 5 m. How far is she from the start, and in which direction from the start is she?",
+  "options": [
+   "7 m north-west",
+   "13 m north-east",
+   "17 m north-west",
+   "13 m north-west"
+  ],
+  "answer": 3,
+  "why": "North 12 and west 5 make a right triangle with hypotenuse sqrt(144+25) = 13 m. She has moved north and west, so she is north-west of the start. Turning left from north faces west, not east.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-073",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the odd one out: 13, 17, 21, 23",
+  "options": [
+   "23",
+   "21",
+   "17",
+   "13"
+  ],
+  "answer": 1,
+  "why": "13, 17 and 23 are prime numbers, while 21 = 3 x 7 is composite.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-074",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Seema stands facing a large plane mirror and raises her right hand. Which hand does her image appear to raise?",
+  "options": [
+   "Right hand",
+   "Left hand",
+   "It depends on the mirror's size",
+   "Both hands"
+  ],
+  "answer": 1,
+  "why": "A plane mirror reverses left and right as seen from the object's side: the image of the raised right hand appears on the image's left side, so the image raises its left hand. Answering 'right' is the classic slip.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-075",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If DEAL is coded as MBFE, how is TRAIN coded?",
+  "options": [
+   "NIARU",
+   "UQZHM",
+   "USBJO",
+   "OJBSU"
+  ],
+  "answer": 3,
+  "why": "The word is reversed first and then every letter moves one step forward. DEAL -> LAED -> MBFE. TRAIN -> NIART -> OJBSU.",
+  "level": 3,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-rs-076",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What comes next in the series?  2, 3, 5, 7, 11, 13, ?",
+  "options": [
+   "19",
+   "18",
+   "15",
+   "17"
+  ],
+  "answer": 3,
+  "why": "These are consecutive prime numbers. After 13 the next prime is 17; 15 is divisible by 3 and 19 skips 17.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-077",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Six boys A, B, C, D, E and F sit in a row facing north. D and E sit next to each other. A sits somewhere to the left of C. C and D sit next to each other. A does not sit at either end. F sits immediately to the right of C. Who sits between the 2nd and 4th persons from the left?",
+  "options": [
+   "C",
+   "B",
+   "E",
+   "A"
+  ],
+  "answer": 2,
+  "why": "Using the clues, the unique left-to-right order is B, A, E, D, C, F. The person between 2nd and 4th from the left is 3rd from the left: E.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-078",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Which letter is 7th to the left of the 10th letter from the right end of the English alphabet?",
+  "options": [
+   "I",
+   "H",
+   "K",
+   "J"
+  ],
+  "answer": 3,
+  "why": "The 10th letter from the right is 27-10 = 17th from the left, i.e. Q. Seven places to its left is 17-7 = 10, which is J. Counting 7th as 6 steps gives K.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-079",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: Some p are q. All q are r. No r is s. Conclusions: I. Some p are r. II. No s is p.",
+  "options": [
+   "Only conclusion I follows",
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows"
+  ],
+  "answer": 0,
+  "why": "Some p are q and all q are r, so some p are r (I follows). No r is s, so those p are not s, but other p might be s, so 'no s is p' (II) is not certain. Only I.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-080",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If the letters of the word CAMPUS are arranged in alphabetical order, how many letters remain at the same position as in the original word?",
+  "options": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "answer": 3,
+  "why": "Alphabetical order of CAMPUS is A C M P S U. Comparing place by place with C A M P U S: 3rd letter M=M and 4th letter P=P are unchanged; the other four letters move. So 2 letters stay.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-081",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the next group:  AZB, CYD, EXF, GWH, ?",
+  "options": [
+   "IWJ",
+   "IVH",
+   "IVJ",
+   "JVI"
+  ],
+  "answer": 2,
+  "why": "In each group the first letters go A,C,E,G,I (step 2), the middle letters go backwards Z,Y,X,W,V, and the last letters go B,D,F,H,J (step 2). So the next group is IVJ.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-082",
+  "section": "A",
+  "topic": "apt6",
+  "q": "How many students passed an exam? Statement I: 60 percent of the class passed. Statement II: The class has more than 30 students.",
+  "options": [
+   "Neither statement helps even together",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements together are needed"
+  ],
+  "answer": 0,
+  "why": "I gives only a percentage and II gives only a range for the total, so neither fixes the number (e.g. 35 students with 21 passed, or 40 with 24). Even together the count is not unique.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-083",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What comes next in the series?  3, 7, 15, 31, 63, 127, ?",
+  "options": [
+   "256",
+   "254",
+   "253",
+   "255"
+  ],
+  "answer": 3,
+  "why": "Each term is double the previous term plus 1: 3x2+1=7, 7x2+1=15, 15x2+1=31, 31x2+1=63, 63x2+1=127, so next is 127x2+1 = 255. Simply doubling (254) misses the +1 step.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-084",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Statements: Some roses are flowers. All flowers are plants. Conclusions: I. Some roses are plants. II. All roses are plants.",
+  "options": [
+   "Only conclusion II follows",
+   "Both I and II follow",
+   "Neither I nor II follows",
+   "Only conclusion I follows"
+  ],
+  "answer": 3,
+  "why": "The roses that are flowers are also plants, so some roses are plants (I follows). We only know some roses are flowers, so we cannot claim all roses are plants (II fails). Only I.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-085",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five people V, W, X, Y and Z sit in a row facing north. Z sits at the extreme right end. Exactly one person sits between Y and Z. X sits immediately to the right of Y. V sits somewhere to the left of W. Who sits second from the right?",
+  "options": [
+   "V",
+   "X",
+   "Y",
+   "W"
+  ],
+  "answer": 1,
+  "why": "Using the clues, the unique left-to-right order is V, W, Y, X, Z. Second from the right is the 4th seat from the left, which is X. Counting from the wrong end is the classic slip.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-086",
+  "section": "A",
+  "topic": "apt6",
+  "q": "What is Ravi's age? Statement I: Ravi is 5 years older than Sita. Statement II: Sita is 20 years old.",
+  "options": [
+   "Both statements together are needed",
+   "Neither statement helps even together",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "why": "I links Ravi to Sita but gives no number. II gives Sita's age only. Together Ravi = 20 + 5 = 25, so both statements are needed.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-087",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a class of 40 students, Ravi's rank from the top is 12. What is his rank from the bottom?",
+  "options": [
+   "30",
+   "28",
+   "12",
+   "29"
+  ],
+  "answer": 3,
+  "why": "Rank from bottom = total - rank from top + 1 = 40 - 12 + 1 = 29. Using 40-12 = 28 is the off-by-one slip.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-088",
+  "section": "A",
+  "topic": "apt6",
+  "q": "In a survey of 100 people, 60 read newspaper A, 50 read B and 40 read C. 25 read A and B, 20 read B and C, 15 read A and C, and 10 read all three. How many read none?",
+  "options": [
+   "5",
+   "10",
+   "0",
+   "15"
+  ],
+  "answer": 2,
+  "why": "Union = 60+50+40 - (25+20+15) + 10 = 100. So nobody reads none: 100-100 = 0. Leaving out the +10 for all three gives 90 and a wrong 10.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-089",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Amit, Bina, Chetan and Divya are a doctor, a pilot, a teacher and a lawyer (not in that order). Amit is not the doctor or the lawyer. Bina is neither the pilot, the teacher nor the lawyer. Chetan is neither the lawyer nor the pilot. Divya is not the doctor. Who is the teacher?",
+  "options": [
+   "Divya",
+   "Amit",
+   "Bina",
+   "Chetan"
+  ],
+  "answer": 3,
+  "why": "Bina can only be the doctor. Chetan is then the teacher (not lawyer, pilot, or doctor). That leaves Amit the pilot and Divya the lawyer: Amit-pilot, Bina-doctor, Chetan-teacher, Divya-lawyer. The teacher is Chetan.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-090",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five friends A, B, C, D and E sit in a row facing north. Exactly one person sits between B and D. Exactly one person sits between B and C. C sits immediately to the right of A. Who sits in the middle?",
+  "options": [
+   "A",
+   "C",
+   "D",
+   "B"
+  ],
+  "answer": 3,
+  "why": "Using the clues, the unique left-to-right order is D, E, B, A, C. The middle (3rd) seat belongs to B.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-091",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Four friends Asha, Bela, Charu and Dev each like a different colour: red, blue, green and yellow. Asha does not like red or blue. Bela likes blue. Charu does not like green or red. Dev does not like yellow. Who likes yellow?",
+  "options": [
+   "Asha",
+   "Bela",
+   "Charu",
+   "Dev"
+  ],
+  "answer": 2,
+  "why": "Bela likes blue. Charu is not green or red and not blue, so Charu likes yellow. Then Asha has green and Dev has red. Answer: Charu. Choosing Asha ignores the clue about Charu.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-092",
+  "section": "A",
+  "topic": "apt6",
+  "q": "On which day of the week is the meeting? Statement I: It is after Tuesday but before Friday. Statement II: It is not on Wednesday.",
+  "options": [
+   "Both statements together are needed",
+   "Neither statement helps even together",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "why": "I leaves Wednesday or Thursday. II removes Wednesday but alone allows many days. Together only Thursday remains, so both are needed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-093",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Is the integer x even? Statement I: x + 3 is odd. Statement II: x is a multiple of 3.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements together are needed",
+   "Neither statement helps even together"
+  ],
+  "answer": 0,
+  "why": "x + 3 is odd only when x is even, so I alone answers 'yes'. Multiples of 3 can be even (6) or odd (9), so II does not help.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-094",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Find the odd group of letters: ACE, FHJ, KMO, PRU",
+  "options": [
+   "ACE",
+   "PRU",
+   "KMO",
+   "FHJ"
+  ],
+  "answer": 1,
+  "why": "In ACE, FHJ and KMO the letters are spaced by 2 places each (gaps 2,2). In PRU the gaps are 2 and 3, so PRU is the odd one.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-095",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Each letter of the word CODE is replaced by its mirror letter in the alphabet (A with Z, B with Y, C with X and so on). What is the resulting word?",
+  "options": [
+   "XLWV",
+   "ZLWV",
+   "XLVW",
+   "XMWV"
+  ],
+  "answer": 0,
+  "why": "The mirror of a letter with position p has position 27-p. C(3) -> X(24), O(15) -> L(12), D(4) -> W(23), E(5) -> V(22), giving XLWV. Shifting by one place gives wrong options like XLVW.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-096",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If PLANET is coded as ALPTEN, how is CASTLE coded?",
+  "options": [
+   "SACELT",
+   "TSACEL",
+   "CSALTE",
+   "SACETL"
+  ],
+  "answer": 0,
+  "why": "In PLANET the first half PLA is reversed to ALP and the second half NET is reversed to TEN. CASTLE splits into CAS and TLE, which reverse to SAC and ELT, so the code is SACELT.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-rs-097",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five friends P, Q, R, S and T scored different marks. Q scored more than R. R scored more than P. P scored more than S. S scored more than T. Who is the second from the bottom?",
+  "options": [
+   "T",
+   "S",
+   "R",
+   "P"
+  ],
+  "answer": 1,
+  "why": "The marks order from the top is Q > R > P > S > T. Second from the bottom is S. Counting from the top (R is 2nd) is the common mix-up.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-098",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Five boys A, B, C, D and E have different heights. A is taller than B but shorter than C. D is shorter than B but taller than E. Who is the shortest?",
+  "options": [
+   "D",
+   "E",
+   "B",
+   "A"
+  ],
+  "answer": 1,
+  "why": "The clues give the descending order C > A > B > D > E, so E is the shortest. D is the tempting wrong pick because D is only known to be shorter than B.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-099",
+  "section": "A",
+  "topic": "apt6",
+  "q": "Looking at a photograph, Raj says, \"Her mother is the wife of my father's only son.\" Whose photograph is it?",
+  "options": [
+   "Raj's mother",
+   "Raj's daughter",
+   "Raj's sister",
+   "Raj's wife"
+  ],
+  "answer": 1,
+  "why": "Raj's father's only son is Raj himself. The wife of Raj is the photo woman's mother, so the girl is Raj's daughter. Treating 'father's only son' as a brother leads to the wrong 'sister' or 'niece' answers.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-rs-100",
+  "section": "A",
+  "topic": "apt6",
+  "q": "If RAJIYA is coded as YARAJI, how is SHIVANI coded?",
+  "options": [
+   "NISIHVA",
+   "NISHVIA",
+   "NISHIVA",
+   "NIHSIVA"
+  ],
+  "answer": 2,
+  "why": "In RAJIYA the last two letters YA are moved to the front: YA+RAJI = YARAJI. Doing the same to SHIVANI gives NI+SHIVA = NISHIVA. The other options scramble the remaining letters.",
+  "level": 1,
+  "src": "cdac-sample"
+ }
+]

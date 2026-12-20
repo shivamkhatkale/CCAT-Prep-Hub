@@ -1,0 +1,242 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Program Constructs / 
+Control Statements in C
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Program Constructs / Control Statement in C
+• C statements for decision/selection
+• if...else 
+• switch...case
+• C statements for iteration (looping)
+• for 
+• while 
+• do...while 
+• C statements for jump 
+• break / continue
+• return
+• goto
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+if statement
+• Expression condition
+• true expression evaluates to nonzero value
+• false expression evaluates to zero value
+• Executes stmt1 if expression is true (not zero) When else is present executes stmt2 if expression is false 
+(zero)
+• expression may be built using relational or mathematical operators
+• { } braces are optional and used to group statements into block
+• More than one conditions may be checked simultaneously using Logical operators
+if ( expression )
+{
+stmt1_1
+stmt1_2…
+}
+if ( expression ) {
+stmt1_1
+stmt1_2…  }               
+else {
+stmt2_1
+stmt2_2… }
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+switch statement
+switch( expression ) 
+{ 
+case constant-expr1: 
+stmt
+... 
+break; 
+case constant-expr2: 
+stmt
+... 
+break; . . .
+default:
+stmt
+• Expression must be integer one
+• Used to select one of several paths to execute based on the value of an expression
+• break statement skips remaining statements in the switch structure and continues execution 
+at the statement following the closing brace.
+• default case is optional and executed if result of expression don’t match with any of the case 
+constants.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Switch case
+1.
+default clause is optional.
+2.
+case has be followed by integer constant
+3.
+It is necessary to use break statement as a last statement of each case.
+4.
+Break is one of jump statement.  It helps to move execution control forcefully out of switch/loop.
+5.
+if we do not include break statement as a last statement in switch execution, the control is given to 
+all next cases even though they are not satisfied.
+6.
+Duplicate case is not allowed
+7.
+Sequence of cases do not matter.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+goto statement
+• Jumps to statement label, must be within same function as the goto
+• Statement label is an identifier followed by a colon (:) 
+• Unstructured, and should be used rarely, and then only for forward jump 
+• Best use is to exit from nested loops or other structures where simple break won't work
+• Syntax:
+goto label_name; 
+..
+..
+label_name: C-statements
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Loop
+• Control statements used for repeating a set of instructions number of times is called as 
+“LOOP”.
+• Every loop has
+o Initialization statement
+o Terminating condition
+o Modification statement(Increment/Decrement)
+o Body of loop
+• The variable that is used in terminating condition is called as ‘loop variable’.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+while statement
+• Used to repeat a statement (or block) while an expression is true (not zero) 
+• Syntax
+initialization;
+while ( condition ) {
+stmt1; 
+stmt2;
+modification;
+}
+While Example:
+1.
+void main( )
+2.
+{
+3.
+int cnt = 1;
+/*Initialization*/
+4.
+while ( cnt <=10 ) /*condition*/
+5.
+{
+6.
+printf(“%d\n”,cnt);
+7.
+cnt++;
+/*modification*/
+8.
+}
+9.
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+for statement
+• Syntax :
+for (initialization;condition;modification)
+{
+stmt1;
+stmt2;
+}
+/*example*/
+for(cnt=1 ; cnt<=10 ; cnt++)
+{
+printf(“%d\n”,cnt);
+}
+1. Evaluates initialization expression, if present
+2. Evaluates condition expression, if present
+3. If condition is true (not zero) or omitted, executes stmt once and proceed to 
+next step; otherwise exits from loop
+4. Evaluates modification;
+5. Jump to step 2
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+do...while statement
+• Used to repeat a statement (or block) while an expression is true (not zero) 
+• do {
+stmt..
+initialization / modification;
+} while ( condition ); 
+• Similar to while except stmt always executes at least once - test for repeating done after 
+each time stmt is executed 
+Infinite loop
+• while(1){
+…
+}
+• for(j=0; ;j++) {
+…
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+break statement
+• It is a jump statement which can be used in switch / loop.
+• break statements helps to move execution control forcefully out of switch / loop
+• In for, while, and do...while loops, break exits from the lowest-level loop in which it occurs 
+• Used for early exit from loop, or for exiting a infinite loop 
+• Jump statements :
+• break
+- can be used inside switch or loop which helps to move execution control forcefully out of 
+loop/switch
+• return - can be used   inside function helps to move execution control forcefully back to calling function
+• continue: can be used only inside loop. Helps to move execution control forcefully to next iteration. 
+Whenever continue is encountered all c statements below continue are skipped from evaluation in current 
+iteration from.
+• goto: can be used to mark statements as label and jump to specific label definition with goto we can jump to 
+label definition which is in scope of current function.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+continue statement
+• The continue statement cause immediate loop iteration, skipping the rest of the loop statements 
+• Jumps to the loop test when used with while or do
+• Jumps to loop increment, then test when used with for
+• Does not exit the loop (unless next loop test is false)
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

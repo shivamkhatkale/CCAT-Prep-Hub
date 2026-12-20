@@ -1,0 +1,1612 @@
+[
+  {
+    "id": "B-os-001",
+    "section": "B",
+    "topic": "os2",
+    "q": "Arrange the following in decreasing order of access speed (fastest first).",
+    "options": [
+      "L1 cache, CPU registers, main memory (RAM), hard disk",
+      "CPU registers, main memory (RAM), L1 cache, hard disk",
+      "CPU registers, L1 cache, main memory (RAM), hard disk",
+      "Main memory (RAM), L1 cache, CPU registers, hard disk"
+    ],
+    "answer": 2,
+    "why": "Speed falls and capacity rises as you go down the hierarchy: registers, cache, RAM, disk. Registers sit inside the CPU, so the common slip of ranking cache above registers is wrong.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-002",
+    "section": "B",
+    "topic": "os2",
+    "q": "For a request of data, if the requested data is not present in the cache, it is called a ______.",
+    "options": [
+      "Cache miss",
+      "Cache hit",
+      "Spatial locality",
+      "Temporal locality"
+    ],
+    "answer": 0,
+    "why": "Data not found in the cache is a cache miss and must be fetched from the next level. Locality terms describe access patterns, not the outcome of one lookup; 'cache hit' is the opposite case.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-os-003",
+    "section": "B",
+    "topic": "os2",
+    "q": "Why is DMA faster than programmed I/O for transferring a large block of data?",
+    "options": [
+      "DMA transfers data directly using the CPU",
+      "DMA uses buffers inside the CPU registers",
+      "DMA raises an interrupt for every byte moved",
+      "DMA moves data between the device and memory without the CPU copying every word"
+    ],
+    "answer": 3,
+    "why": "A DMA controller takes over the bus and moves the whole block itself, interrupting the CPU only once at the end. In programmed I/O the CPU copies each word. Raising an interrupt per byte describes interrupt-driven I/O, not DMA.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-os-004",
+    "section": "B",
+    "topic": "os2",
+    "q": "When the address of the interrupt service routine is already known to the processor, the interrupt is called a ______ interrupt.",
+    "options": [
+      "Non-vectored",
+      "Maskable",
+      "Vectored",
+      "Non-maskable"
+    ],
+    "answer": 2,
+    "why": "A vectored interrupt supplies (or fixes) the address of its service routine, so the CPU jumps straight to it. Maskable/non-maskable describe whether the CPU may ignore the interrupt, a different property.",
+    "level": 2,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-os-005",
+    "section": "B",
+    "topic": "os2",
+    "q": "In which of the following I/O techniques is CPU utilisation the highest?",
+    "options": [
+      "Programmed (polling) I/O",
+      "Interrupt-driven I/O",
+      "DMA",
+      "All of them are equal"
+    ],
+    "answer": 2,
+    "why": "With DMA the controller transfers the whole block and the CPU is free to run other work. In polling the CPU waits in a loop, and in interrupt-driven I/O it still handles every word. The institute quiz key (C = DMA) is correct.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-006",
+    "section": "B",
+    "topic": "os2",
+    "q": "A cache has a hit time of 2 ns and a miss rate of 10%. Every miss costs an extra 100 ns beyond the hit time. What is the average memory access time?",
+    "options": [
+      "11.8 ns",
+      "10 ns",
+      "102 ns",
+      "12 ns"
+    ],
+    "answer": 3,
+    "why": "AMAT = hit time + miss rate x miss penalty = 2 + 0.1 x 100 = 12 ns. The tempting 11.8 ns comes from weighting the hit time by 0.9 and wrongly treating 100 ns as the whole miss time; 10 ns forgets the hit time.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-007",
+    "section": "B",
+    "topic": "os2",
+    "q": "A two-level cache: L1 hit time 1 ns with 10% miss rate; L2 hit time 10 ns with a local miss rate of 20%; main memory access 100 ns. What is the average memory access time?",
+    "options": [
+      "22 ns",
+      "4 ns",
+      "12 ns",
+      "3 ns"
+    ],
+    "answer": 1,
+    "why": "AMAT = 1 + 0.1 x (10 + 0.2 x 100) = 1 + 0.1 x 30 = 4 ns. The 22 ns trap forgets that the L2 miss rate only applies to the 10% of accesses that reach L2; 12 ns forgets the L2 miss rate entirely.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-008",
+    "section": "B",
+    "topic": "os2",
+    "q": "A 32-bit byte-addressable system has a direct-mapped cache of 16 KB with 32-byte blocks. How many tag bits does each cache line need?",
+    "options": [
+      "23",
+      "27",
+      "14",
+      "18"
+    ],
+    "answer": 3,
+    "why": "Blocks of 32 B need 5 offset bits; 16 KB / 32 B = 512 lines need 9 index bits; tag = 32 - 9 - 5 = 18. Forgetting the offset gives 23, forgetting the index gives 27.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-009",
+    "section": "B",
+    "topic": "os2",
+    "q": "A cache of 64 KB uses blocks of 64 bytes. How many cache lines does it have?",
+    "options": [
+      "64",
+      "1024",
+      "4096",
+      "512"
+    ],
+    "answer": 1,
+    "why": "Lines = cache size / block size = 65536 / 64 = 1024. The slip is mixing up the unit (KB vs bytes) or using a 128-byte block, which would give 512.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-010",
+    "section": "B",
+    "topic": "os2",
+    "q": "A 32 KB cache is 4-way set associative with 64-byte blocks, using 32-bit addresses. How many address bits select the set (index bits)?",
+    "options": [
+      "9",
+      "7",
+      "6",
+      "11"
+    ],
+    "answer": 1,
+    "why": "Lines = 32768/64 = 512, sets = 512/4 = 128 = 2^7, so 7 index bits. Nine bits is the direct-mapped answer (512 lines) and 6 is just the block-offset width.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-011",
+    "section": "B",
+    "topic": "os2",
+    "q": "When an interrupt request arrives, what does the CPU normally do first?",
+    "options": [
+      "Aborts the current instruction at once and discards the program counter",
+      "Ignores it until the running process terminates",
+      "Finishes the current instruction, saves the PC and status, then jumps to the interrupt service routine",
+      "Restarts the operating system"
+    ],
+    "answer": 2,
+    "why": "Interrupts are checked at instruction boundaries: the CPU completes the instruction, saves enough context to resume later and then runs the ISR. Discarding the PC would make resuming the program impossible.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-012",
+    "section": "B",
+    "topic": "os2",
+    "q": "In the usual hardware convention, what is the value of the mode bit in user mode and in kernel mode respectively?",
+    "options": [
+      "0 in user mode, 1 in kernel mode",
+      "1 in user mode, 0 in kernel mode",
+      "1 in both modes",
+      "0 in both modes"
+    ],
+    "answer": 1,
+    "why": "The standard convention is mode bit 0 = kernel (supervisor) and 1 = user. Students often reverse it because kernel 'feels' like the 1 (enabled) state. The institute quiz states user mode = 1.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-013",
+    "section": "B",
+    "topic": "os2",
+    "q": "Which mechanism does a user program use to request a service from the kernel, such as reading a file?",
+    "options": [
+      "A system call (trap / software interrupt)",
+      "A normal function call that jumps to a kernel address",
+      "A direct jump into kernel memory",
+      "A hardware interrupt raised by the disk"
+    ],
+    "answer": 0,
+    "why": "System calls are the controlled gateway: a trap switches the CPU to kernel mode and runs kernel code. User code cannot directly jump into kernel memory, and a disk interrupt comes from hardware, not from the program.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-014",
+    "section": "B",
+    "topic": "os2",
+    "q": "Which of the following instructions must be privileged (executable only in kernel mode)?",
+    "options": [
+      "Adding two registers",
+      "Loading a value from the program's own data",
+      "Branching to another instruction of the same program",
+      "Disabling interrupts"
+    ],
+    "answer": 3,
+    "why": "Instructions that can affect the whole system (disable interrupts, I/O port access, changing the mode bit) are privileged; ordinary arithmetic, loads and branches inside the program are safe in user mode. Executing a privileged instruction in user mode causes a trap.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-015",
+    "section": "B",
+    "topic": "os2",
+    "q": "A system in which the CPU time is shared among many interactive users using very short time slices is called a ______ system.",
+    "options": [
+      "Time-sharing",
+      "Batch",
+      "Single-user",
+      "Distributed"
+    ],
+    "answer": 0,
+    "why": "Time-sharing switches the CPU rapidly among users so each gets quick interactive response. Batch systems run jobs one after another without interaction; a distributed system spans several machines.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-016",
+    "section": "B",
+    "topic": "os2",
+    "q": "Which scheduling scheme is the most suitable for a real-time operating system?",
+    "options": [
+      "Round-robin",
+      "First-come-first-served",
+      "Pre-emptive scheduling",
+      "Random scheduling"
+    ],
+    "answer": 2,
+    "why": "Real-time tasks have deadlines, so a higher-priority task must be able to pre-empt a running one. FCFS can make an urgent task wait behind a long one, and round-robin ignores deadlines.",
+    "level": 1,
+    "src": "cdac-sample"
+  },
+  {
+    "id": "B-os-017",
+    "section": "B",
+    "topic": "os2",
+    "q": "A disk has an average seek time of 8 ms, rotates at 7200 rpm and takes 0.2 ms to transfer a block. What is the approximate average access time for one block?",
+    "options": [
+      "16.53 ms",
+      "8.2 ms",
+      "12.17 ms",
+      "12.37 ms"
+    ],
+    "answer": 3,
+    "why": "One rotation takes 60000/7200 = 8.33 ms, so average rotational latency is half of it = 4.17 ms. Access time = seek + latency + transfer = 8 + 4.17 + 0.2 = 12.37 ms. Using a full rotation gives 16.53 ms; leaving out latency gives 8.2 ms.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-018",
+    "section": "B",
+    "topic": "os2",
+    "q": "A program divides an integer by zero and the CPU raises an exception that the OS handles. This event is best classified as a ______.",
+    "options": [
+      "Hardware interrupt from an I/O device",
+      "Trap (synchronous exception) caused by the instruction itself",
+      "Software interrupt requested through a system call",
+      "Non-maskable interrupt from a power failure"
+    ],
+    "answer": 1,
+    "why": "Division by zero is detected while executing that very instruction, so it is a synchronous trap/exception. Device interrupts are asynchronous, and system calls are deliberate traps; a power failure is a hardware NMI.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-019",
+    "section": "B",
+    "topic": "os2",
+    "q": "In a write-back cache, what does the dirty bit of a line indicate?",
+    "options": [
+      "The line contains invalid data",
+      "The line has not been used recently",
+      "The line was modified in the cache and must be written to memory before it is replaced",
+      "The line is shared by two processors"
+    ],
+    "answer": 2,
+    "why": "Write-back caches delay memory updates; the dirty bit remembers that the cached copy is newer than memory. The valid bit (not dirty bit) marks invalid data, and recency is tracked by LRU bits.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-020",
+    "section": "B",
+    "topic": "os2",
+    "q": "Which of the following is NOT another name for the kernel mode of an operating system?",
+    "options": [
+      "Privileged mode",
+      "Supervisor mode",
+      "User mode",
+      "Monitor mode"
+    ],
+    "answer": 2,
+    "why": "Kernel mode is also called privileged, supervisor, monitor or system mode. User mode is the restricted opposite mode used for application programs.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-021",
+    "section": "B",
+    "topic": "os3",
+    "q": "How many times is \"Hi\" printed?",
+    "code": "#include <stdio.h>\n#include <unistd.h>\nint main(void) {\n    fork();\n    fork();\n    fork();\n    printf(\"Hi\\n\");\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "6",
+      "8",
+      "4",
+      "3"
+    ],
+    "answer": 1,
+    "why": "Each fork() doubles the number of processes, so three consecutive fork() calls give 2^3 = 8 processes and all 8 reach the printf. Students answer 6 (3 forks x 2) or 7 (counting only children).",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-022",
+    "section": "B",
+    "topic": "os3",
+    "q": "How many processes (including the original) execute the printf statement?",
+    "code": "#include <stdio.h>\n#include <unistd.h>\nint main(void) {\n    fork() && fork();\n    printf(\"X\\n\");\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "why": "In fork() && fork(), the first fork gives the parent a non-zero value and the child 0. The child short-circuits (no second fork) and the parent evaluates the second fork, creating one more process: 3 processes in total. Using 4 wrongly assumes both forks always run in every process.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-023",
+    "section": "B",
+    "topic": "os3",
+    "q": "Considering the short-circuit rule of the || operator, how many processes (including the original) execute the printf statement?",
+    "code": "#include <stdio.h>\n#include <unistd.h>\nint main(void) {\n    fork() || fork();\n    printf(\"X\\n\");\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "why": "fork() returns non-zero in the parent, so the parent short-circuits the || and runs no second fork; the child gets 0, so it evaluates the second fork and creates one more process. Total = parent + child + grandchild = 3, not 4.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-024",
+    "section": "B",
+    "topic": "os3",
+    "q": "How many processes (including the parent) exist after the loop finishes?",
+    "code": "for (int i = 0; i < 3; i++) {\n    if (fork() == 0)\n        break;\n}",
+    "noRun": true,
+    "options": [
+      "4",
+      "8",
+      "7",
+      "3"
+    ],
+    "answer": 0,
+    "why": "Each child breaks out immediately after its fork, so only the original parent keeps looping. The parent creates one child per iteration: 1 + 3 = 4 processes. The answer 8 would be correct only if children continued the loop as well.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-025",
+    "section": "B",
+    "topic": "os3",
+    "q": "How many processes (including the original) print a line?",
+    "code": "#include <stdio.h>\n#include <unistd.h>\nint main(void) {\n    if (fork() == 0)\n        fork();\n    printf(\"line\\n\");\n    return 0;\n}",
+    "noRun": true,
+    "options": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "why": "The original forks once; only the child (fork returns 0) enters the if and forks again. That gives original, child and grandchild: 3 processes, and each runs the printf. Saying 4 assumes the original also runs the inner fork.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-026",
+    "section": "B",
+    "topic": "os3",
+    "q": "After fork() succeeds, what does it return in the parent and in the child process?",
+    "options": [
+      "0 in the parent, child's PID in the child",
+      "1 in the parent, 0 in the child",
+      "Child's PID (positive) in the parent, 0 in the child",
+      "-1 in both processes"
+    ],
+    "answer": 2,
+    "why": "fork() returns the new child's process id to the parent and 0 to the child, which lets the program tell the two apart. -1 is returned only when fork() fails, and the parent/child values are often swapped by mistake.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-027",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which system call is used to create a new process in UNIX/Linux?",
+    "options": [
+      "CreateProcess()",
+      "exec()",
+      "fork()",
+      "wait()"
+    ],
+    "answer": 2,
+    "why": "fork() creates a copy of the calling process. CreateProcess() is the Windows API; exec() replaces the current process image rather than creating a new process; wait() only waits for a child.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-028",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which system call never fails?",
+    "options": [
+      "open()",
+      "fork()",
+      "None of them can fail",
+      "getpid()"
+    ],
+    "answer": 3,
+    "why": "getpid() simply returns the caller's id, with no resource to allocate, so it cannot fail. open() fails if the file is missing and fork() fails when the process table or memory is exhausted. The institute key (C = getpid) is correct.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-029",
+    "section": "B",
+    "topic": "os3",
+    "q": "A process is running and starts a disk read. Which transition happens?",
+    "options": [
+      "Running to Ready",
+      "Running to Terminated",
+      "Running to Waiting (blocked)",
+      "Ready to Running"
+    ],
+    "answer": 2,
+    "why": "Requesting I/O makes the process wait for the event, so it moves running to waiting. Running to ready happens on a time-slice expiry or pre-emption; students confuse the two because both take the process off the CPU.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-030",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which of the following is NOT stored in the Process Control Block (PCB)?",
+    "options": [
+      "Program counter and CPU register values",
+      "Process id and priority",
+      "The complete contents of the program's source file on disk",
+      "Memory-management information (base/limit or page table)"
+    ],
+    "answer": 2,
+    "why": "The PCB holds the execution context, state, pid, priority, memory-management and accounting information. The program's source file is not part of the PCB. Of these fields only the pid stays static during execution.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-031",
+    "section": "B",
+    "topic": "os3",
+    "q": "Each time slice a process runs 10 ms and the context switch overhead is 1 ms. What is the CPU utilisation (useful work)?",
+    "options": [
+      "90%",
+      "91.9%",
+      "100%",
+      "90.9%"
+    ],
+    "answer": 3,
+    "why": "Utilisation = useful time / total time = 10 / (10 + 1) = 0.909, i.e. 90.9%. Answering 90% divides by 10 + 1 wrongly as 1 - 1/10; 100% ignores that context switching is pure overhead.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-032",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which of the following is shared by all threads of the same process?",
+    "options": [
+      "Stack",
+      "Code, data and open files",
+      "Program counter",
+      "CPU register set"
+    ],
+    "answer": 1,
+    "why": "Threads share the code, global data, heap and open files of their process, but each has its own stack, program counter and registers so that it can execute independently.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-033",
+    "section": "B",
+    "topic": "os3",
+    "q": "Why is creating a thread usually cheaper than creating a process?",
+    "options": [
+      "Threads run on a separate CPU",
+      "Threads share the address space, so memory and resources need not be duplicated",
+      "Threads do not need a stack",
+      "Threads are not scheduled by the OS"
+    ],
+    "answer": 1,
+    "why": "A new process needs its own address space and PCB copies, while a thread only needs a stack, registers and a small control block inside the existing process. Threads still need a stack and can be scheduled by the kernel.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-034",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which statement about threads is FALSE?",
+    "options": [
+      "A thread is a lightweight process",
+      "A single CPU core can execute more than one thread at the same instant",
+      "A thread is the smallest unit of execution",
+      "Threads of a process share its code section"
+    ],
+    "answer": 1,
+    "why": "A single core runs one thread at a time and switches rapidly; true parallelism needs multiple cores. The institute key (D) is correct for this single-CPU view.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-035",
+    "section": "B",
+    "topic": "os3",
+    "q": "A child process finishes, but its parent has not yet called wait(). The child is now a ______ process.",
+    "options": [
+      "Orphan",
+      "Daemon",
+      "Zombie",
+      "Idle"
+    ],
+    "answer": 2,
+    "why": "A terminated process whose exit status has not been collected stays in the process table as a zombie. An orphan is the opposite case: the parent has terminated first and init adopts the child.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-036",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which IPC mechanism needs the processes to be related (parent and child) when created with the pipe() system call?",
+    "options": [
+      "Unnamed pipe",
+      "Shared memory segment",
+      "Message queue",
+      "Socket"
+    ],
+    "answer": 0,
+    "why": "An unnamed pipe is inherited through fork(), so only related processes can use it. Named pipes (FIFOs), shared memory, message queues and sockets can connect unrelated processes. The institute key is that the pipe command is limited to related processes.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-037",
+    "section": "B",
+    "topic": "os3",
+    "q": "Which IPC method is the fastest once it has been set up, because the kernel is not involved in each data transfer?",
+    "options": [
+      "Pipe",
+      "Message passing through the kernel",
+      "Signals",
+      "Shared memory"
+    ],
+    "answer": 3,
+    "why": "After the shared segment is mapped, processes read and write it like normal memory with no system call per access. Pipes and kernel message passing copy data through the kernel on every send and receive.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-038",
+    "section": "B",
+    "topic": "os3",
+    "q": "In Unix, a parent calls fork(), and the child immediately calls exec() to run another program. What happens to the child's process id after exec()?",
+    "options": [
+      "A new pid is allocated",
+      "It becomes 0",
+      "It stays the same; only the program image is replaced",
+      "It becomes the parent's pid"
+    ],
+    "answer": 2,
+    "why": "exec() loads a new program into the existing process: pid and PCB stay, but code, data, heap and stack are replaced. Students think exec() creates a new process, which is what fork() does.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-039",
+    "section": "B",
+    "topic": "os3",
+    "q": "In the five-state process model, which transition can occur only in a PRE-EMPTIVE scheduler?",
+    "options": [
+      "Running to Ready",
+      "Running to Waiting",
+      "Waiting to Ready",
+      "Running to Terminated"
+    ],
+    "answer": 0,
+    "why": "A pre-emptive scheduler can take the CPU from a running process (time-slice end or higher-priority arrival) and put it back to ready. Blocking for I/O and exiting happen voluntarily in any scheduler.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-040",
+    "section": "B",
+    "topic": "os3",
+    "q": "What does the dispatcher do?",
+    "options": [
+      "Selects which job to load from disk into memory",
+      "Compiles the program",
+      "Allocates disk blocks to files",
+      "Gives control of the CPU to the process chosen by the short-term scheduler by restoring its context"
+    ],
+    "answer": 3,
+    "why": "The dispatcher performs the actual switch: it saves and restores context and jumps to the process. The scheduler decides who runs; the job scheduler decides which jobs enter memory.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-041",
+    "section": "B",
+    "topic": "os4",
+    "q": "Three processes arrive at time 0 in the order P1, P2, P3 with burst times 24, 3 and 3 ms. Using FCFS, what is the average waiting time?",
+    "options": [
+      "17 ms",
+      "27 ms",
+      "3 ms",
+      "10 ms"
+    ],
+    "answer": 0,
+    "why": "Gantt: P1(0-24) | P2(24-27) | P3(27-30). Waiting times: 0, 24, 27; turnaround times: 24, 27, 30. The average waiting time is 17 ms. The average turnaround (27 ms) is the common confusion; running the short jobs first would give only 3 ms, which is why FCFS suffers from the convoy effect.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-042",
+    "section": "B",
+    "topic": "os4",
+    "q": "FCFS scheduling of processes (arrival, burst): P1 (0, 5), P2 (2, 3), P3 (4, 2), P4 (20, 4). What is the average turnaround time?",
+    "options": [
+      "1.75 ms",
+      "11.75 ms",
+      "5.25 ms",
+      "5 ms"
+    ],
+    "answer": 2,
+    "why": "Gantt: P1(0-5) | P2(5-8) | P3(8-10) | P4(20-24). Waiting times: 0, 3, 4, 0; turnaround times: 5, 6, 6, 4. The CPU is idle from 10 to 20, so P4 starts at its arrival. Average turnaround = 5.25 ms (completion minus arrival). Averaging waiting times (1.75 ms) or raw completion times gives the wrong metric.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-043",
+    "section": "B",
+    "topic": "os4",
+    "q": "Non-preemptive SJF with (arrival, burst): P1 (0, 7), P2 (2, 4), P3 (4, 1), P4 (5, 4). What is the average waiting time?",
+    "options": [
+      "4 ms",
+      "3 ms",
+      "4.75 ms",
+      "8 ms"
+    ],
+    "answer": 0,
+    "why": "Gantt: P1(0-7) | P3(7-8) | P2(8-12) | P4(12-16). Waiting times: 0, 6, 3, 7; turnaround times: 7, 10, 4, 11. Average waiting = 4 ms. After P1 ends at 7, P3 (burst 1) runs, then P2 and P4 (both 4, P2 arrived first). The preemptive SRTF value would be 3 ms, the typical trap.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-044",
+    "section": "B",
+    "topic": "os4",
+    "q": "Using SRTF (preemptive SJF) with (arrival, burst): P1 (0, 7), P2 (2, 4), P3 (4, 1), P4 (5, 4). What is the average waiting time?",
+    "options": [
+      "4 ms",
+      "7 ms",
+      "3 ms",
+      "5 ms"
+    ],
+    "answer": 2,
+    "why": "Gantt: P1(0-2) | P2(2-4) | P3(4-5) | P2(5-7) | P4(7-11) | P1(11-16). Waiting times: 9, 1, 0, 2; turnaround times: 16, 5, 1, 6. Average waiting = 3 ms. P1 is preempted at time 2 and P2 at 4. Non-preemptive SJF would give 4 ms, and the turnaround average (7 ms) is the other confusion.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-045",
+    "section": "B",
+    "topic": "os4",
+    "q": "Round robin with time quantum 2 ms. Arrivals and bursts: P1 (0, 5), P2 (1, 3), P3 (2, 1), P4 (3, 2). A process arriving exactly when a quantum expires joins the queue before the preempted one. What is the average waiting time?",
+    "options": [
+      "7.25 ms",
+      "4 ms",
+      "4.5 ms",
+      "5 ms"
+    ],
+    "answer": 2,
+    "why": "Gantt: P1(0-2) | P2(2-4) | P3(4-5) | P1(5-7) | P4(7-9) | P2(9-10) | P1(10-11). Waiting times: 6, 6, 2, 4; turnaround times: 11, 9, 3, 6. Average waiting = 4.5 ms. The average turnaround (7.25 ms) is the usual wrong pick; FCFS would give 4 ms.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-046",
+    "section": "B",
+    "topic": "os4",
+    "q": "Round robin, quantum 2 ms. P1, P2, P3 all arrive at 0 with bursts 6, 4 and 2 ms. At what time does P1 finish?",
+    "options": [
+      "10 ms",
+      "12 ms",
+      "8 ms",
+      "6 ms"
+    ],
+    "answer": 1,
+    "why": "Gantt: P1(0-2) | P2(2-4) | P3(4-6) | P1(6-8) | P2(8-10) | P1(10-12). Waiting times: 6, 6, 4; turnaround times: 12, 10, 6. P1 finishes at its completion time because the CPU is never idle and it is the longest job: 12 ms equals the total burst. Answering 6 ms forgets that other processes interleave.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-047",
+    "section": "B",
+    "topic": "os4",
+    "q": "Round robin is applied to P1 (10 ms), P2 (4 ms) and P3 (6 ms), all arriving at time 0 in that order. The time quantum is 100 ms. What is the average waiting time?",
+    "options": [
+      "8 ms",
+      "4.67 ms",
+      "14.67 ms",
+      "6.67 ms"
+    ],
+    "answer": 0,
+    "why": "Gantt: P1(0-10) | P2(10-14) | P3(14-20). Waiting times: 0, 10, 14; turnaround times: 10, 14, 20. A quantum larger than every burst makes round robin behave exactly like FCFS, giving 8 ms. SJF would give 4.67 ms, which is a different algorithm. The institute quiz states a very large quantum is equivalent to FCFS.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-048",
+    "section": "B",
+    "topic": "os4",
+    "q": "Non-preemptive priority scheduling (smaller number = higher priority), all arriving at 0. (burst, priority): P1 (10, 3), P2 (1, 1), P3 (2, 4), P4 (1, 5), P5 (5, 2). What is the average waiting time?",
+    "options": [
+      "12 ms",
+      "9.6 ms",
+      "8.2 ms",
+      "3.2 ms"
+    ],
+    "answer": 2,
+    "why": "Gantt: P2(0-1) | P5(1-6) | P1(6-16) | P3(16-18) | P4(18-19). Waiting times: 6, 0, 16, 18, 1; turnaround times: 16, 1, 18, 19, 6. Average waiting = 8.2 ms. Running in P1..P5 order (FCFS, 9.6 ms) or by shortest burst (3.2 ms) are the traps.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-049",
+    "section": "B",
+    "topic": "os4",
+    "q": "Preemptive priority scheduling (smaller number = higher priority). (arrival, burst, priority): P1 (0, 6, 2), P2 (1, 4, 1), P3 (2, 2, 3), P4 (3, 3, 1); equal priorities are served in arrival order. What is the average turnaround time?",
+    "options": [
+      "9.5 ms",
+      "5 ms",
+      "6 ms",
+      "8.75 ms"
+    ],
+    "answer": 3,
+    "why": "Gantt: P1(0-1) | P2(1-5) | P4(5-8) | P1(8-13) | P3(13-15). Waiting times: 7, 0, 11, 2; turnaround times: 13, 4, 13, 5. Average turnaround = 8.75 ms. P2 preempts P1 at time 1, P4 waits for P2 because of equal priority. The non-preemptive schedule would give a turnaround average of 9.5 ms.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-050",
+    "section": "B",
+    "topic": "os4",
+    "q": "Under SRTF, processes (arrival, burst): P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5). What is the average waiting time?",
+    "options": [
+      "6.5 ms",
+      "7.75 ms",
+      "8.75 ms",
+      "13 ms"
+    ],
+    "answer": 0,
+    "why": "Gantt: P1(0-1) | P2(1-5) | P4(5-10) | P1(10-17) | P3(17-26). Waiting times: 9, 0, 15, 2; turnaround times: 17, 4, 24, 7. Average waiting = 6.5 ms. Plain non-preemptive SJF (7.75 ms) does not preempt P1 when P2 arrives; FCFS gives 8.75 ms.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-051",
+    "section": "B",
+    "topic": "os4",
+    "q": "Round robin with quantum 3 ms. Processes (arrival, burst): P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5), where a new arrival is queued before a preempted process. What is the response time (first run minus arrival) of P4?",
+    "options": [
+      "13 ms",
+      "6 ms",
+      "9 ms",
+      "3 ms"
+    ],
+    "answer": 1,
+    "why": "Gantt: P1(0-3) | P2(3-6) | P3(6-9) | P4(9-12) | P1(12-15) | P2(15-16) | P3(16-19) | P4(19-21) | P1(21-23) | P3(23-26). Waiting times: 15, 11, 15, 13; turnaround times: 23, 15, 24, 18. P4 first gets the CPU at time 9 so its response time is 6 ms; its total waiting time (13 ms) is larger because it also waits after its first run.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-052",
+    "section": "B",
+    "topic": "os4",
+    "q": "Non-preemptive SJF with (arrival, burst): P1 (0, 9), P2 (1, 4), P3 (2, 1). What is the waiting time of P3?",
+    "options": [
+      "0 ms",
+      "7 ms",
+      "2 ms",
+      "13 ms"
+    ],
+    "answer": 1,
+    "why": "Gantt: P1(0-9) | P3(9-10) | P2(10-14). Waiting times: 0, 9, 7; turnaround times: 9, 13, 8. P1 cannot be preempted, so P3 waits from its arrival at 2 until P1 ends at 9: 7 ms. Under SRTF P3 would wait 0 ms.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-053",
+    "section": "B",
+    "topic": "os4",
+    "q": "Four processes arrive together with bursts P1 = 4, P2 = 3, P3 = 5, P4 = 2 ms. What is the average waiting time under SJF?",
+    "options": [
+      "5.75 ms",
+      "7.5 ms",
+      "4.5 ms",
+      "4 ms"
+    ],
+    "answer": 3,
+    "why": "Gantt: P4(0-2) | P2(2-5) | P1(5-9) | P3(9-14). Waiting times: 5, 2, 9, 0; turnaround times: 9, 5, 14, 2. Order P4, P2, P1, P3 gives an average waiting of 4 ms. FCFS (P1 first) gives 5.75 ms; 7.5 ms is the turnaround average.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-054",
+    "section": "B",
+    "topic": "os4",
+    "q": "The convoy effect, where many short processes wait behind one long CPU-bound process, is typical of which scheduling algorithm?",
+    "options": [
+      "Round robin",
+      "SRTF",
+      "FCFS",
+      "Priority with aging"
+    ],
+    "answer": 2,
+    "why": "In non-preemptive FCFS a long CPU-bound process holds the CPU and every short job queues behind it, which is the convoy effect. Round robin limits how long one process can hold the CPU. The institute quiz offered only Priority/SRTF/SNTF and keyed 'none of the above', which agrees: the effect belongs to FCFS.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-055",
+    "section": "B",
+    "topic": "os4",
+    "q": "Which scheduling algorithm gives the minimum average waiting time for a set of processes that all arrive together?",
+    "options": [
+      "FCFS",
+      "Shortest Job First (SJF)",
+      "Round robin",
+      "Priority scheduling"
+    ],
+    "answer": 1,
+    "why": "SJF is provably optimal for average waiting time because short jobs finish first and delay fewer others. FCFS suffers from the convoy effect and round robin adds waiting by interleaving.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-056",
+    "section": "B",
+    "topic": "os4",
+    "q": "Which scheduling algorithm can cause starvation of long processes?",
+    "options": [
+      "First Come First Served",
+      "Round Robin",
+      "Shortest Job First",
+      "None of these"
+    ],
+    "answer": 2,
+    "why": "A steady stream of shorter jobs can keep postponing a long job indefinitely in SJF/SRTF. FCFS and round robin guarantee that each process eventually gets the CPU.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-057",
+    "section": "B",
+    "topic": "os4",
+    "q": "Which technique is used to prevent starvation in priority scheduling?",
+    "options": [
+      "Increasing the time quantum",
+      "Using only non-preemptive mode",
+      "Reducing the number of processes in memory",
+      "Aging - gradually increasing the priority of waiting processes"
+    ],
+    "answer": 3,
+    "why": "Aging raises the priority of a process the longer it waits, so low-priority processes eventually run. A bigger quantum does not stop a high-priority process from continuing to be chosen.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-058",
+    "section": "B",
+    "topic": "os4",
+    "q": "Which of the following is NOT a CPU scheduling criterion?",
+    "options": [
+      "Waiting time",
+      "CPU burst time",
+      "Response time",
+      "Turnaround time"
+    ],
+    "answer": 1,
+    "why": "Burst time is a property of the process, while waiting, response and turnaround times (plus throughput and CPU utilisation) measure how good a schedule is. The institute key (C) is correct.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-059",
+    "section": "B",
+    "topic": "os4",
+    "q": "In which transition does a pre-emptive scheduling decision take place?",
+    "options": [
+      "Running to Terminated",
+      "Running to Waiting",
+      "Waiting to Ready (a new, possibly more important process becomes ready)",
+      "None of these"
+    ],
+    "answer": 2,
+    "why": "Non-preemptive scheduling decides only when the running process terminates or blocks; pre-emptive scheduling additionally decides when a process becomes ready, because it might preempt the running one. The institute key (waiting to ready) is correct.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-060",
+    "section": "B",
+    "topic": "os4",
+    "q": "Two threads each execute counter = counter + 1 a thousand times on a shared global counter without any lock. The final value is sometimes less than 2000. This situation is called a ______.",
+    "options": [
+      "Race condition",
+      "Deadlock",
+      "Starvation",
+      "Livelock"
+    ],
+    "answer": 0,
+    "why": "The read-modify-write sequence is not atomic, so two increments can read the same old value and one update is lost. The program never blocks, so it is not deadlock.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-061",
+    "section": "B",
+    "topic": "os4",
+    "q": "Which of the following is NOT a requirement of a correct solution to the critical section problem?",
+    "options": [
+      "Mutual exclusion",
+      "Progress",
+      "Bounded waiting",
+      "Equal execution time for all processes"
+    ],
+    "answer": 3,
+    "why": "A correct solution needs mutual exclusion, progress and bounded waiting. Nothing requires processes to run for equal time.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-062",
+    "section": "B",
+    "topic": "os4",
+    "q": "What does the P (wait) operation on a counting semaphore do when the semaphore value is 0?",
+    "options": [
+      "It sets the value to -1 and continues",
+      "It resets the semaphore to 1",
+      "It terminates the calling process",
+      "The calling process blocks until another process performs V (signal)"
+    ],
+    "answer": 3,
+    "why": "wait() decrements the value; if no resource is available (value would drop below 0) the caller is blocked in the semaphore queue. It does not skip ahead or kill the process.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-063",
+    "section": "B",
+    "topic": "os4",
+    "q": "A counting semaphore starts at 3. Five P (wait) operations are executed, none followed by V. How many processes are blocked and what is the semaphore value (value counts waiting processes as negative)?",
+    "options": [
+      "2 blocked, value -2",
+      "5 blocked, value 3",
+      "3 blocked, value 0",
+      "0 blocked, value -2"
+    ],
+    "answer": 0,
+    "why": "The first three waits take the value to 0, and each of the remaining two waits blocks and drops the value to -1 and -2. A negative value of -n means n processes are blocked.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-064",
+    "section": "B",
+    "topic": "os4",
+    "q": "A binary semaphore initialised to 1 protects a critical section. A programmer mistakenly initialises it to 0. What happens?",
+    "options": [
+      "Mutual exclusion is violated",
+      "Every process blocks at wait() and none ever enters the critical section",
+      "Two processes enter at once",
+      "The semaphore automatically resets to 1"
+    ],
+    "answer": 1,
+    "why": "With value 0 the first wait() blocks, and since no process is inside to signal, they all wait forever. Mutual exclusion is not violated; it is progress that fails.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-065",
+    "section": "B",
+    "topic": "os4",
+    "q": "In the bounded-buffer producer-consumer solution with semaphores empty (initial N), full (initial 0) and mutex (initial 1), what happens if the producer performs wait(mutex) BEFORE wait(empty)?",
+    "options": [
+      "The consumer overwrites items",
+      "Deadlock is possible when the buffer is full",
+      "The buffer overflows",
+      "Nothing changes"
+    ],
+    "answer": 1,
+    "why": "If the buffer is full, the producer takes the mutex and then blocks on empty while still holding the mutex; the consumer cannot get the mutex to consume and free a slot, so both wait forever. Swapping the order of wait calls is a classic bug.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-066",
+    "section": "B",
+    "topic": "os4",
+    "q": "In the producer-consumer problem with a buffer of N slots, what are the correct initial values of the semaphores empty, full and mutex?",
+    "options": [
+      "empty = N, full = 0, mutex = 1",
+      "empty = 0, full = N, mutex = 1",
+      "empty = N, full = N, mutex = 0",
+      "empty = 1, full = 0, mutex = N"
+    ],
+    "answer": 0,
+    "why": "empty counts free slots (initially all N), full counts filled slots (initially 0) and mutex is a binary semaphore for mutual exclusion on the buffer (1). Swapping empty and full would make the producer block immediately.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-067",
+    "section": "B",
+    "topic": "os4",
+    "q": "A mutex object has two states. Which are they?",
+    "options": [
+      "Ready and running",
+      "Locked and unlocked",
+      "Full and empty",
+      "Open and closed ports"
+    ],
+    "answer": 1,
+    "why": "A mutex is either locked (held by one thread) or unlocked, and only the owner should unlock it. The institute notes use mutex for exclusive access.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-068",
+    "section": "B",
+    "topic": "os4",
+    "q": "Which synchronisation tool should be used when a resource has several identical instances that can be used by more than one process at a time?",
+    "options": [
+      "Binary semaphore",
+      "Counting (classic) semaphore",
+      "Mutex",
+      "Spinlock only"
+    ],
+    "answer": 1,
+    "why": "A counting semaphore initialised to the number of instances admits that many processes; binary semaphores and mutexes allow only one at a time. The institute key is the classic semaphore.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-069",
+    "section": "B",
+    "topic": "os4",
+    "q": "Two processes use the lock variable approach: while (lock == 1); lock = 1; <critical section>; lock = 0; with no atomic test-and-set. Which property can fail?",
+    "options": [
+      "Bounded waiting only",
+      "Progress only",
+      "None, the scheme is correct",
+      "Mutual exclusion"
+    ],
+    "answer": 3,
+    "why": "Both processes can read lock == 0 before either writes 1, so both enter the critical section. The check and the set must be one atomic action (such as test-and-set).",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-070",
+    "section": "B",
+    "topic": "os4",
+    "q": "Round robin, time quantum 4 ms; a newly arrived process is queued before the preempted one. Processes (arrival, burst): P1 (0, 9), P2 (2, 5), P3 (3, 7), P4 (6, 3). What is the average turnaround time?",
+    "options": [
+      "12.75 ms",
+      "14.25 ms",
+      "18.75 ms",
+      "11.75 ms"
+    ],
+    "answer": 2,
+    "why": "Gantt: P1(0-4) | P2(4-8) | P3(8-12) | P1(12-16) | P4(16-19) | P2(19-20) | P3(20-23) | P1(23-24). Waiting times: 15, 13, 13, 10; turnaround times: 24, 18, 20, 13. Average turnaround = 18.75 ms (completion minus arrival). The average waiting time (12.75 ms) is the metric most often confused with it; FCFS would give 14.25 ms.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-071",
+    "section": "B",
+    "topic": "os5",
+    "q": "A system has 32-bit logical addresses, 4 KB pages and a single-level page table with 4-byte entries. What is the size of one process's page table?",
+    "options": [
+      "1 MB",
+      "4 MB",
+      "16 MB",
+      "4 KB"
+    ],
+    "answer": 1,
+    "why": "Number of entries = 2^20 = 1,048,576 (one per page); size = 2^20 x 4 B = 4 MB. Forgetting the 4-byte entry size gives 1 MB; 4 KB is just the page size.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-072",
+    "section": "B",
+    "topic": "os5",
+    "q": "Page size is 1 KB. A process's page table maps pages 0, 1, 2, 3 to frames 5, 2, 7, 1 respectively. What physical address corresponds to logical address 2348?",
+    "options": [
+      "7468",
+      "2348",
+      "7168",
+      "1324"
+    ],
+    "answer": 0,
+    "why": "Page = 2348 // 1024 = 2, offset = 2348 % 1024 = 300. Page 2 is in frame 7, so physical = 7 x 1024 + 300 = 7468. Using the page number instead of the frame number gives 2348.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-073",
+    "section": "B",
+    "topic": "os5",
+    "q": "A 32-bit address space uses 4 KB pages and a two-level page table where each second-level table fits exactly in one page and PTEs are 4 bytes. How many bits index the outer (first-level) table?",
+    "options": [
+      "12",
+      "20",
+      "8",
+      "10"
+    ],
+    "answer": 3,
+    "why": "Offset = 12 bits, leaving 20 bits for page number. A page holds 4096/4 = 1024 entries, so the inner index uses 10 bits and the outer index gets the remaining 20 - 10 = 10 bits. Answering 12 confuses it with the offset.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-074",
+    "section": "B",
+    "topic": "os5",
+    "q": "A process needs 72,766 bytes of memory and the page size is 2,048 bytes. How many bytes of internal fragmentation occur in its last page?",
+    "options": [
+      "962",
+      "1086",
+      "2048",
+      "0"
+    ],
+    "answer": 0,
+    "why": "72766 / 2048 = 35.5, so 36 pages are needed: 36 x 2048 = 73728 bytes; wasted = 73728 - 72766 = 962. The remainder 1086 is the used part of the last page, not the waste.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-075",
+    "section": "B",
+    "topic": "os5",
+    "q": "TLB lookup takes 20 ns, a memory access takes 100 ns and the TLB hit ratio is 80%. With a single-level page table, what is the effective access time?",
+    "options": [
+      "136 ns",
+      "120 ns",
+      "220 ns",
+      "140 ns"
+    ],
+    "answer": 3,
+    "why": "Hit: 20 + 100 = 120 ns. Miss: 20 + 100 (page table) + 100 (data) = 220 ns. EAT = 0.8 x 120 + 0.2 x 220 = 140 ns. Forgetting the TLB lookup time on a miss gives 136 ns; quoting only the hit time gives 120 ns.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-076",
+    "section": "B",
+    "topic": "os5",
+    "q": "Memory access time is 200 ns and a page fault takes 8 ms to service. If the page-fault rate is 1 in 1000 accesses, what is the effective access time?",
+    "options": [
+      "8200 ns",
+      "8199.8 ns",
+      "8000 ns",
+      "200 ns"
+    ],
+    "answer": 1,
+    "why": "EAT = (1 - p) x 200 + p x 8,000,000 = 199.8 + 8000 = 8199.8 ns (8 ms = 8,000,000 ns). Mixing units (ms vs ns) or taking only the fault term gives 8000 ns.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-077",
+    "section": "B",
+    "topic": "os5",
+    "q": "How many page faults occur with FIFO replacement and 3 frames (initially empty) for the reference string 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1?",
+    "options": [
+      "15",
+      "12",
+      "9",
+      "16"
+    ],
+    "answer": 0,
+    "why": "Simulation with 3 frames gives FIFO = 15, LRU = 12 and Optimal = 9 faults (every fault counted, including the first fills). Confusing the policies gives another of these values; 'fills do not count' gives one fewer.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-078",
+    "section": "B",
+    "topic": "os5",
+    "q": "How many page faults occur with LRU replacement and 3 frames (initially empty) for the reference string 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1?",
+    "options": [
+      "15",
+      "12",
+      "9",
+      "13"
+    ],
+    "answer": 1,
+    "why": "Simulation with 3 frames gives FIFO = 15, LRU = 12 and Optimal = 9 faults (every fault counted, including the first fills). Confusing the policies gives another of these values; 'fills do not count' gives one fewer.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-079",
+    "section": "B",
+    "topic": "os5",
+    "q": "How many page faults occur with Optimal replacement and 3 frames (initially empty) for the reference string 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1?",
+    "options": [
+      "15",
+      "12",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "why": "Simulation with 3 frames gives FIFO = 15, LRU = 12 and Optimal = 9 faults (every fault counted, including the first fills). Confusing the policies gives another of these values; 'fills do not count' gives one fewer.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-080",
+    "section": "B",
+    "topic": "os5",
+    "q": "FIFO replacement runs on the reference string 1 2 3 4 1 2 5 1 2 3 4 5. How many faults occur with 3 frames and with 4 frames respectively?",
+    "options": [
+      "9 and 10",
+      "10 and 9",
+      "10 and 8",
+      "9 and 8"
+    ],
+    "answer": 0,
+    "why": "FIFO gives 9 faults with 3 frames but 10 with 4 frames: more memory produced more faults, which is Belady's anomaly. The 'more frames = fewer faults' assumption gives the reverse ordering; LRU is a stack algorithm and never shows the anomaly.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-081",
+    "section": "B",
+    "topic": "os5",
+    "q": "LRU replacement is used on the reference string 1 2 3 4 2 1 5 6 2 1 2 3 7 6 3 2 1 2 3 6. How many page faults occur with 4 frames?",
+    "options": [
+      "14",
+      "10",
+      "15",
+      "8"
+    ],
+    "answer": 1,
+    "why": "Simulating LRU: 10 faults with 4 frames (and 15 with 3). FIFO gives 14 and Optimal 8; the 3-frame count 15 is the off-by-one-frame trap.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-082",
+    "section": "B",
+    "topic": "os5",
+    "q": "Which of the following page replacement algorithms can suffer from Belady's anomaly?",
+    "options": [
+      "FIFO",
+      "LRU",
+      "Optimal",
+      "All of them"
+    ],
+    "answer": 0,
+    "why": "FIFO is not a stack algorithm, so adding frames can increase faults (3 frames: 9 faults, 4 frames: 10 faults on 1 2 3 4 1 2 5 1 2 3 4 5). LRU and Optimal are stack algorithms and never show the anomaly.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-083",
+    "section": "B",
+    "topic": "os5",
+    "q": "A process spends more time swapping pages in and out than executing instructions. This condition is called ______.",
+    "options": [
+      "Fragmentation",
+      "Starvation",
+      "Aliasing",
+      "Thrashing"
+    ],
+    "answer": 3,
+    "why": "Thrashing occurs when the combined working sets exceed available frames, so page faults dominate and CPU utilisation collapses. Fragmentation is wasted memory, not excessive paging.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-084",
+    "section": "B",
+    "topic": "os5",
+    "q": "A segment table has (base, limit): segment 0 = (1000, 400), segment 1 = (6400, 400), segment 2 = (4300, 1100). What happens when the CPU generates the logical address (2, 1200) (segment, offset)?",
+    "options": [
+      "Physical address 5500",
+      "Physical address 5200",
+      "A trap (addressing error) because offset 1200 exceeds the limit 1100",
+      "Physical address 1200"
+    ],
+    "answer": 2,
+    "why": "The offset must be less than the limit of the segment. 1200 >= 1100, so the hardware traps to the OS. Adding the base (4300 + 1200 = 5500) without the limit check is the trap.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-085",
+    "section": "B",
+    "topic": "os5",
+    "q": "Using the segment table segment 0 = (base 1000, limit 400), segment 1 = (6400, 400), segment 2 = (4300, 1100), what is the physical address of logical address (2, 53)?",
+    "options": [
+      "1053",
+      "6453",
+      "4353",
+      "53"
+    ],
+    "answer": 2,
+    "why": "Physical address = base of segment 2 + offset = 4300 + 53 = 4353 (53 < limit 1100, so the access is legal). Using another segment's base is the common slip.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-086",
+    "section": "B",
+    "topic": "os5",
+    "q": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+    "options": [
+      "Pre-emption",
+      "Mutual exclusion",
+      "Hold and wait",
+      "Circular wait"
+    ],
+    "answer": 0,
+    "why": "The four conditions are mutual exclusion, hold and wait, no pre-emption and circular wait. Pre-emption of resources (the opposite of 'no pre-emption') would break deadlock. The institute notes list these four.",
+    "level": 1,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-087",
+    "section": "B",
+    "topic": "os5",
+    "q": "Banker's algorithm is used for deadlock ______.",
+    "options": [
+      "Avoidance",
+      "Prevention",
+      "Recovery",
+      "Ignoring"
+    ],
+    "answer": 0,
+    "why": "Banker's algorithm checks, before granting a request, that the resulting state is safe, which is deadlock avoidance (it can also be used for detection). The institute quiz key lists 'detection' for this question, but avoidance is the standard answer.",
+    "level": 2,
+    "src": "institute"
+  },
+  {
+    "id": "B-os-088",
+    "section": "B",
+    "topic": "os5",
+    "q": "Five processes P0-P4, three resource types A, B, C; Available = (3, 3, 2).\nAllocation: P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2).\nMax: P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3). Which is a safe sequence?",
+    "options": [
+      "<P1, P3, P4, P0, P2>",
+      "<P0, P1, P2, P3, P4>",
+      "<P2, P0, P1, P3, P4>",
+      "<P4, P3, P2, P1, P0>"
+    ],
+    "answer": 0,
+    "why": "Need = Max - Allocation: P0 (7,4,3), P1 (1,2,2), P2 (6,0,0), P3 (0,1,1), P4 (4,3,1). Starting with (3,3,2), P1 can finish (work becomes 5,3,2), then P3, P4, P0, P2, so <P1, P3, P4, P0, P2> is safe. Sequences that start with P0 or P2 fail because their needs exceed the available vector.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-089",
+    "section": "B",
+    "topic": "os5",
+    "q": "With the Banker's data Allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); Max P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3), the Available vector becomes (1, 0, 2). Is the system in a safe state?",
+    "options": [
+      "Yes, the sequence <P1, P3, P4, P0, P2> works",
+      "Yes, because Available is non-negative",
+      "No - no process's Need can be met by (1, 0, 2), so it is unsafe",
+      "Cannot be decided without a resource allocation graph"
+    ],
+    "answer": 2,
+    "why": "Needs are P0 (7,4,3), P1 (1,2,2), P2 (6,0,0), P3 (0,1,1), P4 (4,3,1). With Work = (1,0,2) every Need needs more B or A than is free, so no process can finish: unsafe. Non-negative Available alone does not make a state safe.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-090",
+    "section": "B",
+    "topic": "os5",
+    "q": "Using the same Banker's data (Available = (3,3,2)), P1 requests (1, 0, 2). Should the request be granted?",
+    "options": [
+      "Yes - the request is within Need and Available, and the new state is still safe",
+      "No - the request exceeds the Available vector",
+      "No - the request exceeds P1's Max",
+      "No - granting it leaves Available negative"
+    ],
+    "answer": 0,
+    "why": "Request (1,0,2) <= Need P1 (1,2,2) and <= Available (3,3,2). Pretend to grant: Available (2,3,0), Allocation P1 (3,0,2). The safety check finds the safe sequence <P1, P3, P4, P0, P2>, so the request is granted. A request is refused only if it exceeds Need/Available or leads to an unsafe state.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-091",
+    "section": "B",
+    "topic": "os5",
+    "q": "Three processes each need 2 units of a single resource type to complete, and each currently holds 1 unit. What is the minimum number of additional free units that guarantees no deadlock?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "why": "With 1 free unit, one process can get its second unit, finish and release 2 units, letting the others finish. With 0 free units all three hold 1 and wait: deadlock. Needing 3 or 2 extra confuses the problem with the total demand.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-092",
+    "section": "B",
+    "topic": "os5",
+    "q": "A system has 4 identical resources shared by n processes, each needing at most 2 units. What is the maximum n for which deadlock is impossible?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "why": "Deadlock is impossible if R >= n(m-1)+1 = n + 1 for m = 2: with 4 resources, n <= 3. With n = 4 each process could hold 1 unit and all wait for a second. Answering 4 forgets the extra +1.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-093",
+    "section": "B",
+    "topic": "os5",
+    "q": "Which file allocation method supports fast direct (random) access and suffers from external fragmentation?",
+    "options": [
+      "Linked allocation",
+      "Indexed allocation",
+      "FAT with chained blocks",
+      "Contiguous allocation"
+    ],
+    "answer": 3,
+    "why": "Contiguous files store consecutive blocks, so block i is at start + i and random access is fast, but free space splits into holes. Linked allocation has no external fragmentation but poor random access.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-094",
+    "section": "B",
+    "topic": "os5",
+    "q": "A file system uses 4 KB blocks and a single-level index block holding 4-byte pointers. What is the maximum size of a file addressed by one index block?",
+    "options": [
+      "4 MB",
+      "4 KB",
+      "1 MB",
+      "16 MB"
+    ],
+    "answer": 0,
+    "why": "The index block holds 4096 / 4 = 1024 pointers and each addresses a 4 KB data block: 1024 x 4 KB = 4 MB. 4 KB is the size of the index block itself, not of the file it describes.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-095",
+    "section": "B",
+    "topic": "os5",
+    "q": "A disk head is at cylinder 53 and the request queue is 98, 183, 37, 122, 14, 124, 65, 67. What is the total head movement under FCFS?",
+    "options": [
+      "236 cylinders",
+      "208 cylinders",
+      "587 cylinders",
+      "640 cylinders"
+    ],
+    "answer": 3,
+    "why": "FCFS serves the requests in arrival order: |53-98| + |98-183| + ... = 640. SSTF (236) and LOOK (208) are different algorithms; the large total is why FCFS is inefficient.",
+    "level": 1,
+    "src": "original"
+  },
+  {
+    "id": "B-os-096",
+    "section": "B",
+    "topic": "os5",
+    "q": "Head at 53, requests 98, 183, 37, 122, 14, 124, 65, 67. What is the total head movement under SSTF?",
+    "options": [
+      "640 cylinders",
+      "236 cylinders",
+      "208 cylinders",
+      "248 cylinders"
+    ],
+    "answer": 1,
+    "why": "SSTF serves 65, 67, 37, 14, 98, 122, 124, 183, giving a total of 236 cylinders. SSTF may starve far-away requests; FCFS would need 640.",
+    "level": 2,
+    "src": "original"
+  },
+  {
+    "id": "B-os-097",
+    "section": "B",
+    "topic": "os5",
+    "q": "Head at 53 moving towards cylinder 0 (decreasing), disk of 200 cylinders (0-199), requests 98, 183, 37, 122, 14, 124, 65, 67. What is the total head movement under SCAN?",
+    "options": [
+      "208 cylinders",
+      "331 cylinders",
+      "237 cylinders",
+      "236 cylinders"
+    ],
+    "answer": 3,
+    "why": "SCAN goes down to 37, 14 and then to cylinder 0, then reverses to 183: 53 + 183 = 236. LOOK stops at 14 and 183, giving 208. Forgetting to travel to the disk end is the classic mistake.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-098",
+    "section": "B",
+    "topic": "os5",
+    "q": "With the same head position 53 moving towards 0 and the same requests, what is the total head movement under LOOK?",
+    "options": [
+      "236 cylinders",
+      "299 cylinders",
+      "640 cylinders",
+      "208 cylinders"
+    ],
+    "answer": 3,
+    "why": "LOOK reverses at the last request in each direction: 53 to 14 (39), then 14 to 183 (169): 208. SCAN would go to 0 and total 236.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-099",
+    "section": "B",
+    "topic": "os5",
+    "q": "Head at 50, disk cylinders 0-199, requests 82, 170, 43, 140, 24, 16, 190. The head moves towards higher cylinders first. What is the total head movement under C-LOOK, counting the jump back to the lowest request?",
+    "options": [
+      "391 cylinders",
+      "208 cylinders",
+      "642 cylinders",
+      "341 cylinders"
+    ],
+    "answer": 3,
+    "why": "C-LOOK serves 82, 140, 170, 190, jumps to 16, then 24 and 43: (190-50) + (190-16) + (43-16) = 341. C-SCAN runs to 199 and 0 and totals 391.",
+    "level": 3,
+    "src": "original"
+  },
+  {
+    "id": "B-os-100",
+    "section": "B",
+    "topic": "os5",
+    "q": "Which disk scheduling algorithm can cause starvation of requests far from the head?",
+    "options": [
+      "FCFS",
+      "SSTF",
+      "SCAN",
+      "C-SCAN"
+    ],
+    "answer": 1,
+    "why": "SSTF always picks the closest request, so a steady stream of nearby requests can postpone a distant one forever. FCFS is fair, and SCAN/C-SCAN sweep across the whole disk.",
+    "level": 2,
+    "src": "original"
+  }
+]

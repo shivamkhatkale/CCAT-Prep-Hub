@@ -1,0 +1,100 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Dynamic Memory Allocation
+• Dynamic memory can be requested using malloc,calloc,realloc function
+• Such requested memory will be in control of user programmer. 
+• On demand programmer request memory utilse same and once job is finished programmer has to 
+release such dynamic memory.
+• We can shrink or grow dynamic memory at runtime.
+• malloc,calloc,realloc function provides memory from heap section. 
+• If request is successful they will return base address of memory else return NULL.
+• void* malloc(int size);
+• void* calloc(int count,int elesize);
+• void* realloc(void *memblock,int size);
+• The address returned by these functions should be type-casted to the required pointer type.
+• Calloc() allocates an array in memory with elements initialized to zero.
+• Changes size of allocated memory block.
+malloc requested memory is always assigned with garbage,  where as calloc requested memory is by default 
+initialised with 0.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Steps for Dynamic Memory Allocation
+1. REQUEST MEMORY DYNAMICALLY
+2. USE DYNAMIC MEMORY - PROVIDING RECEIVED VALID ADDRESS AFTER CALL OF MALLOC
+3. RELEASE DYNAMIC MEMORY
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Memory Leak
+• Program a memory leak is said to have occurred if a dynamically allotted memory is not deleted or freed and 
+there is no way the program can again access to the same memory location.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Dangling Pointer
+• A pointer pointing to a memory location that has been deleted (or freed) is called dangling pointer.
+• It is pointer which keeps pointing to memory which is already deallocated.
+•
+If we try to apply value at operator on such pointer it may result unpredictable value as it can be 
+pointing to some invalid(dead) address or the one memory which is freed can be in alive state due to 
+request by other programmer .
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Structure
+• It helps to collect members/fieldsof similar or disimilar type.
+• It can be used to define data type. 
+• In case of structure every member receives memory separately.(i.e Each element has its own 
+storage)0
+• Structure is collection of non-similar data elements in contiguous memory locations.
+• Structure is user defined data type.
+• Members of structures can be accessed using “.” operator with structure variable.
+• Members of structures can be accessed using “” operator with pointer to structure variable.
+• Syntax of structure
+struct <tagname>
+{
+<data type> <identifier> ;
+....
+};
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Structure Declaration
+/*Structure declarations are generally done before main i.e. global declaration. We can also do it in a 
+function.*/
+struct student {
+int roll_no;
+char name[10];
+float avg;
+};
+/*initializing  structure variable at its declaration*/
+void main() {
+struct student s1={1,”Akshita”,80};
+printf(“size=%d”,sizeof(s1));
+printf(“roll=%,name=%s,avg=%f”,s1.roll, s1.name, s1.avg);
+}
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

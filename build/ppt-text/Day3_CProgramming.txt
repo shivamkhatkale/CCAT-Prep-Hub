@@ -1,0 +1,35 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+printf
+• printf is a standard library function used to write formatted output to the standard output device 
+(usually the screen) 
+• Requires header file stdio.h
+• Format printf( formatstring [, value ] ... ); 
+• Should have one format specifier for each value listed, and types should match 
+• Example - printf(“Value = %.2f”,temp);
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+scanf
+• scanf is a standard library function used to receive formatted input from the standard input device 
+(usually the screen) 
+• Requires header file stdio.h
+• Format scanf( formatstring [, value ] ... ); 
+• Should have one format specifier for each address passed, and types should match 
+• Example - scanf(“%f”,&temp);
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

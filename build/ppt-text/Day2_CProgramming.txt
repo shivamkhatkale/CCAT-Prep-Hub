@@ -1,0 +1,134 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Tokens
+• Keywords
+• Identifiers
+• Variables
+• Data Types
+• Character Set
+• Constants
+• Operators
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Keywords
+• Keywords are predefined, reserved words used in programming that have special meanings to the 
+compiler.
+• Keywords are part of the syntax and they cannot be used as an identifier.
+auto
+double
+int
+struct
+break
+else
+long
+switch
+case
+enum
+register
+typedef
+char
+extern
+return
+union
+continue
+for
+signed
+void
+do
+if
+static
+while
+default
+goto
+sizeof
+volatile
+const
+float
+short
+unsigned
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Identifiers
+• Identifiers give names to variables, functions, defined types and preprocessor macros 
+• Formed from letters, digits and underscores 
+• First character must be letter or underscore (but names beginning with underscore normally reserved 
+for internal compiler use) 
+• Case-sensitve (upper and lower case letters are different)
+• Rules of Identifiers:
+• Should start with alphabet or with _ (underscore)
+• Can include alphabets,_ (underscore),digits
+• E.g :
+• Var_1 //Valid
+• 1_var // Not Valid
+• _var //valid
+• Var-1 // invalid
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Declaring Variables
+• Must be declared before first use 
+• Format of statement declaring variable(s) is 
+modifier type varname1;
+• Initial value may be specified when variable is declared (otherwise initial value may be unpredictable)
+int num = 10;
+•
+For local variables, declaration statements must be placed at the beginning of block or function 
+• For global variables, declaration statements must be placed before first function definition
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Data Types
+• Data types in c refer to an extensive system used for declaring variables or functions of different types.
+• The type of a variable determines how much space it occupies in storage.
+Basic data types (primitive)
+1.character(char)
+2.Integer(int)
+3.Single precision floating point (float)
+4.Double precision floating point(double)
+5.void
+Derived data types  : Derived from basic data types 
+1.Array type
+2.Pointer type
+3.Function type
+User defined data types 
+1.Structure 
+2.Union 
+3.Enumeration
+Format Specifier
+%c
+converts data into character
+%d converts data into signed int
+%f
+converts data into float(6 precisions)
+%s
+converts data into string
+%ld converts data into long int
+%u converts data into unsigned format
+%x
+converts data into hexadecimal format
+%o converts data into octal format
+%e converts data into exponential format
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You

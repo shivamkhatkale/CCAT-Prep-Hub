@@ -1,0 +1,1922 @@
+[
+ {
+  "id": "A-eng-001",
+  "section": "A",
+  "topic": "eng",
+  "q": "She is ___ honest and hardworking girl.",
+  "options": [
+   "no article needed",
+   "an",
+   "the",
+   "a"
+  ],
+  "answer": 1,
+  "why": "Articles depend on sound, not spelling: 'honest' starts with a vowel sound (silent h), so 'an' is used. 'a' is the tempting choice because h is a consonant letter.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-002",
+  "section": "A",
+  "topic": "eng",
+  "q": "He has completed ___ MBA from a reputed institute.",
+  "options": [
+   "an",
+   "no article needed",
+   "the",
+   "a"
+  ],
+  "answer": 0,
+  "why": "'MBA' is pronounced 'em-bee-ay', which begins with a vowel sound, so 'an' is used. Students pick 'a' because M is a consonant letter.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-003",
+  "section": "A",
+  "topic": "eng",
+  "q": "The examination will begin ___ 10 a.m. sharp.",
+  "options": [
+   "by",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": 3,
+  "why": "'At' is used for an exact clock time. 'On' is for days and dates, 'in' for months, years and long periods.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-004",
+  "section": "A",
+  "topic": "eng",
+  "q": "He has been working in this company ___ 2019.",
+  "options": [
+   "by",
+   "for",
+   "from",
+   "since"
+  ],
+  "answer": 3,
+  "why": "'Since' marks a fixed starting point in time (2019) with a perfect tense; 'for' is used with a length of time such as 'for five years'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-005",
+  "section": "A",
+  "topic": "eng",
+  "q": "Neither the manager nor the employees ___ aware of the change.",
+  "options": [
+   "is",
+   "was",
+   "has",
+   "were"
+  ],
+  "answer": 3,
+  "why": "With 'neither...nor', the verb agrees with the nearer subject, 'employees' (plural), so 'were'. 'was' agrees wrongly with 'manager'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-006",
+  "section": "A",
+  "topic": "eng",
+  "q": "If I ___ you, I would accept the offer.",
+  "options": [
+   "was",
+   "am",
+   "were",
+   "will be"
+  ],
+  "answer": 2,
+  "why": "In an unreal (second) conditional the subjunctive 'were' is used for all persons. 'was' is common in speech but is not the standard form in exams.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-007",
+  "section": "A",
+  "topic": "eng",
+  "q": "By the time we reached the hall, the programme ___.",
+  "options": [
+   "had begun",
+   "has begun",
+   "was beginning",
+   "began"
+  ],
+  "answer": 0,
+  "why": "The earlier of two past actions takes the past perfect: the programme began before we reached, so 'had begun'. Simple past 'began' ignores the sequence.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-008",
+  "section": "A",
+  "topic": "eng",
+  "q": "She ___ television when the phone rang.",
+  "options": [
+   "watched",
+   "has watched",
+   "was watching",
+   "is watching"
+  ],
+  "answer": 2,
+  "why": "A longer action in progress in the past, interrupted by a shorter one (phone rang), takes the past continuous: 'was watching'.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-009",
+  "section": "A",
+  "topic": "eng",
+  "q": "I ___ this novel for two weeks and I have not finished it yet.",
+  "options": [
+   "have been reading",
+   "am reading",
+   "read",
+   "was reading"
+  ],
+  "answer": 0,
+  "why": "An action that began in the past and continues up to now with a duration ('for two weeks') takes the present perfect continuous.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-010",
+  "section": "A",
+  "topic": "eng",
+  "q": "He tried very hard, ___ he failed.",
+  "options": [
+   "yet",
+   "because",
+   "hence",
+   "so"
+  ],
+  "answer": 0,
+  "why": "The second clause contrasts with the first, so a contrast conjunction ('yet') is needed. 'So' and 'hence' show result, 'because' shows reason.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-011",
+  "section": "A",
+  "topic": "eng",
+  "q": "___ it was raining heavily, the match was not cancelled.",
+  "options": [
+   "Although",
+   "Because",
+   "Since",
+   "Unless"
+  ],
+  "answer": 0,
+  "why": "The two clauses are in contrast (rain, yet no cancellation) so 'Although' is required. 'Because' and 'since' would give a cause, which makes no sense here.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-012",
+  "section": "A",
+  "topic": "eng",
+  "q": "There were ___ students in the class today than yesterday.",
+  "options": [
+   "fewer",
+   "lesser",
+   "less",
+   "little"
+  ],
+  "answer": 0,
+  "why": "'Fewer' is used with countable plural nouns (students); 'less' is for uncountable quantity such as water or time.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-013",
+  "section": "A",
+  "topic": "eng",
+  "q": "Each of the players ___ given a medal.",
+  "options": [
+   "was",
+   "are",
+   "have been",
+   "were"
+  ],
+  "answer": 0,
+  "why": "'Each' is singular, so the verb must be singular. 'players' being plural next to the verb tempts students to choose 'were'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-014",
+  "section": "A",
+  "topic": "eng",
+  "q": "He plays ___ guitar very well.",
+  "options": [
+   "a",
+   "an",
+   "no article needed",
+   "the"
+  ],
+  "answer": 3,
+  "why": "'The' is used before the names of musical instruments with 'play' (play the guitar). 'a' would suit a general noun, not this fixed pattern.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-015",
+  "section": "A",
+  "topic": "eng",
+  "q": "This brand of phone is far superior ___ the old one.",
+  "options": [
+   "than",
+   "over",
+   "to",
+   "from"
+  ],
+  "answer": 2,
+  "why": "Adjectives of Latin comparison (superior, inferior, senior, junior, prefer) take 'to', not 'than'. Adapted from the official C-DAC sample question on 'inferior to'.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-eng-016",
+  "section": "A",
+  "topic": "eng",
+  "q": "We do not have ___ time left to finish the paper.",
+  "options": [
+   "many",
+   "few",
+   "a few",
+   "much"
+  ],
+  "answer": 3,
+  "why": "'Time' is uncountable, so the quantifier must be 'much'. 'many', 'few' and 'a few' go with countable plural nouns.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-017",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: Each of the students | have submitted | his assignment on time.",
+  "options": [
+   "have submitted",
+   "No error",
+   "his assignment on time.",
+   "Each of the students"
+  ],
+  "answer": 0,
+  "why": "'Each of' takes a singular verb, so 'has submitted' is correct. The plural word 'students' nearby misleads many candidates.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-018",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: He did not knew | the answer to the question | asked by the teacher.",
+  "options": [
+   "He did not knew",
+   "No error",
+   "the answer to the question",
+   "asked by the teacher."
+  ],
+  "answer": 0,
+  "why": "After 'did not' the main verb stays in its base form: 'did not know'. Using the past form twice is a classic slip.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-019",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: The furniture in this room | are quite old | and needs repair.",
+  "options": [
+   "and needs repair.",
+   "The furniture in this room",
+   "are quite old",
+   "No error"
+  ],
+  "answer": 2,
+  "why": "'Furniture' is an uncountable noun and takes a singular verb: 'is quite old'. It sounds plural because it names many objects.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-020",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: She is senior than me | by two years | in the company.",
+  "options": [
+   "No error",
+   "She is senior than me",
+   "by two years",
+   "in the company."
+  ],
+  "answer": 1,
+  "why": "Senior, junior, superior, inferior and prefer are followed by 'to': 'senior to me'. 'Than' is used only with ordinary comparatives.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-021",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: I have been knowing | him since | my school days.",
+  "options": [
+   "No error",
+   "I have been knowing",
+   "my school days.",
+   "him since"
+  ],
+  "answer": 1,
+  "why": "Verbs of state like 'know' are not used in continuous tenses; it should be 'I have known him since...'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-022",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: Hardly had he reached | the station when | the train left.",
+  "options": [
+   "the station when",
+   "No error",
+   "the train left.",
+   "Hardly had he reached"
+  ],
+  "answer": 1,
+  "why": "'Hardly had...when' is the correct pattern with inversion, so the sentence is right. Candidates wrongly change 'when' to 'than', which pairs with 'no sooner'.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-023",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: The number of applicants | are increasing | every year.",
+  "options": [
+   "The number of applicants",
+   "No error",
+   "every year.",
+   "are increasing"
+  ],
+  "answer": 3,
+  "why": "'The number of' takes a singular verb ('is increasing'); 'a number of' takes a plural verb. Plural 'applicants' is the trap.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-024",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: He prevented me | to go out | in the heavy rain.",
+  "options": [
+   "No error",
+   "to go out",
+   "He prevented me",
+   "in the heavy rain."
+  ],
+  "answer": 1,
+  "why": "'Prevent' is followed by 'from + verb-ing': 'prevented me from going out'. The infinitive 'to go' is wrong after prevent.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-025",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: Although he is poor, | but he is honest | and hardworking.",
+  "options": [
+   "No error",
+   "but he is honest",
+   "and hardworking.",
+   "Although he is poor,"
+  ],
+  "answer": 1,
+  "why": "'Although' and 'but' must not be used together in one sentence; the correct form is 'Although he is poor, he is honest'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-026",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: I prefer tea | than coffee | in the morning.",
+  "options": [
+   "I prefer tea",
+   "than coffee",
+   "No error",
+   "in the morning."
+  ],
+  "answer": 1,
+  "why": "'Prefer' is followed by 'to', not 'than': 'prefer tea to coffee'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-027",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: No sooner had he seen the police | than he ran away | from the spot.",
+  "options": [
+   "from the spot.",
+   "than he ran away",
+   "No error",
+   "No sooner had he seen the police"
+  ],
+  "answer": 2,
+  "why": "'No sooner' is followed by an inverted auxiliary and paired with 'than', so the sentence is already correct. Changing 'than' to 'when' would be the error.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-028",
+  "section": "A",
+  "topic": "eng",
+  "q": "Find the part that has an error: He gave me | an useful | suggestion.",
+  "options": [
+   "He gave me",
+   "an useful",
+   "suggestion.",
+   "No error"
+  ],
+  "answer": 1,
+  "why": "'Useful' begins with a 'yoo' (consonant) sound, so the article is 'a useful', not 'an useful'. The choice depends on sound, not on the letter u.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-029",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to DESERT (verb): to leave someone or something behind.",
+  "options": [
+   "Retain",
+   "Cherish",
+   "Abandon",
+   "Protect"
+  ],
+  "answer": 2,
+  "why": "To desert means to leave without intending to return, which is what 'abandon' means. The other three show keeping or caring, the opposite idea.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-030",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to CANDID.",
+  "options": [
+   "Secretive",
+   "Frank",
+   "Shy",
+   "Rude"
+  ],
+  "answer": 1,
+  "why": "Candid means honest and open in speech, i.e. frank. 'Rude' is tempting because blunt remarks can sound rude, but candid does not mean impolite.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-031",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to METICULOUS.",
+  "options": [
+   "Hasty",
+   "Forgetful",
+   "Casual",
+   "Painstaking"
+  ],
+  "answer": 3,
+  "why": "Meticulous means showing great attention to detail, which is painstaking. Casual and hasty are its opposites.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-032",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to EPHEMERAL.",
+  "options": [
+   "Fragile",
+   "Ancient",
+   "Eternal",
+   "Short-lived"
+  ],
+  "answer": 3,
+  "why": "Ephemeral describes things that last only a very short time. 'Fragile' (easily broken) is a common wrong pick; it describes strength, not duration.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-033",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to OBSTINATE.",
+  "options": [
+   "Gentle",
+   "Stubborn",
+   "Anxious",
+   "Flexible"
+  ],
+  "answer": 1,
+  "why": "Obstinate means refusing to change one's opinion or course, i.e. stubborn. 'Flexible' is its opposite.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-034",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word closest in meaning to UBIQUITOUS.",
+  "options": [
+   "Omnipresent",
+   "Hidden",
+   "Rare",
+   "Ancient"
+  ],
+  "answer": 0,
+  "why": "Ubiquitous means found everywhere at the same time, which is omnipresent. 'Rare' is the reverse idea.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-035",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word opposite in meaning to SCARCE.",
+  "options": [
+   "Tiny",
+   "Rare",
+   "Limited",
+   "Abundant"
+  ],
+  "answer": 3,
+  "why": "Scarce means in short supply; its opposite is abundant (plentiful). Limited and rare are synonyms of scarce, a common trap.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-036",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word opposite in meaning to EXPAND.",
+  "options": [
+   "Contract",
+   "Stretch",
+   "Extend",
+   "Spread"
+  ],
+  "answer": 0,
+  "why": "To expand is to grow bigger; the antonym is contract (grow smaller). Extend, stretch and spread are synonyms.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-037",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word opposite in meaning to VERBOSE.",
+  "options": [
+   "Wordy",
+   "Talkative",
+   "Concise",
+   "Fluent"
+  ],
+  "answer": 2,
+  "why": "Verbose means using more words than needed; concise means brief and to the point. Wordy is a synonym of verbose.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-038",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word opposite in meaning to LENIENT.",
+  "options": [
+   "Gentle",
+   "Strict",
+   "Careless",
+   "Generous"
+  ],
+  "answer": 1,
+  "why": "Lenient means not harsh in punishment or rules; the opposite is strict. 'Generous' and 'gentle' are closer to lenient than to its opposite.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-039",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word opposite in meaning to FRUGAL.",
+  "options": [
+   "Extravagant",
+   "Thrifty",
+   "Modest",
+   "Miserly"
+  ],
+  "answer": 0,
+  "why": "Frugal means careful about spending money; extravagant means spending too freely. Thrifty is a synonym of frugal.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-040",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the word opposite in meaning to BENIGN (as used for a tumour).",
+  "options": [
+   "Harmless",
+   "Mild",
+   "Malignant",
+   "Curable"
+  ],
+  "answer": 2,
+  "why": "Benign means not harmful; its antonym is malignant (harmful, dangerous). The other three options are synonyms or near synonyms of benign.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-041",
+  "section": "A",
+  "topic": "eng",
+  "q": "One word for: a person who loves collecting and reading books.",
+  "options": [
+   "Misanthrope",
+   "Linguist",
+   "Philanthropist",
+   "Bibliophile"
+  ],
+  "answer": 3,
+  "why": "A bibliophile is a lover of books (biblio = book). A philanthropist loves humankind and a misanthrope hates people.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-042",
+  "section": "A",
+  "topic": "eng",
+  "q": "One word for: a person who can speak two languages.",
+  "options": [
+   "Polyglot",
+   "Bigamist",
+   "Bilingual",
+   "Linguist"
+  ],
+  "answer": 2,
+  "why": "'Bi' means two, so bilingual refers to two languages. A polyglot knows many languages.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-043",
+  "section": "A",
+  "topic": "eng",
+  "q": "One word for: a person who cannot be corrected or reformed.",
+  "options": [
+   "Incredible",
+   "Invincible",
+   "Incorrigible",
+   "Illegible"
+  ],
+  "answer": 2,
+  "why": "Incorrigible means impossible to correct. The other three look similar but mean unbelievable, unreadable and unbeatable.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-044",
+  "section": "A",
+  "topic": "eng",
+  "q": "One word for: an abnormal fear of closed or narrow spaces.",
+  "options": [
+   "Agoraphobia",
+   "Acrophobia",
+   "Claustrophobia",
+   "Hydrophobia"
+  ],
+  "answer": 2,
+  "why": "Claustrophobia is fear of confined spaces; acrophobia is fear of heights, hydrophobia of water and agoraphobia of open or crowded places.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-045",
+  "section": "A",
+  "topic": "eng",
+  "q": "One word for: the scientific study of birds.",
+  "options": [
+   "Entomology",
+   "Ornithology",
+   "Ethnology",
+   "Etymology"
+  ],
+  "answer": 1,
+  "why": "Ornithology deals with birds. Entomology is the study of insects and etymology the study of word origins; all three look alike.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-046",
+  "section": "A",
+  "topic": "eng",
+  "q": "One word for: a speech delivered without any preparation.",
+  "options": [
+   "Monologue",
+   "Oration",
+   "Extempore",
+   "Soliloquy"
+  ],
+  "answer": 2,
+  "why": "An extempore speech is spoken on the spot without preparation. A soliloquy is speaking one's thoughts aloud to oneself, often on stage.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-047",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the meaning of the idiom: 'once in a blue moon'.",
+  "options": [
+   "At night only",
+   "In a sad mood",
+   "Very rarely",
+   "Very frequently"
+  ],
+  "answer": 2,
+  "why": "'Once in a blue moon' means something that happens very rarely. The literal colour of the moon misleads students towards the other options.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-048",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the meaning of the idiom: 'to let the cat out of the bag'.",
+  "options": [
+   "To cause a loss",
+   "To set an animal free",
+   "To start a quarrel",
+   "To reveal a secret by mistake"
+  ],
+  "answer": 3,
+  "why": "The idiom means disclosing a secret, usually accidentally. It has nothing to do with real cats or bags.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-049",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the meaning of the idiom: 'to bite the bullet'.",
+  "options": [
+   "To avoid a duty",
+   "To face a painful situation bravely",
+   "To eat in a hurry",
+   "To argue angrily"
+  ],
+  "answer": 1,
+  "why": "To bite the bullet means to accept and endure an unpleasant task with courage. 'Avoid a duty' is the opposite of what the idiom says.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-050",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the meaning of the idiom: 'to hit the nail on the head'.",
+  "options": [
+   "To work very hard",
+   "To damage something",
+   "To say exactly the right thing",
+   "To make a loud noise"
+  ],
+  "answer": 2,
+  "why": "The idiom means to describe a situation or problem exactly and correctly. It does not imply damage or effort.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-051",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the meaning of the idiom: 'a white elephant'.",
+  "options": [
+   "A very large animal",
+   "A costly possession that is of little use",
+   "A sign of peace",
+   "A rare and lucky object"
+  ],
+  "answer": 1,
+  "why": "A white elephant is something expensive to maintain but not useful. Many students link the phrase to rarity or luck, which is wrong.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-052",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the meaning of the idiom: 'the ball is in your court'.",
+  "options": [
+   "You have made a mistake",
+   "You are winning the game",
+   "You should stay silent",
+   "It is your turn to decide or act"
+  ],
+  "answer": 3,
+  "why": "The idiom, borrowed from tennis, means that the next move or decision is yours.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-053",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the correctly spelt word meaning a place to stay or live.",
+  "options": [
+   "Accomodation",
+   "Accommodation",
+   "Acommodation",
+   "Acomodation"
+  ],
+  "answer": 1,
+  "why": "Accommodation has double c and double m. The most common error is writing a single m (accomodation).",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-054",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the correctly spelt word meaning something that is needed.",
+  "options": [
+   "Neccesary",
+   "Neccessary",
+   "Necessary",
+   "Necesary"
+  ],
+  "answer": 2,
+  "why": "Necessary has one c and two s: one collar, two sleeves. Doubling the c is the usual mistake.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-055",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the correctly spelt word meaning something that happens.",
+  "options": [
+   "Occurrence",
+   "Ocurrence",
+   "Occurance",
+   "Occurence"
+  ],
+  "answer": 0,
+  "why": "Occurrence has double c and double r and ends in -ence. 'Occurence' (single r) is the most frequent error.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-056",
+  "section": "A",
+  "topic": "eng",
+  "q": "The new rule will ___ all the employees of the company.",
+  "options": [
+   "effect",
+   "affection",
+   "affect",
+   "effects"
+  ],
+  "answer": 2,
+  "why": "'Affect' is a verb meaning to influence; 'effect' is normally a noun meaning result. Here a verb is needed.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-057",
+  "section": "A",
+  "topic": "eng",
+  "q": "I bought some ___ for the office: pens, files and paper.",
+  "options": [
+   "stationnary",
+   "stationry",
+   "stationary",
+   "stationery"
+  ],
+  "answer": 3,
+  "why": "Stationery (with e) means writing materials; stationary (with a) means not moving. A letter-e in envelope helps to remember.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-058",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the best replacement for the capitalised part: He IS WORKING in this company since 2015.",
+  "options": [
+   "has been working",
+   "was working",
+   "No improvement needed",
+   "works"
+  ],
+  "answer": 0,
+  "why": "'Since 2015' needs a perfect tense for an action that began in the past and continues: 'has been working'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-059",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the best replacement for the capitalised part: I look forward TO MEET you soon.",
+  "options": [
+   "to meeting",
+   "No improvement needed",
+   "to meet",
+   "for meet"
+  ],
+  "answer": 0,
+  "why": "In 'look forward to', 'to' is a preposition and must be followed by a gerund (verb-ing): 'to meeting'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-060",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the best replacement for the capitalised part: She is very good IN mathematics.",
+  "options": [
+   "No improvement needed",
+   "with",
+   "on",
+   "at"
+  ],
+  "answer": 3,
+  "why": "The adjective 'good' takes the preposition 'at' for a skill or subject: good at.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-061",
+  "section": "A",
+  "topic": "eng",
+  "q": "Choose the best replacement for the capitalised part: The book WHICH I BOUGHT IT yesterday is interesting.",
+  "options": [
+   "that I bought it",
+   "which I bought",
+   "No improvement needed",
+   "whom I bought it"
+  ],
+  "answer": 1,
+  "why": "The relative pronoun 'which' already stands for the object, so repeating 'it' is wrong. Both 'which I bought it' and 'that I bought it' repeat the object.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-062",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to passive voice: The chef cooked the meal.",
+  "options": [
+   "The meal is cooked by the chef.",
+   "The chef was cooked by the meal.",
+   "The meal has been cooked by the chef.",
+   "The meal was cooked by the chef."
+  ],
+  "answer": 3,
+  "why": "A simple past active verb becomes 'was/were + past participle' in the passive: 'was cooked'. Tense must stay the same.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-063",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to passive voice: Someone has stolen my bike.",
+  "options": [
+   "My bike is being stolen.",
+   "My bike has been stolen.",
+   "My bike had been stolen.",
+   "My bike was stolen by someone."
+  ],
+  "answer": 1,
+  "why": "Present perfect active ('has stolen') becomes 'has been stolen'. The vague agent 'someone' is normally dropped.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-064",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to passive voice: They are building a new bridge.",
+  "options": [
+   "A new bridge was being built by them.",
+   "A new bridge has been built by them.",
+   "A new bridge is being built by them.",
+   "A new bridge is built by them."
+  ],
+  "answer": 2,
+  "why": "Present continuous passive is 'is/are being + past participle'. 'Is built' loses the continuous sense.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-065",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to passive voice: Who wrote this letter?",
+  "options": [
+   "By whom was this letter written?",
+   "Who was this letter written?",
+   "By whom is this letter written?",
+   "Who was written this letter by?"
+  ],
+  "answer": 0,
+  "why": "A 'who' question in the passive becomes 'By whom...'; the verb stays in simple past: 'was written'.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-066",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to indirect speech: He said, \"I am tired.\"",
+  "options": [
+   "He said that he had tired.",
+   "He said that he was tired.",
+   "He said that he is tired.",
+   "He said that I was tired."
+  ],
+  "answer": 1,
+  "why": "With a past reporting verb, present tense 'am' shifts to past 'was' and the pronoun 'I' becomes 'he'.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-067",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to indirect speech: She said to me, \"Where do you live?\"",
+  "options": [
+   "She asked me where did I live.",
+   "She told me where do I live.",
+   "She asked me where you lived.",
+   "She asked me where I lived."
+  ],
+  "answer": 3,
+  "why": "A wh-question becomes a statement-order clause with the reporting verb 'asked'; no auxiliary 'do' is kept, and 'you' becomes 'I'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-068",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to indirect speech: The teacher said, \"The earth moves round the sun.\"",
+  "options": [
+   "The teacher said that earth is moving round the sun.",
+   "The teacher said that the earth had moved round the sun.",
+   "The teacher said that the earth moved round the sun.",
+   "The teacher said that the earth moves round the sun."
+  ],
+  "answer": 3,
+  "why": "A universal truth keeps its present tense in indirect speech even after a past reporting verb. Shifting to 'moved' is the usual trap.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-069",
+  "section": "A",
+  "topic": "eng",
+  "q": "Change to indirect speech: She said to me, \"I will help you tomorrow.\"",
+  "options": [
+   "She told me that she would help me the next day.",
+   "She told me that she would help you tomorrow.",
+   "She told me that she helped me the next day.",
+   "She told me that she will help you tomorrow."
+  ],
+  "answer": 0,
+  "why": "'Will' shifts to 'would', 'I' to 'she', 'you' to 'me', 'tomorrow' to 'the next day', and 'said to' becomes 'told'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-070",
+  "section": "A",
+  "topic": "eng",
+  "q": "Arrange into a meaningful sentence: P: to the market  Q: went  R: She  S: yesterday",
+  "options": [
+   "RPQS",
+   "QRPS",
+   "RQSP",
+   "RQPS"
+  ],
+  "answer": 3,
+  "why": "Subject (She) + verb (went) + place (to the market) + time (yesterday) gives 'She went to the market yesterday'.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-071",
+  "section": "A",
+  "topic": "eng",
+  "q": "Arrange into a meaningful sentence: P: has been waiting  Q: for you  R: The manager  S: since morning",
+  "options": [
+   "RPQS",
+   "PRQS",
+   "RQPS",
+   "RPSQ"
+  ],
+  "answer": 0,
+  "why": "'The manager has been waiting for you since morning' - subject, verb phrase, object of waiting, then time expression.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-072",
+  "section": "A",
+  "topic": "eng",
+  "q": "Arrange into a meaningful sentence: P: are known  Q: The poems  R: written by Tagore  S: all over the world",
+  "options": [
+   "QPRS",
+   "RQPS",
+   "QRSP",
+   "QRPS"
+  ],
+  "answer": 3,
+  "why": "'The poems written by Tagore are known all over the world': the participle phrase must sit right after the noun it describes.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-073",
+  "section": "A",
+  "topic": "eng",
+  "q": "Sleep is not a luxury. While we sleep, the brain stores memories and the body repairs itself. Students who sleep fewer than six hours often find it hard to concentrate. According to the passage, what does the brain do during sleep?",
+  "options": [
+   "It stops working",
+   "It forgets all lessons",
+   "It stores memories",
+   "It repairs only the muscles"
+  ],
+  "answer": 2,
+  "why": "The passage says directly that the brain stores memories during sleep. It is the body, not the brain, that repairs itself.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-074",
+  "section": "A",
+  "topic": "eng",
+  "q": "The library opens at 9 a.m. and closes at 6 p.m. on weekdays. On Saturdays it closes at 1 p.m., and it stays closed on Sundays. At what time does the library close on Saturday?",
+  "options": [
+   "1 p.m.",
+   "It stays closed",
+   "9 a.m.",
+   "6 p.m."
+  ],
+  "answer": 0,
+  "why": "The passage states the Saturday closing time as 1 p.m.; 6 p.m. is the weekday closing time and 'closed' applies to Sunday.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-075",
+  "section": "A",
+  "topic": "eng",
+  "q": "Ravi saved a little money every month instead of spending it on small treats. After three years he had enough to buy the laptop he wanted. What can be inferred about Ravi?",
+  "options": [
+   "He is patient and disciplined",
+   "He dislikes laptops",
+   "He earns a very high salary",
+   "He is careless with money"
+  ],
+  "answer": 0,
+  "why": "Saving regularly for three years for a goal shows patience and discipline. The passage gives no hint about his salary.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-076",
+  "section": "A",
+  "topic": "eng",
+  "q": "Plastic bags take hundreds of years to decompose. They block drains, harm animals that swallow them and pollute rivers. Many cities have therefore banned them and promote cloth bags. What is the main idea of the passage?",
+  "options": [
+   "Animals eat plastic bags happily",
+   "Plastic bags harm the environment, so many cities discourage them",
+   "Cloth bags are costly",
+   "Rivers are cleaned every year"
+  ],
+  "answer": 1,
+  "why": "The passage lists the damage caused by plastic bags and the bans that followed; this is the central idea. The other options are not mentioned.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-077",
+  "section": "A",
+  "topic": "eng",
+  "q": "The scientist's theory was first met with scepticism, but repeated experiments gradually convinced even her harshest critics. As used in the passage, the word 'scepticism' means:",
+  "options": [
+   "anger",
+   "admiration",
+   "doubt",
+   "curiosity"
+  ],
+  "answer": 2,
+  "why": "Critics being 'convinced' later shows that they first doubted the theory, so scepticism means doubt.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-078",
+  "section": "A",
+  "topic": "eng",
+  "q": "Honey bees pollinate crops and produce honey and wax. A hive may contain thousands of worker bees but only one queen. Which of the following is NOT stated in the passage?",
+  "options": [
+   "Bees produce wax",
+   "A hive has only one queen",
+   "Bees can live without flowers",
+   "Bees help pollinate crops"
+  ],
+  "answer": 2,
+  "why": "The passage mentions pollination, a single queen and wax, but says nothing about bees living without flowers.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-079",
+  "section": "A",
+  "topic": "eng",
+  "q": "Some people say social media connects the world. It does, but it also fills our days with trivial updates and leaves little time for real conversation. We are more connected, yet lonelier. The author's attitude to social media is:",
+  "options": [
+   "neutral",
+   "enthusiastic",
+   "sarcastic",
+   "mildly critical"
+  ],
+  "answer": 3,
+  "why": "The author grants a benefit but then stresses its costs (trivial updates, loneliness), so the tone is mildly critical. There is no mockery, so not sarcastic.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-eng-080",
+  "section": "A",
+  "topic": "eng",
+  "q": "A city planted 10,000 trees in 2020. By 2023 only 6,000 had survived, as many were never watered in summer. Which conclusion is best supported by the passage?",
+  "options": [
+   "The city should stop planting trees",
+   "Planting trees is not enough unless they are looked after",
+   "Summers are getting hotter every year",
+   "Trees cannot grow in cities"
+  ],
+  "answer": 1,
+  "why": "Losses were linked to a lack of watering, so care is needed after planting. The other options claim more than the passage states.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-001",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert the binary number 1011011 to decimal.",
+  "options": [
+   "91",
+   "109",
+   "95",
+   "90"
+  ],
+  "answer": 0,
+  "why": "Weights 64+16+8+2+1 = 91. Reading the bits in reverse order gives 109, a typical slip.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-002",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert decimal 156 to binary.",
+  "options": [
+   "10011010",
+   "10011100",
+   "00111001",
+   "10101100"
+  ],
+  "answer": 1,
+  "why": "156 = 128+16+8+4 = 10011100. Writing the remainders in the order they are produced (not reversed) gives 00111001.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-003",
+  "section": "A",
+  "topic": "os1",
+  "q": "What is the decimal value of hexadecimal 2F?",
+  "options": [
+   "31",
+   "35",
+   "47",
+   "242"
+  ],
+  "answer": 2,
+  "why": "2F = 2x16 + 15 = 47. Using base 10 or base 8 for the place value gives 35 or 31.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-004",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert decimal 255 to hexadecimal.",
+  "options": [
+   "EF",
+   "F0",
+   "FE",
+   "FF"
+  ],
+  "answer": 3,
+  "why": "255 = 15x16 + 15, so both hex digits are F: FF. It is the largest 8-bit value.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-005",
+  "section": "A",
+  "topic": "os1",
+  "q": "What is the decimal value of the octal number 745?",
+  "options": [
+   "485",
+   "359",
+   "480",
+   "1861"
+  ],
+  "answer": 0,
+  "why": "745 octal = 7x64 + 4x8 + 5 = 485. Forgetting the units digit gives 480, and using base 16 gives 1861.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-006",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert binary 110101101 to octal.",
+  "options": [
+   "556",
+   "655",
+   "1AD",
+   "565"
+  ],
+  "answer": 1,
+  "why": "Group bits in threes from the right: 110 101 101 = 6 5 5. Grouping in fours gives the hex answer 1AD.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-007",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert binary 10111100 to hexadecimal.",
+  "options": [
+   "BC",
+   "274",
+   "CB",
+   "AC"
+  ],
+  "answer": 0,
+  "why": "Split into nibbles: 1011 = B and 1100 = C, so BC. Swapping the nibbles gives CB, and grouping in threes gives the octal value 274.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-008",
+  "section": "A",
+  "topic": "os1",
+  "q": "What is the 8-bit two's complement representation of -25?",
+  "options": [
+   "11100110",
+   "10011001",
+   "01100111",
+   "11100111"
+  ],
+  "answer": 3,
+  "why": "25 = 00011001; invert to 11100110 and add 1 to get 11100111. 11100110 is only the one's complement and 10011001 is sign-magnitude.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-009",
+  "section": "A",
+  "topic": "os1",
+  "q": "An 8-bit two's complement number is 11110110. What is its decimal value?",
+  "options": [
+   "246",
+   "-118",
+   "-10",
+   "-9"
+  ],
+  "answer": 2,
+  "why": "Sign bit is 1, so invert (00001001) and add 1 = 00001010 = 10, hence -10. Reading it as unsigned gives 246, and as one's complement -9.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-010",
+  "section": "A",
+  "topic": "os1",
+  "q": "What is the range of integers that can be stored in 8-bit two's complement form?",
+  "options": [
+   "-127 to +127",
+   "0 to 255",
+   "-128 to +127",
+   "-127 to +128"
+  ],
+  "answer": 2,
+  "why": "n-bit two's complement covers -2^(n-1) to 2^(n-1)-1, i.e. -128 to 127. The extra negative value comes from having only one zero.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-011",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert decimal 888 to base 5.",
+  "options": [
+   "(131313)5",
+   "(12023)5",
+   "(12021)5",
+   "(444)5"
+  ],
+  "answer": 1,
+  "why": "Divide repeatedly by 5: remainders 3,2,0,2,1 read from last to first give 12023. Check: 625+2x125+0+2x5+3 = 888. Adapted from the C-DAC sample paper.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-012",
+  "section": "A",
+  "topic": "os1",
+  "q": "Add the hexadecimal numbers 3A and 4F.",
+  "options": [
+   "7F",
+   "89",
+   "79",
+   "99"
+  ],
+  "answer": 1,
+  "why": "A (10) + F (15) = 25 = 0x19, so write 9 and carry 1; then 3+4+1 = 8, giving 89. Forgetting the carry gives 79.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-013",
+  "section": "A",
+  "topic": "os1",
+  "q": "Using 8-bit two's complement arithmetic, what is 00001100 - 00010100 (12 - 20)?",
+  "options": [
+   "11110111",
+   "11111000",
+   "00001000",
+   "10001000"
+  ],
+  "answer": 1,
+  "why": "12 - 20 = -8, which is 11111000 in two's complement. 00001000 ignores the sign, 11110111 is -9, and 10001000 is sign-magnitude -8.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-014",
+  "section": "A",
+  "topic": "os1",
+  "q": "What is the ASCII value of the character '7', given that '0' has the code 48?",
+  "options": [
+   "56",
+   "7",
+   "57",
+   "55"
+  ],
+  "answer": 3,
+  "why": "Digit characters are consecutive from 48, so '7' = 48 + 7 = 55. The number 7 itself is not the same as the character '7'.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-015",
+  "section": "A",
+  "topic": "os1",
+  "q": "How many bits are there in 4 KB of memory (1 KB = 1024 bytes)?",
+  "options": [
+   "32000",
+   "16384",
+   "32768",
+   "4096"
+  ],
+  "answer": 2,
+  "why": "4 x 1024 bytes x 8 bits = 32768 bits. Forgetting the factor 8 gives 4096.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-016",
+  "section": "A",
+  "topic": "os1",
+  "q": "How many address lines are needed to address a memory of 64 KB (byte addressable)?",
+  "options": [
+   "16",
+   "32",
+   "6",
+   "10"
+  ],
+  "answer": 0,
+  "why": "64 KB = 2^6 x 2^10 = 2^16 locations, so 16 address lines. Using 64 directly gives 6.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-017",
+  "section": "A",
+  "topic": "os1",
+  "q": "What is the minimum number of bits needed to represent 100 different values?",
+  "options": [
+   "7",
+   "10",
+   "6",
+   "8"
+  ],
+  "answer": 0,
+  "why": "2^6 = 64 < 100 <= 2^7 = 128, so 7 bits. Choosing 8 only reflects the byte size.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-018",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which of the following is NOT a hardware component?",
+  "options": [
+   "Processor",
+   "Device driver",
+   "Keyboard",
+   "Magnetic disk"
+  ],
+  "answer": 1,
+  "why": "A device driver is software that lets the OS talk to a device. Processor, keyboard and disk are physical parts. Idea from the institute OS quiz.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-cf-019",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which of the following is NOT a component of a modern CPU?",
+  "options": [
+   "Main memory",
+   "Registers",
+   "Cache memory",
+   "ALU and control unit"
+  ],
+  "answer": 0,
+  "why": "A modern CPU holds registers, ALU, control unit and on-chip cache. Main memory (RAM) is separate hardware on the motherboard. Based on the institute OS quiz.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-cf-020",
+  "section": "A",
+  "topic": "os1",
+  "q": "The program counter (PC) in a digital computer",
+  "options": [
+   "counts how many times a subroutine is called",
+   "counts loop iterations",
+   "holds the address of the next instruction to be executed",
+   "counts the number of programs run"
+  ],
+  "answer": 2,
+  "why": "The PC is a register that points to the memory address of the current or next instruction. Despite its name it does not count programs or loops. Adapted from the C-DAC sample paper.",
+  "level": 1,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-021",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which of the following memories is non-volatile?",
+  "options": [
+   "SRAM",
+   "DRAM",
+   "ROM",
+   "Cache memory"
+  ],
+  "answer": 2,
+  "why": "ROM keeps its contents without power. SRAM, DRAM and cache are volatile, so they lose data at power-off. Based on the institute OS quiz.",
+  "level": 1,
+  "src": "institute"
+ },
+ {
+  "id": "A-cf-022",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which of the following is the fastest memory in a computer system?",
+  "options": [
+   "Cache memory",
+   "Hard disk",
+   "Main memory (RAM)",
+   "CPU registers"
+  ],
+  "answer": 3,
+  "why": "Registers sit inside the CPU and are accessed in a single clock cycle, faster than cache, RAM or disk. Cache is the tempting second place.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-023",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which of the following is NOT a function of an operating system?",
+  "options": [
+   "Checking spelling in documents",
+   "Memory management",
+   "Process management",
+   "File management"
+  ],
+  "answer": 0,
+  "why": "The OS manages processes, memory, files and devices. Spell checking is done by an application program such as a word processor.",
+  "level": 1,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-024",
+  "section": "A",
+  "topic": "os1",
+  "q": "In an operating system, the kernel is",
+  "options": [
+   "the graphical desktop only",
+   "a utility used to format disks",
+   "the program that compiles user code",
+   "the core part that stays in main memory and performs the basic functions"
+  ],
+  "answer": 3,
+  "why": "The kernel is the central program of an OS that runs continuously in memory (e.g. vmlinuz on Linux). Utilities and the GUI are outside the kernel. From the institute notes.",
+  "level": 2,
+  "src": "institute"
+ },
+ {
+  "id": "A-cf-025",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which statement correctly distinguishes a compiler from an interpreter?",
+  "options": [
+   "A compiler runs the code line by line; an interpreter translates it all first",
+   "An interpreter produces a separate executable file; a compiler does not",
+   "Both run the program only after linking all libraries",
+   "A compiler translates the whole program first; an interpreter translates and runs it statement by statement"
+  ],
+  "answer": 3,
+  "why": "A compiler converts the full source into machine code before running, while an interpreter executes one statement at a time. The two wrong options simply swap the roles.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-026",
+  "section": "A",
+  "topic": "os1",
+  "q": "Which protocol is mainly used to SEND e-mail from a client to a mail server?",
+  "options": [
+   "FTP",
+   "POP3",
+   "SMTP",
+   "IMAP"
+  ],
+  "answer": 2,
+  "why": "SMTP is the outgoing mail protocol. POP3 and IMAP are used to retrieve mail from the server, which is the usual confusion.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-027",
+  "section": "A",
+  "topic": "os1",
+  "q": "In a spreadsheet A1=4, A2=9, A3=2. What is the value of =SUM(A1:A3)*2-COUNT(A1:A3)?",
+  "options": [
+   "29",
+   "30",
+   "12",
+   "27"
+  ],
+  "answer": 3,
+  "why": "SUM = 15, so 15 x 2 = 30; COUNT = 3 numeric cells; 30 - 3 = 27. Forgetting COUNT gives 30.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-028",
+  "section": "A",
+  "topic": "os1",
+  "q": "Simplify the Boolean expression A + A'B.",
+  "options": [
+   "AB",
+   "B",
+   "A",
+   "A + B"
+  ],
+  "answer": 3,
+  "why": "By the absorption identity A + A'B = A + B (A + A'B = (A+A')(A+B) = A+B). 'A' alone is the trap from A + AB = A.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-029",
+  "section": "A",
+  "topic": "os1",
+  "q": "Simplify (A+B+C)(D+E)' + (A+B+C)(D+E).",
+  "options": [
+   "DE",
+   "ABC",
+   "D + E",
+   "A + B + C"
+  ],
+  "answer": 3,
+  "why": "Factor out (A+B+C): (A+B+C)[(D+E)' + (D+E)] = (A+B+C).1 = A+B+C because X' + X = 1. Adapted from the C-DAC sample paper.",
+  "level": 3,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-030",
+  "section": "A",
+  "topic": "os1",
+  "q": "How many flip-flops are needed to build a divide-by-16 counter?",
+  "options": [
+   "8",
+   "4",
+   "2",
+   "16"
+  ],
+  "answer": 1,
+  "why": "Each flip-flop divides frequency by 2, so 2^n = 16 gives n = 4. Adapted from the C-DAC sample paper.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-031",
+  "section": "A",
+  "topic": "os1",
+  "q": "Why is DMA faster than programmed I/O?",
+  "options": [
+   "DMA uses buffers with CPU control",
+   "Data is transferred directly between memory and device without involving the CPU for every byte",
+   "DMA uses the CPU to copy each byte faster",
+   "DMA always uses interrupt-driven I/O per byte"
+  ],
+  "answer": 1,
+  "why": "In DMA the controller moves the block directly to or from memory, freeing the CPU. Programmed I/O makes the CPU move every item. Adapted from the C-DAC sample paper.",
+  "level": 2,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-032",
+  "section": "A",
+  "topic": "os1",
+  "q": "When requested data is not found in the cache, the event is called a",
+  "options": [
+   "cache miss",
+   "cache hit",
+   "temporal locality",
+   "spatial locality"
+  ],
+  "answer": 0,
+  "why": "Not finding the data in cache is a cache miss, so it is fetched from main memory. A hit is the opposite; locality describes access patterns, not events. Adapted from the C-DAC sample paper.",
+  "level": 1,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-033",
+  "section": "A",
+  "topic": "os1",
+  "q": "When a computer is switched on, which step is performed first?",
+  "options": [
+   "Loading of the OS kernel into RAM",
+   "Opening of the desktop",
+   "Loading of user applications",
+   "POST (power-on self test) run by the BIOS/firmware"
+  ],
+  "answer": 3,
+  "why": "Firmware stored in ROM first runs POST to check the hardware, then finds a boot device, loads the bootloader and then the OS kernel. The kernel is loaded after POST.",
+  "level": 2,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-034",
+  "section": "A",
+  "topic": "os1",
+  "q": "An interrupt whose service routine address is already known to the processor is called a",
+  "options": [
+   "vectored interrupt",
+   "non-maskable interrupt",
+   "non-vectored interrupt",
+   "maskable interrupt"
+  ],
+  "answer": 0,
+  "why": "In a vectored interrupt the device supplies or the CPU knows the fixed address of the ISR, whereas a non-vectored interrupt requires the device to provide it. Adapted from the C-DAC sample paper.",
+  "level": 3,
+  "src": "cdac-sample"
+ },
+ {
+  "id": "A-cf-035",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert the decimal fraction 0.625 to binary.",
+  "options": [
+   "0.101",
+   "0.1001",
+   "0.011",
+   "0.110"
+  ],
+  "answer": 0,
+  "why": "Multiply the fraction by 2 repeatedly: 0.625x2 = 1.25 (1), 0.25x2 = 0.5 (0), 0.5x2 = 1.0 (1), giving 0.101. Equivalent to 1/2 + 1/8 = 0.625.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-036",
+  "section": "A",
+  "topic": "os1",
+  "q": "Convert hexadecimal B7 to octal.",
+  "options": [
+   "276",
+   "627",
+   "267",
+   "547"
+  ],
+  "answer": 2,
+  "why": "B7 = 1011 0111 = 10110111; regroup in threes from the right: 010 110 111 = 2 6 7 = 267. Decimal value 183.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-037",
+  "section": "A",
+  "topic": "os1",
+  "q": "In 8-bit two's complement arithmetic, 117 + 76 is computed. What does the 8-bit result represent?",
+  "options": [
+   "63 (no overflow)",
+   "-63 (overflow occurred)",
+   "193 (correct result)",
+   "0 (carry out ignored)"
+  ],
+  "answer": 1,
+  "why": "117 + 76 = 193 exceeds the maximum +127, so the bit pattern 11000001 is read as -63. Two positives giving a negative sign bit signals overflow.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-038",
+  "section": "A",
+  "topic": "os1",
+  "q": "Simplify the Boolean expression (A + B)(A + B').",
+  "options": [
+   "AB'",
+   "A + B",
+   "A",
+   "B"
+  ],
+  "answer": 2,
+  "why": "(A+B)(A+B') = A + BB' = A + 0 = A (distributive law). Many students stop at A + B.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-039",
+  "section": "A",
+  "topic": "os1",
+  "q": "Simplify AB + A'C + BC using Boolean laws.",
+  "options": [
+   "AB + A'C + BC (cannot be reduced)",
+   "AB + A'C",
+   "AB + BC",
+   "A'C + BC"
+  ],
+  "answer": 1,
+  "why": "By the consensus theorem the term BC is redundant: AB + A'C + BC = AB + A'C.",
+  "level": 3,
+  "src": "original"
+ },
+ {
+  "id": "A-cf-040",
+  "section": "A",
+  "topic": "os1",
+  "q": "In a number system of base x, the addition 13 + 24 = 40 holds. What is x?",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "5"
+  ],
+  "answer": 2,
+  "why": "3 + 4 = 7 must equal 0 with a carry, so the base is 7; then 1 + 2 + 1 = 4. Check: 10 + 18 = 28 = 4x7 + 0.",
+  "level": 3,
+  "src": "original"
+ }
+]

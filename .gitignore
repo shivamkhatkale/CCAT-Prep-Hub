@@ -1,0 +1,13 @@
+node_modules/
+tools/node_modules/
+local.db*
+.env
+.netlify/
+data.json
+build/shots/
+build/gen/
+dist-nologin/
+*.db
+*.db-*
+build/tmp/
+dist/

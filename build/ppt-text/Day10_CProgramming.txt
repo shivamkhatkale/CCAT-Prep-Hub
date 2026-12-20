@@ -1,0 +1,96 @@
+Sunbeam Infotech
+www.sunbeaminfo.com
+C Programming
+Trainer : Akshita Chanchlani
+Email: akshita.chanchlani@sunbeaminfo.com
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Storage Classes
+• auto
+• register
+• static
+• extern or global
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Variable scope and lifespan
+• Scope refers to where in a program a particular variable is known.
+• Lifespan refers to how long a variable retains its storage 
+• Global variables and static variables retain their storage through program execution 
+• Local variables (auto) are allocated off the stack and retain their storage only while the block in which 
+they are declared is executing
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Storage Classes
+Variable
+Keyword
+Default Initial
+Scope
+Life
+Memory From
+Local
+auto
+garbage
+block
+block
+stack
+Register
+register
+garbage
+block
+block
+CPU register
+Static
+static
+zero
+block
+program
+data section
+Global
+extern
+zero
+block
+program
+data section
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Static
+• Can be declared within function
+• It is necessary to initialize static variables at the time of declaration else it violets the rule of static
+• Static variable is to be initialized with constant value only.
+• Static variables helps to retain state of particular variable through multiple calls of same function.
+•
+static variables are initialized only once on first invocation of particular function in which is declared.
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Register
+• when register storage class is used we try to request register to identify with some name. 
+• There is no guarantee that our register request will be entertained.
+• As number of registers availability is very less our request may be rejected and it will be automatically 
+converted in auto type. Needs more time and slows down performance
+• If request is entertained then programmer can enjoy speed/performance of application.
+• we can not apply address  of operator on registers.
+• We can not request registers other than local scope.
+• Use of register in global section is not allowed
+• Syntax to declare a register variable: 
+register int regvar;
+
+=====PAGE=====
+
+Sunbeam Infotech
+www.sunbeaminfo.com
+Thank You
