@@ -31,11 +31,15 @@ export async function login(username, password) {
   if (rec && rec.n >= 5 && Date.now() - rec.t < 30000) return { ok: false, msg: `Too many wrong attempts. Wait ${Math.ceil((30000 - (Date.now() - rec.t)) / 1000)} seconds and try again.` };
   const bad = () => { const n = (rec && Date.now() - rec.t < 600000 ? rec.n : 0) + 1; f[username.toLowerCase()] = { n, t: Date.now() }; setFails(f); return { ok: false, msg: 'Incorrect username or password.' }; };
   let user = null;
-  if (username === ADMIN.user) {
-    if (isRemote) { let r; try { r = await apiPost('_adminlogin', { username, password }); } catch { r = {}; } if (!r.ok) return r.msg && !/Incorrect/.test(r.msg) ? { ok: false, msg: r.msg } : bad(); adminAuth.token = r.token; }
-    else if (hashPassword(password, ADMIN.salt) !== ADMIN.hash) return bad();
-    user = { role: 'admin', id: 'admin', name: 'Administrator', username }; }
-  else if (isRemote) {   // password is checked on the server; the browser never receives hashes
+  if (isRemote) {   // online: the server decides whether this is the admin (its username is never in the page)
+    let r = {}; try { r = await apiPost('_adminlogin', { username, password }); } catch { }
+    if (r.ok) { adminAuth.token = r.token; user = { role: 'admin', id: 'admin', name: 'Administrator', username }; }
+  } else if (username === ADMIN.user) {
+    if (hashPassword(password, ADMIN.salt) !== ADMIN.hash) return bad();
+    user = { role: 'admin', id: 'admin', name: 'Administrator', username };
+  }
+  if (user) { /* admin accepted */ }
+  else if (isRemote) {   // student: password is checked on the server; the browser never receives hashes
     let r; try { r = await apiPost('_login', { username, password }); } catch { return { ok: false, msg: 'Cannot reach the server. Check your internet connection.' }; }
     if (!r.ok) return !r.msg ? { ok: false, msg: 'Cannot reach the server. Check your internet connection.' } : /Incorrect/.test(r.msg) ? bad() : { ok: false, msg: r.msg };
     user = { role: 'student', id: r.student.id, name: r.student.name || r.student.username, username: r.student.username };

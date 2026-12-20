@@ -34,7 +34,7 @@ writeFileSync('build/gen/content.js', `export const NOTES=${JSON.stringify(notes
 
 // 2) admin credential is stored only as a salted hash
 const salt = randomHex(8);
-const admin = { user: cfg.adminUser, salt, hash: hashPassword(cfg.adminPassword, salt) };
+const admin = cfg.remoteUrl && !NOLOGIN ? { user: '', salt: '', hash: '' } : { user: cfg.adminUser, salt, hash: hashPassword(cfg.adminPassword, salt) };   // online builds: admin credentials live only in Netlify env vars
 
 // 3) bundle
 const res = await build({

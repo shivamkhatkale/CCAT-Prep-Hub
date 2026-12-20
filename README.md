@@ -7,10 +7,10 @@ Open it by double-click, or upload that single file to any static host.
 
 | Who | Username | Password |
 | --- | --- | --- |
-| Admin | `8433696915` | `Admin@123` |
+| Admin | set in Netlify as `ADMIN_USER` | set in Netlify as `ADMIN_PASSWORD` |
 | Student | created by the admin in **Admin → Add student** | set by the admin |
 
-The admin credentials come from `config.json`. After changing them, run `node tools/build.mjs`.
+Online: admin credentials come from Netlify environment variables. Offline build only: `config.json`, then run `node tools/build.mjs`.
 The admin password is stored in the page only as a salted hash, never as plain text.
 
 ## What students get
